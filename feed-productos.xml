@@ -4,7 +4,7 @@
     <title>Emisha — filamento, refacciones y placas para impresión 3D</title>
     <link>https://www.emisha.com.mx/tienda/</link>
     <description>Catálogo de Emisha: filamento propio 1.75 mm, hotends, boquillas, placas de impresión y refacciones Bambu Lab. Inventario en Ciudad de México, envío a todo México.</description>
-    <lastBuildDate>2026-11-27</lastBuildDate>
+    <lastBuildDate>2026-11-29</lastBuildDate>
     <item>
       <g:id>EMI-PL-NEO-257</g:id>
       <title><![CDATA[Placa Emisha Neo Ultra Sticky 257 × 257 mm]]></title>
@@ -1301,20 +1301,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-LITE-SPL-NAR</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-MARRON-COCOA</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA marrón cocoa 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA marrón cocoa 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-marron-cocoa-1-75-mm-1-kg-pla-marron-cocoa/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MARRON-COCOA.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-MARRON-COCOA</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -6041,7 +6027,7 @@
       <title><![CDATA[Motor de asistencia interna 3520 compatible con AMS 2 Pro y AMS HT]]></title>
       <description><![CDATA[Motor de asistencia interna 3520 compatible con AMS 2 Pro y AMS HT. el AMS 2 Pro y el AMS HT. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
       <link>https://www.emisha.com.mx/refacciones/motor-de-asistencia-interna-3520-compatible-con-ams-2-fam013/</link>
-      <g:image_link>None</g:image_link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/FAM013</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1309.00 MXN</g:price>
       <g:condition>new</g:condition>
@@ -7051,7 +7037,7 @@
       <link>https://www.emisha.com.mx/refacciones/tubo-de-ptfe-alimentacion-filamento-ams-y-externo-fat010/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAT010.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>219.00 MXN</g:price>
+      <g:price>259.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAT010</g:mpn>
@@ -8819,20 +8805,6 @@
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001030135</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
-    </item>
-    <item>
-      <g:id>2101030197</g:id>
-      <title><![CDATA[Sensor de límite eje Y para Ender-3 V3 SE Ender-3 V3 KE]]></title>
-      <description><![CDATA[Sensor de límite eje Y para Ender-3 V3 SE Ender-3 V3 KE. la Ender-3 V3 SE y la Ender-3 V3 KE. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/sensor-de-limite-eje-y-para-ender-3-v3-se-ender-3-v3-ke-2101030197/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/2101030197.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>159.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Creality</g:brand>
-      <g:mpn>2101030197</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
@@ -13961,6 +13933,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PLA-MARRON-COCOA</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA marrón cocoa 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA marrón cocoa 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-marron-cocoa-1-75-mm-1-kg-pla-marron-cocoa/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MARRON-COCOA.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>509.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-MARRON-COCOA</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PLA-MATTE-BLANCO</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA matte blanco 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA matte blanco 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14433,6 +14419,20 @@
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001020075</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
+    </item>
+    <item>
+      <g:id>2101030197</g:id>
+      <title><![CDATA[Sensor de límite eje Y para Ender-3 V3 SE Ender-3 V3 KE]]></title>
+      <description><![CDATA[Sensor de límite eje Y para Ender-3 V3 SE Ender-3 V3 KE. la Ender-3 V3 SE y la Ender-3 V3 KE. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/sensor-de-limite-eje-y-para-ender-3-v3-se-ender-3-v3-ke-2101030197/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/2101030197.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>159.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Creality</g:brand>
+      <g:mpn>2101030197</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
