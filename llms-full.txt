@@ -429,7 +429,7 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-917 piezas con existencia confirmada, listas para salir de la Ciudad de
+916 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
@@ -1197,7 +1197,7 @@ Rango de precio: $129 MXN a $1,719 MXN.
 - Stainless Steel Nozzle 0.4 mm Kobra 3 Max/Combo Anycubic — $909 MXN · SKU ANC-1O3T
 - Termistor de boquilla para todos los modelos de impresora 3D Ender — $179 MXN · SKU 3005030012
 
-### 4.4 Camas calientes y placas de impresión (49 piezas)
+### 4.4 Camas calientes y placas de impresión (48 piezas)
 
 Rango de precio: $479 MXN a $5,339 MXN.
 
@@ -1241,7 +1241,6 @@ Rango de precio: $479 MXN a $5,339 MXN.
 - Placa de ingeniería para serie H2C — $1,689 MXN · Compatible: H2C · SKU FAP039
 - Placa de ingeniería para series A1, P1, p2 y X1 — $949 MXN · Compatible: A1, serie P1, X1 · SKU FAP042
 - Placa de ingeniería para series H2 — $1,829 MXN · Compatible: serie H2 · SKU FAP038
-- Placa fría (supertack) Pro de Bambu Lab para series A1, P1, p2, X1 y x2 — $1,079 MXN · Compatible: A1, serie P1, X1 · SKU FAP032
 - Placa fría (supertack) Pro de Bambu Lab para series H2C y h3c — $2,639 MXN · Compatible: H2C · SKU FAP041
 - Placa PEI lisa compatible con A1 mini — $749 MXN · Compatible: A1 mini · SKU FAP008
 - Placa PEI lisa compatible con H2D/H2S — $2,399 MXN · Compatible: H2D, H2S · SKU FAP026
