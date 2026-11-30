@@ -429,14 +429,14 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-979 piezas con existencia confirmada, listas para salir de la Ciudad de
+981 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
 comprar, porque boquillas y hotends NO son iguales entre las series A1, P1,
 X1 y H2. Emisha no es distribuidor autorizado de Bambu Lab.
 
-### 4.1 Refacciones y piezas de repuesto (644 piezas)
+### 4.1 Refacciones y piezas de repuesto (646 piezas)
 
 Rango de precio: $39 MXN a $80,989 MXN.
 
@@ -519,6 +519,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Cadena de cable compatible con P1S y X1C — $509 MXN · Compatible: P1S, X1C · SKU FAZ005
 - Cadena de cable para X1E — $509 MXN · Compatible: X1E · SKU FAC037
 - Cadena para cables compatible con H2D — $579 MXN · Compatible: H2D · SKU FAC098
+- Cadena portacables del extrusor para Bambu Lab P2S y X2D — $839 MXN · Compatible: P2S, X2D · SKU BBL-212Y
 - Cadena portacables para serie H2S — $579 MXN · Compatible: H2S · SKU FAC144
 - Caja acrílica para Ender-5 S1 — $5,069 MXN · SKU 4005010057
 - Caja de accesorios para AMS — $369 MXN · Compatible: AMS · SKU FAC078-C
@@ -965,6 +966,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Tarjeta ac para serie X2D — alto — $1,019 MXN · Compatible: X2D · SKU DLB072
 - Tarjeta ac para serie X2D — bajo — $1,019 MXN · Compatible: X2D · SKU DLB073
 - Tarjeta ac para series H2 — $1,239 MXN · Compatible: serie H2 · SKU DLB030-V2
+- Tarjeta adaptadora del cabezal (nozzle plate) para Creality Hi — $589 MXN · SKU CRL-2147
 - Tarjeta AP para serie H2S — $6,169 MXN · Compatible: H2S · SKU DLB046
 - Tarjeta AP para serie P1P — $1,449 MXN · Compatible: P1P · SKU DLB009
 - Tarjeta AP para serie X2D — alto — $4,639 MXN · Compatible: X2D · SKU DLB069
