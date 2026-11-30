@@ -13,7 +13,7 @@ Generado: 2026-11-29
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
-- Refacciones Bambu Lab: en vivo, catálogo del 2026-11-29
+- Refacciones Bambu Lab: en vivo, catálogo del 2026-11-30
 - Productos propios Emisha: site/assets/data/propios-3d.json (2026-09-09)
 
 Los precios están en pesos mexicanos (MXN) e incluyen IVA salvo que se indique
@@ -429,14 +429,14 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-916 piezas con existencia confirmada, listas para salir de la Ciudad de
+979 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
 comprar, porque boquillas y hotends NO son iguales entre las series A1, P1,
 X1 y H2. Emisha no es distribuidor autorizado de Bambu Lab.
 
-### 4.1 Refacciones y piezas de repuesto (603 piezas)
+### 4.1 Refacciones y piezas de repuesto (644 piezas)
 
 Rango de precio: $39 MXN a $80,989 MXN.
 
@@ -477,6 +477,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Base del sensor de filamento compatible con serie A1 — $269 MXN · Compatible: serie A1 · SKU FAC055
 - Base para hotend de inducción compatible con H2C — $1,309 MXN · Compatible: H2C · SKU FAC190
 - Bloque de disipación de calor para impresoras CR y Ender Creality — $139 MXN · SKU 3205030014
+- Bloque del cabezal compatible con a2l — $539 MXN · SKU FAZ055
 - Bloqueador de flujo compatible con H2D y láser H2D — $569 MXN · Compatible: H2D · SKU FAC125
 - Bloqueador de flujo para serie X2D — $289 MXN · Compatible: X2D · SKU FAC207
 - Bomba de aire integrada para H2D — $5,149 MXN · Compatible: H2D · SKU FAC124
@@ -536,6 +537,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Carcasa trasera de la pantalla con bisagra para serie X2D — $579 MXN · Compatible: X2D · SKU FAC211
 - Carcasa trasera de la pantalla para serie X1 — $579 MXN · Compatible: serie X1 · SKU DIS004
 - Carcasa trasera de pantalla con bisagra para P2S — $289 MXN · Compatible: P2S · SKU FAC154
+- Carcasa trasera del cabezal compatible con a2l — $309 MXN · SKU FAZ054
 - Carril lineal del eje X para A1 — $2,319 MXN · Compatible: A1 · SKU FAC040
 - Carril lineal del eje X para A1 — $2,339 MXN · Compatible: A1 · SKU FAC040-N
 - Carril lineal del eje Y para A1 — $1,899 MXN · Compatible: A1 · SKU FAC042
@@ -553,6 +555,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Conector de tubo de PTFE para A1 mini — $189 MXN · Compatible: A1 mini · SKU FAC015
 - Conector de tubo PTFE compatible con P1P, P1S, X1C y X1E — $289 MXN · Compatible: P1P, P1S, X1C, X1E · SKU FAZ006
 - Conector de tubo PTFE para soporte de bobina para series P2S y X2D — $289 MXN · Compatible: P2S, X2D · SKU FAC184
+- Conector para tubo PTFE Bambu Lab — $299 MXN · SKU FAC063
 - Conjunto calefactor de hotend para P2S — $1,019 MXN · Compatible: P2S · SKU FAH049
 - Conjunto calefactor por inducción (derecha) compatible con H2C — $1,959 MXN · Compatible: H2C · SKU FAC191
 - Conjunto de calefacción para hotend versión 2 compatible con serie A — $1,009 MXN · Compatible: serie A1 · SKU FAH012-V1
@@ -577,10 +580,14 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Conjunto del eje X para A1 mini — $1,819 MXN · Compatible: A1 mini · SKU FAC014-N
 - Conjunto del eje X para P2S — $1,959 MXN · Compatible: P2S · SKU FAC172
 - Cople rígido (gripper) para impresora 3D Creality — $299 MXN · SKU 3004070004
+- Correa del eje X compatible con a2l — $509 MXN · SKU FAB013
+- Correa del eje Y compatible con a2l — $999 MXN · SKU FAB014
+- Correa del eje Z compatible con a2l — $359 MXN · SKU FAB015
 - Correa X y y para serie H2S — $729 MXN · Compatible: H2S · SKU FAC145
 - Correa XY compatible con H2D — $1,139 MXN · Compatible: H2D · SKU FAB010
 - Correa XY compatibles con P1P, P1S, X1C y X1E — $909 MXN · Compatible: P1P, P1S, X1C, X1E · SKU FAB001
 - Correa Z / conjunto de polea de sincronización Z compatible con H2D — $369 MXN · Compatible: H2D · SKU FAB011
+- Cortador de filamento compatible con Creality Hi — $579 MXN · SKU 4004010296
 - Cortador de filamento de repuesto compatible con H2D — $219 MXN · Compatible: H2D · SKU FAC095
 - Cortador de filamento de repuesto para A1 mini y A1 — $219 MXN · Compatible: A1 mini, A1 · SKU FAC034
 - Cortador de filamento para serie X2D — derecho — $219 MXN · Compatible: X2D · SKU FAC204
@@ -590,9 +597,12 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Cubierta de placa de CA compatible con serie H2 — $289 MXN · Compatible: serie H2 · SKU FAC104
 - Cubierta del filtro de aire de carbón activado compatible con serie H2 — $579 MXN · Compatible: serie H2 · SKU FAC117
 - Cubierta del filtro de aire de serie p2 y x2 — $289 MXN · SKU FAC157
+- Cubierta del motor del eje X compatible con a2l — $929 MXN · SKU FAZ057
 - Cubierta del motor del eje X para A1 mini — $289 MXN · Compatible: A1 mini · SKU FAC032
 - Cubierta frontal compatible con serie y láser H2 — $579 MXN · Compatible: serie H2 · SKU FAS049
+- Cubierta frontal de la unidad extrusora compatible con a2l — $399 MXN · SKU FAE061
 - Cubierta frontal de la unidad extrusora compatible con P2S — $399 MXN · Compatible: P2S · SKU FAE039
+- Cubierta frontal del cabezal compatible con a2l — $319 MXN · SKU FAZ074
 - Cubierta frontal del cabezal compatible con H2D — $289 MXN · Compatible: H2D · SKU FAS037
 - Cubierta frontal del cabezal para H2S — $289 MXN · Compatible: H2S · SKU FAE029
 - Cubierta frontal del extrusor para H2S — $539 MXN · Compatible: H2S · SKU FAE032
@@ -620,12 +630,16 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Cubierta trasera del cabezal de impresión para serie X2D — $289 MXN · Compatible: X2D · SKU FAE054
 - Cubierta trasera del cabezal para H2S — $299 MXN · Compatible: H2S · SKU FAE030
 - Cubierta trasera del cabezal para P2S — $379 MXN · Compatible: P2S · SKU FAE037
+- Cubierta trasera del extrusor compatible con a2l — $469 MXN · SKU FAE065
 - Cuchilla de punta fina compatible con H2D — $1,309 MXN · Compatible: H2D · SKU SCA003
 - Cámara de boquilla compatible con H2D y láser H2D — $1,639 MXN · Compatible: H2D · SKU CAM008
 - Cámara de vigilancia para X1C — $2,249 MXN · Compatible: X1C · SKU CAM001
 - Cámara de vigilancia y tira LED compatibles con P1P y P1S — $1,429 MXN · Compatible: P1P, P1S · SKU CAM002+FAZ004
+- Cámara de visualizacion en vivo compatible con a2l — $1,599 MXN · SKU CAM013
 - Cámara del cabezal de herramientas (1080p, 30 fps) compatible con H2D, H2S y láser H2D y H2S — $1,019 MXN · Compatible: H2D, H2S · SKU FAC092
 - Cámara para A1 mini — $1,019 MXN · Compatible: A1 mini · SKU CAM003
+- Cámara superior tipo birds eye — $2,439 MXN · SKU CAM007-V2
+- Distribuidor de filamento del cabezal compatible con a2l — $499 MXN · SKU FAE060
 - DLB005 — $1,459 MXN · SKU DLB005
 - DLB014 — $1,669 MXN · SKU DLB014
 - DLB019-n — $439 MXN · SKU DLB019-N
@@ -633,8 +647,12 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Eje de soporte activo AMS HT — $289 MXN · Compatible: AMS HT · SKU SAA061
 - Eje de soporte motriz AMS 2 Pro — $289 MXN · Compatible: AMS 2 Pro · SKU SAA033
 - Eje de soporte motriz AMS HT — $289 MXN · Compatible: AMS HT · SKU SAA060
+- Encoder de vision Bambu Lab compatible con H2D — $4,379 MXN · Compatible: H2D · SKU FAP031-V1
+- Encoder de vision Bambu Lab compatible con X2D — $4,299 MXN · Compatible: X2D · SKU FAP037
 - Ensamblaje de varillas de carbono del eje X compatible con P1P, P1S, X1C, X1 y X1E — $3,739 MXN · Compatible: P1P, P1S, X1, X1C, X1E · SKU FAC003
 - Ensamblaje del eje Z para A1 mini — $2,069 MXN · Compatible: A1 mini · SKU FAC030
+- Ensamble del eje X compatible con a2l — $4,429 MXN · SKU FAZ058
+- Ensamble del interruptor de encendido compatible con a2l — $1,069 MXN · SKU FAZ076
 - Extractor de cámara activa compatible con H2D — $289 MXN · Compatible: H2D · SKU FAC120
 - FAF019 — $1,309 MXN · SKU FAF019
 - FEP Film for Mono 4, 4 Ultra, Mono 2 Anycubic — $1,449 MXN · SKU ANC-1SQF
@@ -642,6 +660,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Filament Hub 8 Colors Anycubic — $279 MXN · SKU ANC-1XG2
 - Filtros de carbón activado para impresoras Halot Mage Pro — $799 MXN · SKU 4004010239
 - Fresnel Lens Anycubic — $1,019 MXN · SKU ANC-1PO6
+- Fuente de alimentación compatible con a2l — $3,239 MXN · SKU FAZ068
 - Fuente de alimentación conmutada compatible con H2D y láser H2D — $4,059 MXN · Compatible: H2D · SKU FAC121
 - Fuente de alimentación interna (entrada 100-240 V y salida de 24 V) compatible con serie X1 y P1 — $1,959 MXN · Compatible: serie P1, serie X1 · SKU FAC059
 - Fuente de alimentación para A1 — $1,959 MXN · Compatible: A1 · SKU FAC065
@@ -662,6 +681,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Kit 4 lentes protectores para CR láser Falcon 2 40 W — $1,059 MXN · SKU 4007010147
 - Kit bloque de calefacción estándar para Ender 3 S1 — $829 MXN · SKU 4006010039
 - Kit de accesorios de luz y sonido con activación por movimiento — $4,209 MXN · SKU B-ZC007
+- Kit de actualizacion de corte y dibujo compatible con serie H2/a2l — $5,529 MXN · Compatible: serie H2 · SKU SC006
 - Kit de alto flujo para TPU para serie H2D — $1,309 MXN · Compatible: H2D · SKU FAC233
 - Kit de cables (2 en 1) para MC AP compatible con H2D y láser H2D — $289 MXN · Compatible: H2D · SKU CAB041
 - Kit de cables (2 en 1) para MC AP compatible con serie X1 — $439 MXN · Compatible: serie X1 · SKU CAB015
@@ -670,10 +690,12 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Kit de cables (5 en 1) para AMS — $509 MXN · Compatible: AMS · SKU SAA003
 - Kit de cables (6 en 1) para AMS 2 Pro — $589 MXN · Compatible: AMS 2 Pro · SKU CAB034
 - Kit de cables (7 en 1) para H2D y láser H2D — $579 MXN · Compatible: H2D · SKU CAB040
+- Kit de cables para impresora compatible con a2l — $729 MXN · SKU CAB055
 - Kit de cama compatible con impresoras CR-M4 y CR10-Max — $2,469 MXN · SKU 4004090101
 - Kit de cargador inalámbrico — $1,599 MXN · SKU K012
 - Kit de componentes del modelo de motor Bambu Lab — $439 MXN · SKU MH005
 - Kit de componentes para pista de canicas Bambu Lab — $439 MXN · SKU MH003
+- Kit de componentes para reloj Bambu Lab — $369 MXN · SKU MH011
 - Kit de conversion para habilitar compatibilidad con módulo láser en impresoras H2D y H2D combo 1 — $20,879 MXN · Compatible: H2D · SKU BAMBULAB-LASER-UPGRADE-KT
 - Kit de hardware cyberbrick para principiantes — $1,449 MXN · SKU B-ZK004
 - Kit de hardware cyberbrick para time-lapse - ZK005 — $659 MXN · SKU B-ZK005
@@ -696,6 +718,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Kit de resortes de nivelación de cama compatible con series Ender y series CR — $139 MXN · SKU 4004010196
 - Kit de riel de guías lineales para impresoras Ender 3 — $1,429 MXN · SKU 4003010023
 - Kit de tarjeta de control para impresora Sermoon D3 Pro — $2,409 MXN · SKU 2101020227
+- Kit de tornillos compatible con a2l — $779 MXN · SKU FAZ078
 - Kit de tornillos compatible con serie A1 y AMS Lite — $439 MXN · Compatible: serie A1, AMS lite · SKU SCR003
 - Kit de tornillos para series H2 — $369 MXN · Compatible: serie H2 · SKU SCR005
 - Kit de ventilación superior automática compatible con H2D — $439 MXN · Compatible: H2D · SKU FAS048
@@ -723,10 +746,14 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Motherboard Halot-Mage Pro — $3,939 MXN · SKU 4002020064
 - Motherboard Kobra 3/Kobra 3 Combo Anycubic — $2,999 MXN · SKU ANC-1KHU
 - Motor a pasos para impresora 3D compatible con series CR y series Ender — $869 MXN · SKU 3005020018
+- Motor a3508 del extrusor compatible con a2l — $2,359 MXN · SKU FAM025
 - Motor de alimentación para AMS Lite — $369 MXN · Compatible: AMS lite · SKU SAA017
 - Motor de asistencia interna 3520 compatible con AMS 2 Pro y AMS HT — $1,309 MXN · Compatible: AMS 2 Pro, AMS HT · SKU FAM013
 - Motor de extrusión compatible con serie A1 — $659 MXN · Compatible: serie A1 · SKU FAM008
 - Motor de extrusor compatible con P1P, P1S, X1, X1C y X1E — $869 MXN · Compatible: P1P, P1S, X1, X1C, X1E · SKU FAM002
+- Motor del eje X compatible con a2l — $1,729 MXN · SKU FAM028
+- Motor del eje Y compatible con a2l — $2,289 MXN · SKU FAM027
+- Motor del eje Z compatible con a2l — $1,599 MXN · SKU FAM026
 - Motor del eje Z para P2S — $869 MXN · Compatible: P2S · SKU FAM021
 - Motor del extrusor para H2S — $2,909 MXN · Compatible: H2S · SKU FAM019
 - Motor eje X para A1 — $869 MXN · Compatible: A1 · SKU FAM009
@@ -753,6 +780,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - P1 Dual Material Kit Anycubic — $5,729 MXN · Compatible: serie P1 · SKU ANC-1N5V
 - Pack de cables para serie P2S y X2D — $589 MXN · Compatible: P2S, X2D · SKU CAB047
 - Palanca de corte compatible con P1P, P1S, X1, X1C y X1E — $289 MXN · Compatible: P1P, P1S, X1, X1C, X1E · SKU FAC004
+- Palanca de corte de filamento compatible con a2l — $309 MXN · SKU FAE064
 - Palanca del cortador de filamento para serie H2S — $289 MXN · Compatible: H2S · SKU FAC143
 - Palanca del cortador de filamento para serie X2D — $289 MXN · Compatible: X2D · SKU FAC202
 - Panel de plástico derecho para P1S — $1,429 MXN · Compatible: P1S · SKU FAS005
@@ -777,6 +805,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Panel trasero para serie H2 — $1,159 MXN · Compatible: serie H2 · SKU FAS046
 - Panel trasero para serie X1E — $2,249 MXN · Compatible: X1E · SKU FAS014
 - Pantalla AMS HT — $869 MXN · Compatible: AMS HT · SKU SAA058
+- Pantalla Creality sonic pad para impresoras 3D de filamento — $6,169 MXN · SKU 4005010052
 - Pantalla de alta resolución compatible con P1P y P1S — $1,019 MXN · Compatible: P1P, P1S · SKU DIS002
 - Pantalla de alta resolución para series X1 — $4,719 MXN · Compatible: X1 · SKU DIS006
 - Pantalla de alta resolución para X1C y X1E — $6,309 MXN · Compatible: X1C, X1E · SKU DIS001
@@ -806,6 +835,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Placa ac bajo voltaje para serie P2S — $869 MXN · Compatible: P2S · SKU DLB053
 - Placa ac LV para P2S — $1,899 MXN · Compatible: P2S · SKU DLB054
 - Placa ac para serie H2 — $2,199 MXN · Compatible: serie H2 · SKU DLB031
+- Placa adaptadora para módulo de corte compatible con a2l — $369 MXN · SKU DLB075
 - Placa AP (impresora 110v) compatible con H2D, H2S y láser H2D y H2S — $6,169 MXN · Compatible: H2D, H2S · SKU DLB027
 - Placa AP (V2) compatible con serie X1 — $4,429 MXN · Compatible: serie X1 · SKU FAC011-N
 - Placa AP bajo voltaje para P2S — $3,769 MXN · Compatible: P2S · SKU DLB050
@@ -820,6 +850,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Placa base para Ender-3 Max — $2,369 MXN · SKU 4002020019
 - Placa base para Ender-3 V2 — $2,069 MXN · SKU 4002020012
 - Placa base para Ender-7 — $3,449 MXN · SKU 4002020042
+- Placa de alimentación ac compatible con a2l — $1,409 MXN · SKU DLB079
 - Placa de alimentación AMS HT — $369 MXN · Compatible: AMS HT · SKU DLB039
 - Placa de alimentación para AMS — $439 MXN · Compatible: AMS · SKU DLB010
 - Placa de alimentación para AMS 2 Pro — $739 MXN · Compatible: AMS 2 Pro · SKU DLB023
@@ -828,6 +859,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Placa de CA (impresora 110v) compatible con H2D, H2S y láser H2D y H2S — $1,439 MXN · Compatible: H2D, H2S · SKU DLB030
 - Placa de CA 3D-Bambu Lab X1 y P1 series — $869 MXN · Compatible: serie P1, X1 · SKU DLB017
 - Placa de cabezal de herramientas compatible con serie A1 — $869 MXN · Compatible: serie A1 · SKU FAE020
+- Placa de conexión de 4/6 pines compatible con a2l — $389 MXN · SKU DLB076
 - Placa de conexión del bufer de filamento para AMS — $579 MXN · Compatible: AMS · SKU SAA025
 - Placa de conexión del extrusor para P2S — $439 MXN · Compatible: P2S · SKU DLB056
 - Placa de conexión para AMS — $439 MXN · Compatible: AMS · SKU DLB011
@@ -853,6 +885,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Placa PEI texturizada Bambu Lab para h2cc — $1,819 MXN · SKU FAP035
 - Placa principal AMS HT — $2,249 MXN · Compatible: AMS HT · SKU DLB038
 - Placa principal AMS versión 2 — $729 MXN · Compatible: AMS · SKU FAB010-V2
+- Placa principal compatible con a2l — $4,189 MXN · SKU DLB077
 - Placa RFID para AMS — $439 MXN · Compatible: AMS · SKU SAA027
 - Placa TH para P2S — $1,019 MXN · Compatible: P2S · SKU DLB057
 - Placa TH para series H2 — $1,959 MXN · Compatible: serie H2 · SKU DLB025-V1
@@ -864,6 +897,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Polea loca para P2S — $439 MXN · Compatible: P2S · SKU FAC173
 - Polea tensora compatible con serie X1 y P1 — $289 MXN · Compatible: serie P1, serie X1 · SKU FAC049
 - Polea tensora del eje X compatible con serie H2 — $439 MXN · Compatible: serie H2 · SKU FAC108
+- Polea tensora del eje Y compatible con a2l — $559 MXN · SKU FAZ062
 - Polea tensora regular compatible con serie H2 — $439 MXN · Compatible: serie H2 · SKU FAC109
 - Porta bobina A1 mini — $189 MXN · Compatible: A1 mini · SKU FAC019
 - Portacarrete y soporte compatible con serie H2 — $369 MXN · Compatible: serie H2 · SKU FAC130
@@ -892,6 +926,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Sensor de filamento del extrusor compatible con serie P1 — $509 MXN · Compatible: serie P1 · SKU DLB012
 - Sensor de filamento del extrusor compatible con serie X1 — $509 MXN · Compatible: serie X1 · SKU DLB013
 - Sensor de filamento del extrusor para H2S — $439 MXN · Compatible: H2S · SKU FAC142
+- Sensor de filamentos para impresoras Creality — $639 MXN · SKU 4001090008
 - Sensor de placa de cama caliente compatible con P1P, P1S, X1, X1C y X1E — $289 MXN · Compatible: P1P, P1S, X1, X1C, X1E · SKU FAC005
 - Sensor de puerta compatible con serie X1 — $329 MXN · Compatible: serie X1 · SKU FAC053
 - Sensor de puerta para serie P2S — $289 MXN · Compatible: P2S · SKU FAC161
@@ -913,6 +948,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Soporte del carrete compatible con serie X1 y P1 — $219 MXN · Compatible: serie P1, serie X1 · SKU FAC061
 - Soporte lateral interior (izquierdo) compatible con serie H2 — $1,159 MXN · Compatible: serie H2 · SKU FAS053
 - Soporte para AMS Lite — $729 MXN · Compatible: AMS lite · SKU SAA005
+- Soporte para carrete compatible con a2l — $919 MXN · SKU FAZ080
 - SSA038-V1 — $229 MXN · SKU SSA038-V1
 - Tapa de alimentación para AMS Lite — $219 MXN · Compatible: AMS lite · SKU SAA018
 - Tapa de cristal compatible con P1S, X1C y X1E — $1,019 MXN · Compatible: P1S, X1C, X1E · SKU FAS001
@@ -998,6 +1034,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Unidad de conmutación adaptativa del flujo de airpara series P2S y X2D — $1,959 MXN · Compatible: P2S, X2D · SKU FAC160
 - Unidad de conmutación de flujo de aire adaptativo para P2S — $509 MXN · Compatible: P2S · SKU FAC159
 - Unidad de cubierta inferior para AMS 2 Pro — $1,959 MXN · Compatible: AMS 2 Pro · SKU SAA031
+- Unidad de cubo interno AMS — $4,169 MXN · Compatible: AMS · SKU SPP015
 - Unidad de doble extrusor compatible con H2D — $5,589 MXN · Compatible: H2D · SKU FAE021
 - Unidad de entrada de aire AMS HT — $289 MXN · Compatible: AMS HT · SKU SAA056
 - Unidad de entrada de aire para AMS 2 Pro — $289 MXN · Compatible: AMS 2 Pro · SKU SAA042
@@ -1008,9 +1045,11 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Unidad de motor de conmutacion 2004 para H2D — $1,529 MXN · Compatible: H2D · SKU FAM015
 - Unidad de motor de elevación 2004 para H2D — $1,529 MXN · Compatible: H2D · SKU FAM014
 - Unidad de palanca de liberación rápida para módulo láser de 10 W compatible con H2D y H2S — $439 MXN · Compatible: H2D, H2S · SKU SLA012
+- Unidad de sensor de filamento compatible con a2l — $569 MXN · SKU FAE059
 - Unidad derecha de alimentación para AMS Lite (3 y 4) — $2,249 MXN · Compatible: AMS lite · SKU SAA007
 - Unidad derecha de embudo de filamento para AMS Lite — $579 MXN · Compatible: AMS lite · SKU SAA023
 - Unidad dual de extrusión compatible con H2D y H2C — $5,589 MXN · Compatible: H2D, H2C · SKU FAE044
+- Unidad extrusora compatible con a2l — $3,249 MXN · SKU FAE068
 - Unidad extrusora de acero endurecido compatible con serie P1 — $1,159 MXN · Compatible: serie P1 · SKU FAE016
 - Unidad extrusora de acero endurecido para X1C — $1,449 MXN · Compatible: X1C · SKU FAE017
 - Unidad extrusora para A1 — $1,089 MXN · Compatible: A1 · SKU FAE014-N
@@ -1027,6 +1066,8 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Ventilador de circulacion de calor de la cámara compatible con serie H2 — $869 MXN · Compatible: serie H2 · SKU FAF018
 - Ventilador de enfriamento de hotend compatible con A1 mini y A1 — $749 MXN · Compatible: A1 mini, A1 · SKU FAF007
 - Ventilador de enfriamento de piezas compatible con A1 mini y A1 — $439 MXN · Compatible: A1 mini, A1 · SKU FAF006
+- Ventilador de enfriamiento de pieza compatible con a2l — $759 MXN · SKU FAF026
+- Ventilador de enfriamiento del hotend compatible con a2l — $769 MXN · SKU FAF027
 - Ventilador de enfriamiento para hotend compatible con H2D — $729 MXN · Compatible: H2D · SKU FAF014
 - Ventilador de enfriamiento para pieza compatible con H2D — $729 MXN · Compatible: H2D · SKU FAF013
 - Ventilador de extraccion de cámara compatible con serie H2 — $1,239 MXN · Compatible: serie H2 · SKU FAF017
@@ -1044,7 +1085,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Ventilador regulador de temperatura de la cámara compatible con X1E — $1,529 MXN · Compatible: X1E · SKU FAF008
 - Vidrio lateral para H2D y H2C — $729 MXN · Compatible: H2D, H2C · SKU FAS041
 
-### 4.2 Hotends, extrusores y cabezales (107 piezas)
+### 4.2 Hotends, extrusores y cabezales (110 piezas)
 
 Rango de precio: $129 MXN a $17,709 MXN.
 
@@ -1072,6 +1113,7 @@ Rango de precio: $129 MXN a $17,709 MXN.
 - Ensamble de calentador de hotend derecho compatible con H2D — $979 MXN · Compatible: H2D · SKU FAH029
 - Ensamble de calentador de hotend izquierdo compatible con H2D — $979 MXN · Compatible: H2D · SKU FAH028-V1
 - Ensamble de calentamiento del hotend para series A1 — $699 MXN · Compatible: A1 · SKU FAH012
+- Ensamble de engranajes del extrusor compatible con a2l — $669 MXN · SKU FAE062
 - Extruder Kobra S1 Anycubic — $719 MXN · SKU ANC-1RFK
 - Extruder Kobra S1 Max Anycubic — $369 MXN · SKU ANC-1RFN
 - Extrusor auxiliar para serie X2D — $1,399 MXN · Compatible: X2D · SKU FAE049
@@ -1080,6 +1122,7 @@ Rango de precio: $129 MXN a $17,709 MXN.
 - Funda de silicona para hotend de A1 mini y A1 — $179 MXN · Compatible: A1 mini, A1 · SKU FAH006
 - Funda de silicona para hotend P1P, P1S, X1C y X1E — $209 MXN · Compatible: P1P, P1S, X1C, X1E · SKU FAH001-S-3
 - Funda de silicona para hotend para P2S — $209 MXN · Compatible: P2S · SKU FAH048
+- Funda de silicón para hotend compatible con a2l — $309 MXN · SKU FAH071
 - Funda de silicón para hotend por inducción de serie H2C — $139 MXN · Compatible: H2C · SKU FAH067
 - Guía de filamento para extrusor dual para series h2cc — $279 MXN · SKU FAE048
 - Hotend compatible con series Ender-3 Neo — $1,139 MXN · SKU 4001030111
@@ -1103,6 +1146,7 @@ Rango de precio: $129 MXN a $17,709 MXN.
 - Hotend de alto flujo con boquilla de acero endurecido - 0.4 mm compatible con H2/P2S/X2D/a2l — $1,609 MXN · Compatible: P2S, X2D, serie H2 · SKU FAH063
 - Hotend de alto flujo con boquilla de acero endurecido - 0.8 mm compatible con H2/P2S/X2D/a2l — $1,609 MXN · Compatible: P2S, X2D, serie H2 · SKU FAH065
 - Hotend de alto flujo con boquilla de acero endurecido 0.6 mm compatible con H2/P2S/X2D/a2l — $2,349 MXN · Compatible: P2S, X2D, serie H2 · SKU FAH031
+- Hotend de alto flujo con boquilla de acero endurecido para series H2 — $1,609 MXN · Compatible: serie H2 · SKU FAH064
 - Hotend de alto flujo con boquilla de carburo de tungsteno - 0.4 mm compatible con H2/P2S/X2D/a2l — $2,729 MXN · Compatible: P2S, X2D, serie H2 · SKU FAH043
 - Hotend de alto flujo con boquilla de carburo de tungsteno - 0.6 mm compatible con H2/P2S/X2D/a2l — $2,729 MXN · Compatible: P2S, X2D, serie H2 · SKU FAH044
 - Hotend de alto flujo con boquilla de carburo de tungsteno - 0.8 mm compatible con H2/P2S/X2D/a2l — $2,729 MXN · Compatible: P2S, X2D, serie H2 · SKU FAH045
@@ -1197,9 +1241,9 @@ Rango de precio: $129 MXN a $1,719 MXN.
 - Stainless Steel Nozzle 0.4 mm Kobra 3 Max/Combo Anycubic — $909 MXN · SKU ANC-1O3T
 - Termistor de boquilla para todos los modelos de impresora 3D Ender — $179 MXN · SKU 3005030012
 
-### 4.4 Camas calientes y placas de impresión (48 piezas)
+### 4.4 Camas calientes y placas de impresión (51 piezas)
 
-Rango de precio: $479 MXN a $5,339 MXN.
+Rango de precio: $479 MXN a $6,609 MXN.
 
 - Build Plate for Photon M3 Anycubic — $959 MXN · SKU ANC-1FHO
 - Build Plate for Photon Mono X, X 6K y M3 Plus Anycubic — $1,389 MXN · SKU ANC-1FHT
@@ -1219,11 +1263,13 @@ Rango de precio: $479 MXN a $5,339 MXN.
 - Cama de vidrio para series Ender-3 y Ender-5 Pro — $749 MXN · SKU 6004010027
 - Cama magnética de impresión de doble cara para impresora K1 Max y Ender 3 V3 Plus — $1,789 MXN · SKU 4004090124
 - Cama magnética de impresión para impresora Ender 3 V3 SE/KE y otros modelos — $1,059 MXN · SKU 4004090116
+- Cama magnética de resina epoxi para impresora Creality Hi — $979 MXN · SKU 4004090139
 - Cama magnética para Ender-3, Ender-3 V2 y Ender-3 Pro — $709 MXN · SKU 6004010010
 - Cama para impresora Sermoon V1, Sermoon V1 Pro — $639 MXN · SKU 4004090076
 - Cama tipo PEI compatible con series Ender-3 y Ender-5 — $1,619 MXN · SKU 4004090039
 - Cama tipo PEI para series CR-10/CR-X y Ender-3 Max Neo — $2,269 MXN · SKU 4004090036
 - Cama térmica magnética para serie P1P — $679 MXN · Compatible: P1P · SKU FAC025
+- Combo completo de placas de efecto 3D para serie A1 mini — $1,489 MXN · Compatible: serie A1 · SKU FAP014
 - Cámara de vista en vivo para serie X2D — $1,559 MXN · Compatible: X2D · SKU CAM012
 - Cámara del cabezal de impresión para serie X2D — $949 MXN · Compatible: X2D · SKU CAM011
 - Cámara lateral para serie P2S — $949 MXN · Compatible: P2S · SKU CAM010
@@ -1249,6 +1295,7 @@ Rango de precio: $479 MXN a $5,339 MXN.
 - Placa PEI texturizada para serie A1 mini — $809 MXN · Compatible: serie A1 · SKU FAP012
 - Printing Platform for Photon Mono M7 Max Anycubic — $2,409 MXN · SKU ANC-1UMN
 - Superficie imantada compatible con X1C/P1P/P1S — $679 MXN · Compatible: P1P, P1S, X1C · SKU FAC024
+- Unidad de cama caliente compatible con a2l — $6,609 MXN · SKU FAZ066
 
 ### 4.5 AMS y alimentación de filamento (18 piezas)
 
@@ -1368,11 +1415,16 @@ Rango de precio: $199 MXN a $4,679 MXN.
 - Tope de cortador de filamento izquierdo compatible con H2D — $519 MXN · Compatible: H2D · SKU FAC101
 - Tope del cortador de filamento para P2S — $489 MXN · Compatible: P2S · SKU FAC171
 
-### 4.7 Mantenimiento: filtros, limpiadores y purga (14 piezas)
+### 4.7 Mantenimiento: filtros, limpiadores y purga (30 piezas)
 
-Rango de precio: $159 MXN a $1,129 MXN.
+Rango de precio: $159 MXN a $1,769 MXN.
 
+- 14K Texture Resin Anycubic — $1,069 MXN · SKU ANC-1FDB
+- ABS-Like Resin Pro 2 Anycubic — $869 MXN · SKU ANC-1GM0
+- Aceite lubricante Bambu Lab — $459 MXN · SKU FAZ031
 - Adhesivo para cama de impresión para Ender 3S, Ender 3 Pro, CR-20 y CR-20 Pro — $429 MXN · SKU 3007070029
+- Anycubic ABS Like 3.0 — $869 MXN · SKU ANC-1O29
+- Bio Resin Blue 1 KG Anycubic — $1,769 MXN · SKU ANC-1O4P
 - Canal de purga para serie H2 — $449 MXN · Compatible: serie H2 · SKU FAC123-V1
 - Conducto de purga compatible con serie X1 y P1 — $599 MXN · Compatible: serie P1, serie X1 · SKU FAC023
 - Conducto de purga para H2D — $649 MXN · Compatible: H2D · SKU FAC123
@@ -1381,11 +1433,22 @@ Rango de precio: $159 MXN a $1,129 MXN.
 - Filtro de aire para P2S — $529 MXN · Compatible: P2S · SKU FAC158
 - Filtro de bomba de aire compatible con serie H2 — $159 MXN · Compatible: serie H2 · SKU FAC131
 - Filtro de carbón activo para P1S y X1C — $299 MXN · Compatible: P1S, X1C · SKU AFL001
+- Grasa lubricante Bambu Lab — $309 MXN · SKU FAZ030
+- High Clear Resin Anycubic — $1,069 MXN · SKU ANC-1C0P
+- Limpiador de boquilla compatible con a2l — $319 MXN · SKU FAZ071
 - Limpiador de boquilla para A1 — $199 MXN · Compatible: A1 · SKU FAW003
 - Limpiador de boquilla para A1 mini — $299 MXN · Compatible: A1 mini · SKU FAW002
 - Limpiador de boquillas compatible con P1P, P1S, X1C y X1E — $239 MXN · Compatible: P1P, P1S, X1C, X1E · SKU FAW001
 - Limpiador de purga compatible con A1 mini y A1 — $399 MXN · Compatible: A1 mini, A1 · SKU FAC021-N
+- Limpiador de purga compatible con a2l — $789 MXN · SKU FAZ060
 - Raspador de aleación de magnesio — $749 MXN · SKU B-SA001
+- Resina Craftsman DLP 1KG Anycubic — $1,069 MXN · SKU ANC-P9R
+- Resina Estándar Anycubic 1L — $659 MXN · SKU ANC-15H8
+- Resina High Speed Anycubic 1L — $1,029 MXN · SKU ANC-WRG
+- Resina Tough 1 kg Anycubic — $1,139 MXN · SKU ANC-QDI
+- Resina+ ABS Anycubic 1L — $869 MXN · SKU ANC-VMX
+- Resina+ Water-Wash Anycubic 1L — $889 MXN · SKU ANC-VNA
+- Water-Wash ABS-Like Resin 3.0 Anycubic — $1,069 MXN · SKU ANC-1QHA
 
 ## 5. Herramientas gratuitas
 
