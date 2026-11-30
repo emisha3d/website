@@ -429,14 +429,14 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-981 piezas con existencia confirmada, listas para salir de la Ciudad de
+984 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
 comprar, porque boquillas y hotends NO son iguales entre las series A1, P1,
 X1 y H2. Emisha no es distribuidor autorizado de Bambu Lab.
 
-### 4.1 Refacciones y piezas de repuesto (646 piezas)
+### 4.1 Refacciones y piezas de repuesto (647 piezas)
 
 Rango de precio: $39 MXN a $80,989 MXN.
 
@@ -816,6 +816,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Pantalla para serie X2D — $4,719 MXN · Compatible: X2D · SKU DIS010
 - Pantalla touch para series A1 y a2l — $1,089 MXN · Compatible: A1 · SKU DIS005
 - Pantalla touch para series H2 — $4,719 MXN · Compatible: serie H2 · SKU DIS007
+- Pantalla táctil Bambu Lab compatible con serie H2 — $7,159 MXN · Compatible: serie H2 · SKU DIS007-V1
 - Pantalla táctil para A1 mini — $869 MXN · Compatible: A1 mini · SKU DIS003
 - Paquete de cables de comunicación de tarjeta MC a ac 4 en 1 para serie X1E — $269 MXN · Compatible: X1E · SKU CAB022
 - Paquete de cables MC AP 2 en 1 para P2S — $369 MXN · Compatible: P2S · SKU CAB044
@@ -1087,7 +1088,7 @@ Rango de precio: $39 MXN a $80,989 MXN.
 - Ventilador regulador de temperatura de la cámara compatible con X1E — $1,529 MXN · Compatible: X1E · SKU FAF008
 - Vidrio lateral para H2D y H2C — $729 MXN · Compatible: H2D, H2C · SKU FAS041
 
-### 4.2 Hotends, extrusores y cabezales (110 piezas)
+### 4.2 Hotends, extrusores y cabezales (111 piezas)
 
 Rango de precio: $129 MXN a $17,709 MXN.
 
@@ -1192,6 +1193,7 @@ Rango de precio: $129 MXN a $17,709 MXN.
 - Sensor de temperatura calefactor hotend 24 V 40 W compatible con series Ender, CR, CT y Sermoon — $339 MXN · SKU 4004060033
 - Servo motor 3513 para extrusor compatible con H2D — $1,889 MXN · Compatible: H2D · SKU FAM012
 - Servomotor 3508 para extrusor compatible con P2S — $1,889 MXN · Compatible: P2S · SKU FAM018
+- Silicón para hotend de inducción — $209 MXN · SKU FAH067-V1
 - Tapa frontal de extrusor para series A1 — $199 MXN · Compatible: A1 · SKU FAE019
 - Tarjeta de conexión del conjunto de calentamiento del hotend para serie X2D — $839 MXN · Compatible: X2D · SKU DLB065
 - Tarjeta de conexión del extrusor para serie X2D — $839 MXN · Compatible: X2D · SKU DLB066
@@ -1322,13 +1324,14 @@ Rango de precio: $249 MXN a $10,579 MXN.
 - Wash & Cure 3 Plus Anycubic — $5,849 MXN · SKU ANC-11IA
 - Wash & Cure Max Anycubic — $10,539 MXN · SKU ANC-XI6
 
-### 4.6 Filamento Bambu Lab y accesorios de filamento (90 piezas)
+### 4.6 Filamento Bambu Lab y accesorios de filamento (91 piezas)
 
 Rango de precio: $199 MXN a $4,679 MXN.
 
 - Bambu Lab-TPU-85a-no-51305 — $1,299 MXN · SKU BAMBULAB-TPU-85A-NO-51305
 - Bloqueador de filamento para boquilla compatible con H2D — $279 MXN · Compatible: H2D · SKU FAC090
 - Buffer de filamento compatible con H2D — $1,409 MXN · Compatible: H2D · SKU SA009
+- Buffer de filamento compatible con serie H2 — $1,539 MXN · Compatible: serie H2 · SKU SA009-V1
 - Buffer de filamento para Bambu Lab H2S — $1,219 MXN · Compatible: H2S · SKU SA010
 - Buffer de filamento para P2S — $979 MXN · Compatible: P2S · SKU SA011
 - Filamento Bambu Lab ABS GF blanco 1.75 mm 1 kg — $979 MXN · SKU BAMBULAB-ABS-GF-BLANCO
