@@ -4,7 +4,7 @@
     <title>Emisha — filamento, refacciones y placas para impresión 3D</title>
     <link>https://www.emisha.com.mx/tienda/</link>
     <description>Catálogo de Emisha: filamento propio 1.75 mm, hotends, boquillas, placas de impresión y refacciones Bambu Lab. Inventario en Ciudad de México, envío a todo México.</description>
-    <lastBuildDate>2026-12-01</lastBuildDate>
+    <lastBuildDate>2026-12-02</lastBuildDate>
     <item>
       <g:id>EMI-PL-NEO-257</g:id>
       <title><![CDATA[Placa Emisha Neo Ultra Sticky 257 × 257 mm]]></title>
@@ -695,7 +695,7 @@
       <link>https://www.emisha.com.mx/refacciones/accesorio-ams-permite-utilizar-4-filamentos-en-una-sola-ams/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-AMS.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>7769.00 MXN</g:price>
+      <g:price>8249.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-AMS</g:mpn>
@@ -709,7 +709,7 @@
       <link>https://www.emisha.com.mx/refacciones/sistema-de-alimentacion-automatica-de-filamento-ams-2-pro/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-AMS-2-PRO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>9989.00 MXN</g:price>
+      <g:price>10629.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-AMS-2-PRO</g:mpn>
@@ -723,7 +723,7 @@
       <link>https://www.emisha.com.mx/refacciones/version-especializada-de-ams-para-materiales-de-alta-ht/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-AMS-HT.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5069.00 MXN</g:price>
+      <g:price>5379.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-AMS-HT</g:mpn>
@@ -1231,6 +1231,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-LITE-AZUL</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-LITE-BEIG-MA</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA Lite beige mate 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA Lite beige mate 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-beige-mate-1-75-mm-1-kg-beig-ma/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-LITE-BEIG-MA</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>429.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-LITE-BEIG-MA</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -2067,7 +2081,7 @@
       <link>https://www.emisha.com.mx/refacciones/cable-del-cabezal-de-herramientas-a-la-placa-mc-cab038/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/CAB038.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>289.00 MXN</g:price>
+      <g:price>229.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>CAB038</g:mpn>
@@ -2417,7 +2431,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-de-alimentacion-para-ams-2-pro-dlb023/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB023.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>739.00 MXN</g:price>
+      <g:price>509.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB023</g:mpn>
@@ -2459,7 +2473,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-ap-impresora-110-v-compatible-con-h2d-h2s-dlb027/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB027.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>6169.00 MXN</g:price>
+      <g:price>6139.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB027</g:mpn>
@@ -2879,7 +2893,7 @@
       <link>https://www.emisha.com.mx/refacciones/palanca-cortadora-de-filamento-fac004-n/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC004-N.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>259.00 MXN</g:price>
+      <g:price>209.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC004-N</g:mpn>
@@ -3453,7 +3467,7 @@
       <link>https://www.emisha.com.mx/refacciones/tensor-del-eje-z-compatible-con-serie-x1-y-p1-fac052/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC052.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>289.00 MXN</g:price>
+      <g:price>229.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC052</g:mpn>
@@ -4097,7 +4111,7 @@
       <link>https://www.emisha.com.mx/refacciones/cabezal-de-herramienta-con-ensamblaje-de-eje-x-fac132/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC132.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>17709.00 MXN</g:price>
+      <g:price>17719.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC132</g:mpn>
@@ -4293,7 +4307,7 @@
       <link>https://www.emisha.com.mx/refacciones/conjunto-del-eje-x-para-p2s-fac172/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC172.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1959.00 MXN</g:price>
+      <g:price>1909.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC172</g:mpn>
@@ -4307,7 +4321,7 @@
       <link>https://www.emisha.com.mx/refacciones/polea-loca-para-p2s-fac173/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC173.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>439.00 MXN</g:price>
+      <g:price>379.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC173</g:mpn>
@@ -4321,7 +4335,7 @@
       <link>https://www.emisha.com.mx/refacciones/tensor-de-banda-xy-para-p2s-fac174/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC174.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>369.00 MXN</g:price>
+      <g:price>289.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC174</g:mpn>
@@ -4391,7 +4405,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-del-cabezal-de-herramientas-th-compatible-con-p1p-fae003/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAE003.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1309.00 MXN</g:price>
+      <g:price>1299.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAE003</g:mpn>
@@ -4805,20 +4819,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>FAE039</g:id>
-      <title><![CDATA[Cubierta frontal de la unidad extrusora compatible con P2S]]></title>
-      <description><![CDATA[Cubierta frontal de la unidad extrusora compatible con P2S. la P2S. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/cubierta-frontal-de-la-unidad-extrusora-compatible-fae039/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAE039.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>399.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>FAE039</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>FAE043</g:id>
       <title><![CDATA[Cabezal de herramientas con conjunto eje X para Bambu Lab H2S]]></title>
       <description><![CDATA[Cabezal de herramientas con conjunto eje X para Bambu Lab H2S. la H2S. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -4937,7 +4937,7 @@
       <link>https://www.emisha.com.mx/refacciones/ventilador-de-enfriamiento-de-hotend-compatible-con-a1-faf007/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAF007.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>749.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAF007</g:mpn>
@@ -6225,7 +6225,7 @@
       <link>https://www.emisha.com.mx/refacciones/puerta-de-cristal-compatible-con-p1s-x1c-y-x1e-fas002/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAS002.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1309.00 MXN</g:price>
+      <g:price>1299.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAS002</g:mpn>
@@ -6687,7 +6687,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-ventilacion-superior-automatica-compatible-fas048/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAS048.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>439.00 MXN</g:price>
+      <g:price>379.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAS048</g:mpn>
@@ -6883,7 +6883,7 @@
       <link>https://www.emisha.com.mx/refacciones/puerta-frontal-de-vidrio-para-p2s-fas070/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAS070.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1379.00 MXN</g:price>
+      <g:price>1329.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAS070</g:mpn>
@@ -6897,7 +6897,7 @@
       <link>https://www.emisha.com.mx/refacciones/panel-trasero-para-p2s-fas071/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAS071.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>949.00 MXN</g:price>
+      <g:price>869.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAS071</g:mpn>
@@ -8255,7 +8255,7 @@
       <link>https://www.emisha.com.mx/refacciones/marcador-de-area-de-referencia-de-la-plataforma-laser-sla008/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SLA008.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>219.00 MXN</g:price>
+      <g:price>199.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SLA008</g:mpn>
@@ -11307,7 +11307,7 @@
       <link>https://www.emisha.com.mx/refacciones/conector-de-tubo-ptfe-para-soporte-de-bobina-fac184/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC184.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>289.00 MXN</g:price>
+      <g:price>229.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC184</g:mpn>
@@ -11433,7 +11433,7 @@
       <link>https://www.emisha.com.mx/refacciones/correa-x-y-y-para-serie-h2s-fac145/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC145.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>729.00 MXN</g:price>
+      <g:price>689.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC145</g:mpn>
@@ -11503,7 +11503,7 @@
       <link>https://www.emisha.com.mx/refacciones/cubierta-para-tarjeta-ap-para-serie-p2s-y-x2d-dlb049-v2/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB049-V2.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>439.00 MXN</g:price>
+      <g:price>379.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB049-V2</g:mpn>
@@ -12721,7 +12721,7 @@
       <link>https://www.emisha.com.mx/refacciones/soporte-de-bobina-para-serie-p2s-y-x2d-fac183/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC183.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>369.00 MXN</g:price>
+      <g:price>319.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC183</g:mpn>
@@ -12791,7 +12791,7 @@
       <link>https://www.emisha.com.mx/refacciones/tapa-inferior-para-serie-a1-mini-fas012/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAS012.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>439.00 MXN</g:price>
+      <g:price>379.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAS012</g:mpn>
@@ -14689,20 +14689,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PLA-LITE-BEIG-MA</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA Lite beige mate 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA Lite beige mate 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-beige-mate-1-75-mm-1-kg-beig-ma/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-LITE-BEIG-MA</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>429.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-LITE-BEIG-MA</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-PLA-LITE-CYAN</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA Lite cyan 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA Lite cyan 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -15147,6 +15133,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC046</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>FAE039</g:id>
+      <title><![CDATA[Cubierta frontal de la unidad extrusora compatible con P2S]]></title>
+      <description><![CDATA[Cubierta frontal de la unidad extrusora compatible con P2S. la P2S. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/cubierta-frontal-de-la-unidad-extrusora-compatible-fae039/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAE039.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>399.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>FAE039</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
