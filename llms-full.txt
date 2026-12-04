@@ -146,7 +146,7 @@ Página: https://www.emisha.com.mx/reparacion/mantenimiento-preventivo/
   eje Z, tensión de correas, revisión de extrusor y hotend, limpieza del
   cortador y del camino del filamento, actualización de firmware (opcional),
   calibración completa, impresión de prueba y reporte con fotos.
-- Referencia: cada 6 meses o 500 horas de impresión, lo que llegue primero.
+- Referencia: cada 6 meses o 1000 horas de impresión, lo que llegue primero.
 
 Cómo funciona en el taller:
 - Qué incluye la mano de obra: desmontaje, limpieza y desobstrucción, ajustes
