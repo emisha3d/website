@@ -633,7 +633,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Cubierta trasera del cabezal de impresión para serie X2D — $289 MXN · Compatible: X2D · SKU FAE054
 - Cubierta trasera del cabezal para H2S — $299 MXN · Compatible: H2S · SKU FAE030
 - Cubierta trasera del cabezal para P2S — $389 MXN · Compatible: P2S · SKU FAE037
-- Cubierta trasera del extrusor compatible con a2l — $469 MXN · SKU FAE065
+- Cubierta trasera del extrusor compatible con a2l — $479 MXN · SKU FAE065
 - Cuchilla de punta fina compatible con H2D — $1,319 MXN · Compatible: H2D · SKU SCA003
 - Cámara de boquilla compatible con H2D y láser H2D — $1,659 MXN · Compatible: H2D · SKU CAM008
 - Cámara de vigilancia para X1C — $2,269 MXN · Compatible: X1C · SKU CAM001
@@ -642,7 +642,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Cámara del cabezal de herramientas (1080p, 30 fps) compatible con H2D, H2S y láser H2D y H2S — $1,019 MXN · Compatible: H2D, H2S · SKU FAC092
 - Cámara para A1 mini — $1,019 MXN · Compatible: A1 mini · SKU CAM003
 - Cámara superior tipo birds eye — $1,669 MXN · SKU CAM007-V2
-- Distribuidor de filamento del cabezal compatible con a2l — $499 MXN · SKU FAE060
+- Distribuidor de filamento del cabezal compatible con a2l — $509 MXN · SKU FAE060
 - DLB014 — $1,669 MXN · SKU DLB014
 - DLB019-n — $439 MXN · SKU DLB019-N
 - Driver de motor para Halot-Sky — $2,269 MXN · SKU 3102070096
@@ -724,7 +724,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Kit de tornillos compatible con serie A1 y AMS Lite — $439 MXN · Compatible: serie A1, AMS lite · SKU SCR003
 - Kit de tornillos para series H2 — $369 MXN · Compatible: serie H2 · SKU SCR005
 - Kit de ventilación superior automática compatible con H2D — $379 MXN · Compatible: H2D · SKU FAS048
-- Kit pantalla LCD para Halot-Sky versión 2022 — $10,349 MXN · SKU 4001150013
+- Kit pantalla LCD para Halot-Sky versión 2022 — $10,479 MXN · SKU 4001150013
 - Kit pantalla para Halot-Sky — $10,509 MXN · SKU 4001150003
 - Kit para principiantes maker — $439 MXN · SKU B-ZC002
 - Kobra 3 Max Motherboard Anycubic — $679 MXN · SKU ANC-1X4S
@@ -745,17 +745,17 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - M5S Pro LCD Screen — $6,079 MXN · SKU ANC-170D
 - Marcador de área de referencia de la plataforma láser compatible con H2D y H2S — $199 MXN · Compatible: H2D, H2S · SKU SLA008
 - Mono 2 Resin Vat Anycubic — $1,489 MXN · SKU ANC-1FMC
-- Motherboard Halot-Mage Pro — $3,939 MXN · SKU 4002020064
+- Motherboard Halot-Mage Pro — $3,989 MXN · SKU 4002020064
 - Motherboard Kobra 3/Kobra 3 Combo Anycubic — $2,999 MXN · SKU ANC-1KHU
 - Motor a pasos para impresora 3D compatible con series CR y series Ender — $889 MXN · SKU 3005020018
-- Motor a3508 del extrusor compatible con a2l — $2,359 MXN · SKU FAM025
+- Motor a3508 del extrusor compatible con a2l — $2,389 MXN · SKU FAM025
 - Motor de alimentación para AMS Lite — $369 MXN · Compatible: AMS lite · SKU SAA017
 - Motor de asistencia interna 3520 compatible con AMS 2 Pro y AMS HT — $1,309 MXN · Compatible: AMS 2 Pro, AMS HT · SKU FAM013
 - Motor de extrusión compatible con serie A1 — $659 MXN · Compatible: serie A1 · SKU FAM008
 - Motor de extrusor compatible con P1P, P1S, X1, X1C y X1E — $869 MXN · Compatible: P1P, P1S, X1, X1C, X1E · SKU FAM002
 - Motor del eje X compatible con a2l — $1,749 MXN · SKU FAM028
 - Motor del eje Y compatible con a2l — $2,309 MXN · SKU FAM027
-- Motor del eje Z compatible con a2l — $1,599 MXN · SKU FAM026
+- Motor del eje Z compatible con a2l — $1,619 MXN · SKU FAM026
 - Motor del eje Z para P2S — $869 MXN · Compatible: P2S · SKU FAM021
 - Motor del extrusor para H2S — $2,949 MXN · Compatible: H2S · SKU FAM019
 - Motor eje X para A1 — $869 MXN · Compatible: A1 · SKU FAM009
@@ -812,7 +812,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Pantalla de alta resolución compatible con P1P y P1S — $1,019 MXN · Compatible: P1P, P1S · SKU DIS002
 - Pantalla de alta resolución para series X1 — $4,719 MXN · Compatible: X1 · SKU DIS006
 - Pantalla de alta resolución para X1C y X1E — $6,389 MXN · Compatible: X1C, X1E · SKU DIS001
-- Pantalla de impresión para Halot-Lite — $7,829 MXN · SKU 4001150005
+- Pantalla de impresión para Halot-Lite — $7,929 MXN · SKU 4001150005
 - Pantalla LCD original compatible con series Ender 3 — $2,159 MXN · SKU 4001050009
 - Pantalla para serie P2S — $4,059 MXN · Compatible: P2S · SKU DIS009
 - Pantalla para serie X2D — $4,719 MXN · Compatible: X2D · SKU DIS010
@@ -882,7 +882,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Placa fría super track compatible con H2 — $3,739 MXN · Compatible: serie H2 · SKU FAP040-V1
 - Placa madre para A1 — $3,439 MXN · Compatible: A1 · SKU DLB006
 - Placa madre para A1 — $2,429 MXN · Compatible: A1 · SKU DLB006-V2
-- Placa MC compatible con H2D, H2S y láser H2D y H2S — $3,339 MXN · Compatible: H2D, H2S · SKU DLB029
+- Placa MC compatible con H2D, H2S y láser H2D y H2S — $3,389 MXN · Compatible: H2D, H2S · SKU DLB029
 - Placa MC compatible con serie X1 — $2,109 MXN · Compatible: serie X1 · SKU FAC006
 - Placa MC para P2S — $2,029 MXN · Compatible: P2S · SKU DLB052
 - Placa MC para series H2 — $2,539 MXN · Compatible: serie H2 · SKU DLB029-V1
@@ -986,7 +986,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Tarjeta de extrusor compatible con P1S y P1P — $439 MXN · Compatible: P1P, P1S · SKU FAE002
 - Tarjeta de interfaz de red y conexión AMS para serie X1E — $1,379 MXN · Compatible: X1E, AMS · SKU DLB003
 - Tarjeta interfaz de red para serie X1E — $1,239 MXN · Compatible: X1E · SKU DLB002
-- Tarjeta madre para AMS (V2) — $2,669 MXN · Compatible: AMS · SKU SAA024
+- Tarjeta madre para AMS (V2) — $2,699 MXN · Compatible: AMS · SKU SAA024
 - Tarjeta MC compatible con P1P y P1S — $2,109 MXN · Compatible: P1P, P1S · SKU FAC007
 - Tarjeta MC para serie X2D — $2,829 MXN · Compatible: X2D · SKU DLB071
 - Tarjeta micro SD de 32 gb para A1, serie X1 y P1 — $469 MXN · Compatible: A1, serie P1, serie X1 · SKU FAZ015
@@ -1026,14 +1026,14 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Tubo de teflón 1 m para todos los modelos de impresoras 3D Creality — $219 MXN · SKU 3006040006
 - Tubo de teflón Capricorn para impresoras 3D FDM Creality — $419 MXN · SKU 6004010005
 - Tubo de teflón PTFE para impresoras 3D FDM Creality — $339 MXN · SKU 4004200025
-- Tubo de ventilación para Halot Mage Pro — $1,039 MXN · SKU 4004010241
+- Tubo de ventilación para Halot Mage Pro — $1,059 MXN · SKU 4004010241
 - Tubo PTFE conector para series A1 — $289 MXN · Compatible: A1 · SKU FAC051
 - Unidad alimentadora AMS 2 Pro — $1,309 MXN · Compatible: AMS 2 Pro · SKU SAA035-V1
 - Unidad alimentadora AMS con sensor hall — $1,159 MXN · Compatible: AMS · SKU SA001-F1H-V2
 - Unidad calefactora AMS 2 Pro para ranuras 3 y 4 — $1,159 MXN · Compatible: AMS 2 Pro · SKU SAA040
 - Unidad calefactora AMS HT — $2,259 MXN · Compatible: AMS HT · SKU SAA052
 - Unidad calefactora de cámara compatible con serie H2 — $2,249 MXN · Compatible: serie H2 · SKU FAC118
-- Unidad calefactora de cámara para serie H2 — $5,149 MXN · Compatible: serie H2 · SKU FAC119
+- Unidad calefactora de cámara para serie H2 — $5,219 MXN · Compatible: serie H2 · SKU FAC119
 - Unidad de alimentación de AMS compatible con P1P, P1S y X1C — $289 MXN · Compatible: P1P, P1S, X1C, AMS · SKU SA001-F2H
 - Unidad de calentador de cámara para X1E — $4,429 MXN · Compatible: X1E · SKU FAC038
 - Unidad de calentamiento para slots 1 y 2 de AMS 2 Pro — $1,159 MXN · Compatible: AMS 2 Pro · SKU SAA039
@@ -1056,7 +1056,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Unidad derecha de alimentación para AMS Lite (3 y 4) — $2,249 MXN · Compatible: AMS lite · SKU SAA007
 - Unidad derecha de embudo de filamento para AMS Lite — $579 MXN · Compatible: AMS lite · SKU SAA023
 - Unidad dual de extrusión compatible con H2D y H2C — $5,589 MXN · Compatible: H2D, H2C · SKU FAE044
-- Unidad extrusora compatible con a2l — $3,249 MXN · SKU FAE068
+- Unidad extrusora compatible con a2l — $3,289 MXN · SKU FAE068
 - Unidad extrusora de acero endurecido compatible con serie P1 — $1,159 MXN · Compatible: serie P1 · SKU FAE016
 - Unidad extrusora de acero endurecido para X1C — $1,449 MXN · Compatible: X1C · SKU FAE017
 - Unidad extrusora para A1 — $1,089 MXN · Compatible: A1 · SKU FAE014-N
@@ -1073,7 +1073,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Ventilador de circulacion de calor de la cámara compatible con serie H2 — $869 MXN · Compatible: serie H2 · SKU FAF018
 - Ventilador de enfriamento de hotend compatible con A1 mini y A1 — $749 MXN · Compatible: A1 mini, A1 · SKU FAF007
 - Ventilador de enfriamento de piezas compatible con A1 mini y A1 — $439 MXN · Compatible: A1 mini, A1 · SKU FAF006
-- Ventilador de enfriamiento de pieza compatible con a2l — $759 MXN · SKU FAF026
+- Ventilador de enfriamiento de pieza compatible con a2l — $769 MXN · SKU FAF026
 - Ventilador de enfriamiento del hotend compatible con a2l — $769 MXN · SKU FAF027
 - Ventilador de enfriamiento para hotend compatible con H2D — $729 MXN · Compatible: H2D · SKU FAF014
 - Ventilador de enfriamiento para pieza compatible con H2D — $729 MXN · Compatible: H2D · SKU FAF013
@@ -1120,7 +1120,7 @@ Rango de precio: $129 MXN a $17,719 MXN.
 - Ensamble de calentador de hotend derecho compatible con H2D — $979 MXN · Compatible: H2D · SKU FAH029
 - Ensamble de calentador de hotend izquierdo compatible con H2D — $979 MXN · Compatible: H2D · SKU FAH028-V1
 - Ensamble de calentamiento del hotend para series A1 — $699 MXN · Compatible: A1 · SKU FAH012
-- Ensamble de engranajes del extrusor compatible con a2l — $669 MXN · SKU FAE062
+- Ensamble de engranajes del extrusor compatible con a2l — $679 MXN · SKU FAE062
 - Extruder Kobra S1 Anycubic — $899 MXN · SKU ANC-1RFK
 - Extruder Kobra S1 Max Anycubic — $449 MXN · SKU ANC-1RFN
 - Extrusor auxiliar para serie X2D — $1,399 MXN · Compatible: X2D · SKU FAE049
