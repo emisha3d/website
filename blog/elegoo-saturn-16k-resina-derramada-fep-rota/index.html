@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elegoo Saturn 16K: se rompió la FEP, se regó la resina y después de abrirla ya no pasa la autocomprobación | Blog Emisha</title>
+<meta name="description" content="Caso real del taller: una Elegoo Saturn 16K con resina regada por dentro después de que se rompió la película FEP. Al abrirla para limpiarla dejó de pasar la autocomprobación. Encontramos el motor del eje Z suelto y el marco de la tina mal armado. Qué revisar antes de abrir una impresora de resina.">
+<link rel="canonical" href="https://www.emisha.com.mx/blog/elegoo-saturn-16k-resina-derramada-fep-rota/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Emisha">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Elegoo Saturn 16K: se rompió la FEP, se regó la resina y después de abrirla ya no pasa la autocomprobación">
+<meta property="og:description" content="Caso real del taller: una Elegoo Saturn 16K con resina regada por dentro después de que se rompió la película FEP. Al abrirla para limpiarla dejó de pasar la autocomprobación. Encontramos el motor del eje Z suelto y el marco de la tina mal armado. Qué revisar antes de abrir una impresora de resina.">
+<meta property="og:url" content="https://www.emisha.com.mx/blog/elegoo-saturn-16k-resina-derramada-fep-rota/">
+<meta property="og:image" content="https://www.emisha.com.mx/assets/img/blog/elegoo-saturn-16k-resina-derramada-fep-rota/saturn-16k-armada-con-tina.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/emisha-logo-512.png">
+<link rel="stylesheet" href="../../assets/css/styles.css?v=663641aa">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.emisha.com.mx/blog/elegoo-saturn-16k-resina-derramada-fep-rota/#post",
+      "url": "https://www.emisha.com.mx/blog/elegoo-saturn-16k-resina-derramada-fep-rota/",
+      "headline": "Elegoo Saturn 16K: se rompió la FEP, se regó la resina y después de abrirla ya no pasa la autocomprobación",
+      "description": "Caso real del taller: una Elegoo Saturn 16K con resina regada por dentro después de que se rompió la película FEP. Al abrirla para limpiarla dejó de pasar la autocomprobación. Encontramos el motor del eje Z suelto y el marco de la tina mal armado. Qué revisar antes de abrir una impresora de resina.",
+      "image": "https://www.emisha.com.mx/assets/img/blog/elegoo-saturn-16k-resina-derramada-fep-rota/saturn-16k-armada-con-tina.webp",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "es-MX",
+      "articleSection": "Caso del taller",
+      "keywords": "Elegoo Saturn 16K, FEP rota, resina derramada, impresora de resina no pasa autocomprobación, motor eje Z, tanque de resina no detectado, reparación impresora de resina CDMX",
+      "author": {
+        "@id": "https://www.emisha.com.mx/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.emisha.com.mx/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.emisha.com.mx/blog/elegoo-saturn-16k-resina-derramada-fep-rota/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.emisha.com.mx/blog/elegoo-saturn-16k-resina-derramada-fep-rota/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.emisha.com.mx/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.emisha.com.mx/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Elegoo Saturn 16K: se rompió la FEP, se regó la resina y después de abrirla ya no pasa la autocomprobación",
+          "item": "https://www.emisha.com.mx/blog/elegoo-saturn-16k-resina-derramada-fep-rota/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname)r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../" aria-label="Emisha — inicio">
+      <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:34px;width:auto">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-productos">Productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-productos">
+          <a href="../../liquid-ultra/">Liquid Ultra</a>
+          <a href="../../filamentos/">Filamentos</a>
+          <a href="../../hotends/">Hotends</a>
+          <a href="../../placas/">Placas</a>
+          <a href="../../bambulab/">Bambu Lab</a>
+          <a href="../../refacciones/">Refacciones pieza por pieza</a>
+        </div>
+      </div>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-servicios">Servicios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-servicios">
+          <a href="../../servicios/">Servicios y reparación</a>
+          <a href="../../reparacion/mantenimiento-preventivo/">Mantenimiento preventivo</a>
+          <a href="../../impresion-3d-cdmx/">Impresión 3D en CDMX</a>
+          <a href="../../renta/">Renta de impresoras</a>
+          <a href="../../cotizador/">Cotizar pieza</a>
+          <a href="../../servicios/cotizador-laser/">Cotizar corte láser</a>
+        </div>
+      </div>
+      <a href="../../reparacion/">Agendar reparación</a>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-herramientas">Herramientas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-herramientas">
+          <a href="../../cortador/">Cortador</a>
+          <a href="../../calculadora/">Calculadora</a>
+        </div>
+      </div>
+      <a href="../../blog/" aria-current="page">Blog</a>
+      <a href="../../diseno/">Diseño</a>
+      <a href="../../contacto/">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section">
+    <div class="wrap">
+
+      <div class="post-header">
+        <span class="eyebrow eyebrow--accent">Caso del taller</span>
+        <h1>Elegoo Saturn 16K: se rompió la FEP, se regó la resina y después de abrirla ya no pasa la autocomprobación</h1>
+        <p class="muted"><time datetime="2026-12-04">4 de diciembre de 2026</time> · Caso del taller</p>
+        <p class="lede">La película FEP se rompió a media impresión y la resina empezó a escurrir por dentro de la impresora hasta el mueble. El dueño hizo lo lógico: la abrió para limpiarla y secarla. Al cerrarla, la impresora se quedaba atorada en la autocomprobación, justo en el motor del eje Z y el tanque de resina.</p>
+      </div>
+
+      <div class="hero__figure">
+        <img src="../../assets/img/blog/elegoo-saturn-16k-resina-derramada-fep-rota/saturn-16k-armada-con-tina.webp"
+             alt="Elegoo Saturn 16K armada de nuevo en el taller, con la tina de resina en su lugar"
+             width="1200" height="1600" fetchpriority="high">
+      </div>
+
+      <div class="prose">
+
+        <h2>El síntoma</h2>
+        <p>Antes de abrirla, la impresora funcionaba. Tenía resina por dentro, pero imprimía. Después de desarmarla para limpiarla, la pantalla encendía bien, pero la autocomprobación se detenía al revisar el motor del eje Z y el estado del tanque de resina.</p><p>Es una situación muy común: la falla original ya no es la resina, sino algo que quedó mal al volver a armar. Y en una impresora de resina hay piezas que se mueven de lugar con facilidad cuando se trabaja con guantes y prisa.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/elegoo-saturn-16k-resina-derramada-fep-rota/autocomprobacion-con-fallas.webp" width="1200" height="1600"
+               loading="lazy" decoding="async" alt="Así marcaba la autocomprobación al llegar: varios puntos en rojo.">
+          <figcaption>Así marcaba la autocomprobación al llegar: varios puntos en rojo.</figcaption>
+        </figure>
+        <h2>Primero, la resina</h2>
+        <p>Desarmamos la mayor parte de la impresora y limpiamos los restos de resina fresca de la base, las paredes y las esquinas de la carcasa. Revisamos tarjetas, cables y motores buscando daño por resina. No encontramos componentes afectados: la resina se había quedado en la carcasa y no llegó a la electrónica.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/elegoo-saturn-16k-resina-derramada-fep-rota/resina-escurrida-en-la-base.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="Resina escurrida en la base interior de la impresora.">
+          <figcaption>Resina escurrida en la base interior de la impresora.</figcaption>
+        </figure>
+        <h2>Lo que de verdad la detenía</h2>
+        <p>Con la impresora abierta aparecieron tres cosas que no tenían que ver con la resina, sino con el armado:</p><ul><li><strong>El motor del eje Z estaba suelto.</strong> Se había desmontado y no tenía los tornillos para regresarlo a su lugar, así que estaba caído hasta abajo. Le pusimos tornillos nuevos y lo montamos en su posición correcta.</li><li><strong>El conector de listón de la pantalla estaba mal asegurado</strong> y arrugado. Lo acomodamos y lo aseguramos; en las pruebas no dio problemas.</li><li><strong>El marco de la tina estaba mal ensamblado.</strong> Una parte quedaba elevada y no dejaba pasar los pines de contacto del tanque, por eso la impresora no detectaba la tina. Lo armamos de nuevo en la posición correcta.</li></ul>
+        <figure class="foto">
+          <img src="../../assets/img/blog/elegoo-saturn-16k-resina-derramada-fep-rota/motor-eje-z-suelto.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="El motor del eje Z (marcado) suelto, hasta abajo, sin tornillos.">
+          <figcaption>El motor del eje Z (marcado) suelto, hasta abajo, sin tornillos.</figcaption>
+        </figure>
+        <figure class="foto">
+          <img src="../../assets/img/blog/elegoo-saturn-16k-resina-derramada-fep-rota/motor-eje-z-en-su-lugar.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="El motor del eje Z ya montado en su lugar con tornillos nuevos.">
+          <figcaption>El motor del eje Z ya montado en su lugar con tornillos nuevos.</figcaption>
+        </figure>
+        <figure class="foto">
+          <img src="../../assets/img/blog/elegoo-saturn-16k-resina-derramada-fep-rota/marco-tina-zona-elevada.webp" width="1200" height="1600"
+               loading="lazy" decoding="async" alt="Vista inferior de la tina: el marco tenía una zona elevada que tapaba los contactos.">
+          <figcaption>Vista inferior de la tina: el marco tenía una zona elevada que tapaba los contactos.</figcaption>
+        </figure>
+        <figure class="foto">
+          <img src="../../assets/img/blog/elegoo-saturn-16k-resina-derramada-fep-rota/pines-tina-pasan-por-el-marco.webp" width="1200" height="1600"
+               loading="lazy" decoding="async" alt="Con el marco bien armado, los pines de contacto del tanque ya pasan sin problema.">
+          <figcaption>Con el marco bien armado, los pines de contacto del tanque ya pasan sin problema.</figcaption>
+        </figure>
+        <h2>Las pruebas</h2>
+        <p>Con todo armado, la autocomprobación salió completa en verde. Después hicimos una prueba en seco, moviendo los ejes sin resina, para confirmar que el eje Z sube y baja bien y que la impresora reconoce la tina.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/elegoo-saturn-16k-resina-derramada-fep-rota/autocomprobacion-correcta.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="La autocomprobación ya en verde, con la tina colocada.">
+          <figcaption>La autocomprobación ya en verde, con la tina colocada.</figcaption>
+        </figure>
+        <h2>Si se te rompió la FEP: qué hacer</h2>
+        <ol><li><strong>Detén la impresión y apaga la impresora</strong> en cuanto veas resina debajo de la tina. Si sigue imprimiendo, la resina sigue bajando.</li><li><strong>Limpia por fuera primero</strong> con guantes y alcohol isopropílico: la pantalla LCD, la base y alrededor de la tina. La resina fresca se limpia; la que se cura con la luz se queda pegada.</li><li><strong>Si vas a abrirla, toma fotos de cada paso</strong> antes de quitar un tornillo o un conector. Es la forma más fácil de armarla igual.</li><li><strong>Guarda los tornillos por zona</strong>, en bolsitas o vasos separados. Un motor sin sus tornillos fue justo lo que detuvo esta impresora.</li><li><strong>No fuerces el marco de la tina.</strong> Si al cerrarla la tina no asienta plana o la impresora no la detecta, algo quedó mal armado.</li></ol><p>Si ya la abriste y no pasa la autocomprobación, no sigas desarmando. Tráela con lo que tengas, aunque sean piezas sueltas, y te decimos qué quedó fuera de lugar.</p>
+
+        <h2>Sigue leyendo</h2>
+        <ul>
+          <li><a href="../../reparacion/">Agendar reparación</a></li>
+          <li><a href="../../reparacion/envio/">Envío de tu impresora al taller</a></li>
+          <li><a href="../../reparacion/mantenimiento-preventivo/">Mantenimiento preventivo</a></li>
+          <li><a href="../../reparacion/fallas/">Fallas comunes de impresoras 3D</a></li>
+        </ul>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="eyebrow eyebrow--accent">Taller Emisha · CDMX</span>
+        <h2>¿Tu impresora tiene algo parecido?</h2>
+        <p>Diagnóstico en el taller con fotos de lo que encontramos y la cotización antes de
+          cambiar cualquier pieza. Recibimos impresoras de todo México por paquetería.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent btn--lg" href="../../reparacion/">Agendar reparación</a>
+          <a class="btn btn--ghost btn--lg" href="https://wa.me/525575639255?text=Hola%2C%20mi%20Elegoo%20Saturn%2016K%20tiene%20una%20falla%2C%20%C2%BFme%20pueden%20ayudar%3F" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:32px;width:auto">
+        <p>Compuesto térmico de metal líquido y filamento para impresión 3D. Inventario en
+          Ciudad de México, envío a todo el país.</p>
+      </div>
+      <div>
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../../liquid-ultra/">Liquid Ultra</a></li>
+          <li><a href="../../liquid-ultra/#mundial">Edición Mundial</a></li>
+          <li><a href="../../filamentos/">Filamentos 1.75 mm</a></li>
+          <li><a href="../../hotends/">Hotends y boquillas</a></li>
+          <li><a href="../../placas/">Placas de impresión</a></li>
+          <li><a href="../../bambulab/">Refacciones Bambu Lab</a></li>
+          <li><a href="../../servicios/">Servicios y reparación</a></li>
+          <li><a href="../../impresion-3d-cdmx/">Impresión 3D en CDMX</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Herramientas</h4>
+        <ul>
+          <li><a href="../../liquid-ultra/#aplicacion">Cómo aplicar</a></li>
+          <li><a href="../../liquid-ultra/#seguridad">Seguridad</a></li>
+          <li><a href="../../liquid-ultra/#faq">Preguntas frecuentes</a></li>
+          <li><a href="../../assets/docs/emisha-liquid-ultra-sds.pdf">Hoja de seguridad (PDF)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/525575639255" target="_blank" rel="noopener">WhatsApp +52 55 7563 9255</a></li>
+          <li><a href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Tienda MercadoLibre</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Emisha Design And Consulting S.A. de C.V. · RFC EDC140515CJ7</span>
+      <span class="footer-legal"><a href="../../terminos/">Términos y condiciones</a> · <a href="../../privacidad/">Aviso de privacidad</a> · <a href="../../devoluciones/">Devoluciones</a></span>
+      <span>Ciudad de México, México</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=7782446c" defer></script>
+</body>
+</html>

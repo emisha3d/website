@@ -583,7 +583,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Conjunto del eje X para P2S — $1,909 MXN · Compatible: P2S · SKU FAC172
 - Cople rígido (gripper) para impresora 3D Creality — $309 MXN · SKU 3004070004
 - Correa del eje X compatible con a2l — $509 MXN · SKU FAB013
-- Correa del eje Y compatible con a2l — $999 MXN · SKU FAB014
+- Correa del eje Y compatible con a2l — $1,009 MXN · SKU FAB014
 - Correa del eje Z compatible con a2l — $359 MXN · SKU FAB015
 - Correa X y y para serie H2S — $689 MXN · Compatible: H2S · SKU FAC145
 - Correa XY compatible con H2D — $1,149 MXN · Compatible: H2D · SKU FAB010
@@ -638,14 +638,14 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Cámara de boquilla compatible con H2D y láser H2D — $1,659 MXN · Compatible: H2D · SKU CAM008
 - Cámara de vigilancia para X1C — $2,269 MXN · Compatible: X1C · SKU CAM001
 - Cámara de vigilancia y tira LED compatibles con P1P y P1S — $1,449 MXN · Compatible: P1P, P1S · SKU CAM002+FAZ004
-- Cámara de visualizacion en vivo compatible con a2l — $1,599 MXN · SKU CAM013
+- Cámara de visualizacion en vivo compatible con a2l — $1,619 MXN · SKU CAM013
 - Cámara del cabezal de herramientas (1080p, 30 fps) compatible con H2D, H2S y láser H2D y H2S — $1,019 MXN · Compatible: H2D, H2S · SKU FAC092
 - Cámara para A1 mini — $1,019 MXN · Compatible: A1 mini · SKU CAM003
 - Cámara superior tipo birds eye — $1,669 MXN · SKU CAM007-V2
 - Distribuidor de filamento del cabezal compatible con a2l — $499 MXN · SKU FAE060
 - DLB014 — $1,669 MXN · SKU DLB014
 - DLB019-n — $439 MXN · SKU DLB019-N
-- Driver de motor para Halot-Sky — $2,239 MXN · SKU 3102070096
+- Driver de motor para Halot-Sky — $2,269 MXN · SKU 3102070096
 - Eje de soporte activo AMS HT — $289 MXN · Compatible: AMS HT · SKU SAA061
 - Eje de soporte motriz AMS 2 Pro — $289 MXN · Compatible: AMS 2 Pro · SKU SAA033
 - Eje de soporte motriz AMS HT — $289 MXN · Compatible: AMS HT · SKU SAA060
@@ -660,7 +660,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - FEP Film for Mono 4, 4 Ultra, Mono 2 Anycubic — $1,849 MXN · SKU ANC-1SQF
 - FEP M7 Max (2pz) Anycubic — $1,979 MXN · SKU ANC-1SQ7
 - Filament Hub 8 Colors Anycubic — $329 MXN · SKU ANC-1XG2
-- Filtros de carbón activado para impresoras Halot Mage Pro — $799 MXN · SKU 4004010239
+- Filtros de carbón activado para impresoras Halot Mage Pro — $809 MXN · SKU 4004010239
 - Fresnel Lens Anycubic — $1,279 MXN · SKU ANC-1PO6
 - Fuente de alimentación compatible con a2l — $3,279 MXN · SKU FAZ068
 - Fuente de alimentación conmutada compatible con H2D y láser H2D — $4,059 MXN · Compatible: H2D · SKU FAC121
@@ -714,9 +714,9 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Kit de nivelación automática de cama compatible con series Ender 3/5 y CR-10 — $1,779 MXN · SKU 4001010027
 - Kit de placa de retroiluminación LED para litofanías — 192x144 mm (4pcs) - KC010 — $579 MXN · SKU B-KC010
 - Kit de placa de retroiluminación LED para litofanías — 96x144 mm (2pcs) - KC009 — $439 MXN · SKU B-KC009
-- Kit de plataforma de formación para Halot-Lite — $2,909 MXN · SKU 4001140005
-- Kit de plataforma de formación para Halot-One Plus — $2,119 MXN · SKU 4001140006
-- Kit de plataforma de formación para Halot-Ray — $3,149 MXN · SKU 4001140008
+- Kit de plataforma de formación para Halot-Lite — $2,949 MXN · SKU 4001140005
+- Kit de plataforma de formación para Halot-One Plus — $2,149 MXN · SKU 4001140006
+- Kit de plataforma de formación para Halot-Ray — $3,189 MXN · SKU 4001140008
 - Kit de resortes de nivelación de cama compatible con series Ender y series CR — $139 MXN · SKU 4004010196
 - Kit de riel de guías lineales para impresoras Ender 3 — $1,449 MXN · SKU 4003010023
 - Kit de tarjeta de control para impresora Sermoon D3 Pro — $2,439 MXN · SKU 2101020227
@@ -725,7 +725,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Kit de tornillos para series H2 — $369 MXN · Compatible: serie H2 · SKU SCR005
 - Kit de ventilación superior automática compatible con H2D — $379 MXN · Compatible: H2D · SKU FAS048
 - Kit pantalla LCD para Halot-Sky versión 2022 — $10,349 MXN · SKU 4001150013
-- Kit pantalla para Halot-Sky — $10,379 MXN · SKU 4001150003
+- Kit pantalla para Halot-Sky — $10,509 MXN · SKU 4001150003
 - Kit para principiantes maker — $439 MXN · SKU B-ZC002
 - Kobra 3 Max Motherboard Anycubic — $679 MXN · SKU ANC-1X4S
 - Kobra S1/Kobra 3 Max Strain Gauge — $319 MXN · SKU ANC-1XJY
@@ -854,7 +854,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Placa base para Ender-3 Max — $2,399 MXN · SKU 4002020019
 - Placa base para Ender-3 V2 — $2,099 MXN · SKU 4002020012
 - Placa base para Ender-7 — $3,489 MXN · SKU 4002020042
-- Placa de alimentación ac compatible con a2l — $1,409 MXN · SKU DLB079
+- Placa de alimentación ac compatible con a2l — $1,429 MXN · SKU DLB079
 - Placa de alimentación AMS HT — $369 MXN · Compatible: AMS HT · SKU DLB039
 - Placa de alimentación para AMS — $439 MXN · Compatible: AMS · SKU DLB010
 - Placa de alimentación para AMS 2 Pro — $509 MXN · Compatible: AMS 2 Pro · SKU DLB023
@@ -875,7 +875,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Placa de puerto USB compatible con H2D — $289 MXN · Compatible: H2D · SKU DLB034
 - Placa de sensor hall para extrusor compatible con H2D — $439 MXN · Compatible: H2D · SKU DLB026
 - Placa de superficie de diamante Bambu Lab para serie A1 mini — $729 MXN · Compatible: serie A1 · SKU FAP022-N
-- Placa del cabezal de herramientas (TH) compatible con H2D y H2D Pro — $2,509 MXN · Compatible: H2D · SKU DLB025
+- Placa del cabezal de herramientas (TH) compatible con H2D y H2D Pro — $2,539 MXN · Compatible: H2D · SKU DLB025
 - Placa del cabezal de herramientas para A1 mini y A1 — $869 MXN · Compatible: A1 mini, A1 · SKU FAE009
 - Placa del cabezal de herramientas TH compatible con P1P y P1S — $1,299 MXN · Compatible: P1P, P1S · SKU FAE003
 - Placa del cabezal de herramientas versión 2 para serie A1 — $1,589 MXN · Compatible: serie A1 · SKU FAE009-V2
@@ -889,11 +889,11 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Placa PEI texturizada Bambu Lab para h2cc — $1,819 MXN · SKU FAP035
 - Placa principal AMS HT — $2,249 MXN · Compatible: AMS HT · SKU DLB038
 - Placa principal AMS versión 2 — $729 MXN · Compatible: AMS · SKU FAB010-V2
-- Placa principal compatible con a2l — $4,189 MXN · SKU DLB077
+- Placa principal compatible con a2l — $4,239 MXN · SKU DLB077
 - Placa RFID para AMS — $439 MXN · Compatible: AMS · SKU SAA027
 - Placa TH para P2S — $1,019 MXN · Compatible: P2S · SKU DLB057
 - Placa TH para series H2 — $1,959 MXN · Compatible: serie H2 · SKU DLB025-V1
-- Plataforma de formación para Halot Sky — $2,299 MXN · SKU 4001140004
+- Plataforma de formación para Halot Sky — $2,329 MXN · SKU 4001140004
 - Plataforma de vidrio carborundo para Ender-6 — $1,249 MXN · SKU 4004090030
 - Polea de distribución de la correa Z compatible con serie X1 y P1 — $289 MXN · Compatible: serie P1, serie X1 · SKU FAB005
 - Polea de eje XY para A1 mini — $219 MXN · Compatible: A1 mini · SKU FAC026
@@ -1310,7 +1310,7 @@ Rango de precio: $249 MXN a $10,709 MXN.
 
 - Accesorio AMS permite utilizar 4 filamentos en una sola impresión, compatible con Bambu Lab X1, X1 carbón y serie P1 — $8,249 MXN · Compatible: serie P1, X1, X1C, AMS · SKU BAMBULAB-AMS
 - AMS hub compatible con P1P,P1S,X1C — $1,379 MXN · Compatible: P1P, P1S, X1C, AMS · SKU SA002-N
-- AMS Lite hub compartible con serie A1 — $1,349 MXN · Compatible: serie A1, AMS lite · SKU BAMBULAB-AMS-HUB
+- AMS Lite hub compartible con serie A1 — $1,359 MXN · Compatible: serie A1, AMS lite · SKU BAMBULAB-AMS-HUB
 - Bobina RFID AMS HT — $309 MXN · Compatible: AMS HT · SKU SAA059
 - Concentrador de filamentos para AMS Lite — $249 MXN · Compatible: AMS lite · SKU SA006-N
 - Mango redondo para abrir y cerrar la tapa superior del AMS — $249 MXN · Compatible: AMS · SKU SAA026
@@ -1390,7 +1390,7 @@ Rango de precio: $199 MXN a $4,739 MXN.
 - Filamento Bambu Lab PLA Matte rojo 1.75 mm 1 kg — $849 MXN · SKU BAMBULAB-PLA-MATTE-ROJO
 - Filamento Bambu Lab PLA Matte rojo escarlata 1.75 mm 1 kg — $819 MXN · SKU BAMBULAB-PLA-MATTE-ROJO-E
 - Filamento Bambu Lab PLA menta lima 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-MENTA-LIMA
-- Filamento Bambu Lab PLA metal azul 1.75 mm 1 kg — $909 MXN · SKU BAMBULAB-PLA-METAL-AZUL
+- Filamento Bambu Lab PLA metal azul 1.75 mm 1 kg — $919 MXN · SKU BAMBULAB-PLA-METAL-AZUL
 - Filamento Bambu Lab PLA metal café 1.75 mm 1 kg — $919 MXN · SKU BAMBULAB-PLA-METAL-CAFE
 - Filamento Bambu Lab PLA metal gris 1.75 mm 1 kg — $919 MXN · SKU BAMBULAB-PLA-METAL-GRIS
 - Filamento Bambu Lab PLA metal oro iridio 1.75 mm 1 kg — $919 MXN · SKU BAMBULAB-PLA-METAL-ORO-IR
@@ -1499,12 +1499,17 @@ convertirlos, separar las capas y acomodar las piezas en la hoja. Ver 2.4.
 - Cómo usar el cortador — https://www.emisha.com.mx/blog/como-usar-el-cortador/
 - Bambu Lab A1 prende pero no da imagen: la placa de CA quemada — https://www.emisha.com.mx/blog/a1-prende-pero-no-da-imagen-placa-de-ca/
 - Tu A1 raspa la cama en la primera capa: lo que encontramos en el taller — https://www.emisha.com.mx/blog/a1-raspa-la-cama-en-la-primera-capa/
+- El AMS le hace muescas al filamento: rebabas en los engranes e imanes gastados en una P1S — https://www.emisha.com.mx/blog/ams-muescas-en-el-filamento-p1s/
 - El AMS gira pero no jala el filamento: un engrane gastado en una X1 Carbon — https://www.emisha.com.mx/blog/ams-no-jala-el-filamento-engrane-desgastado/
 - Antes de llevar tu impresora al taller: tres casos que no eran falla — https://www.emisha.com.mx/blog/antes-de-llevar-tu-impresora-al-taller/
 - Bola de filamento en el hotend: cómo se forma y qué hacer — https://www.emisha.com.mx/blog/bola-de-filamento-en-el-hotend/
+- Elegoo Saturn 16K: se rompió la FEP, se regó la resina y después de abrirla ya no pasa la autocomprobación — https://www.emisha.com.mx/blog/elegoo-saturn-16k-resina-derramada-fep-rota/
 - Humedad en el AMS: así se ve una placa corroída por dentro — https://www.emisha.com.mx/blog/humedad-en-el-ams-corrosion-en-la-placa/
 - Anycubic Kobra 3 con el eje X que rechina y arrastra: baleros y lubricación — https://www.emisha.com.mx/blog/kobra-3-eje-x-rechina-baleros/
+- Anycubic Kobra X con error 11851 al descargar filamento: hotend tapado y filamento atorado — https://www.emisha.com.mx/blog/kobra-x-error-11851-hotend-tapado/
+- «El extrusor no extruye, pero no está tapado»: el sensor de filamento en dos A1 y una P1S — https://www.emisha.com.mx/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/
 - Mi P1S no reconoce el AMS: cuando la falla está en la impresora — https://www.emisha.com.mx/blog/p1s-no-reconoce-el-ams-placa-mc/
+- P2S con el extrusor saturado: limpieza en frío y restos del filamento anterior — https://www.emisha.com.mx/blog/p2s-extrusor-saturado-limpieza-en-frio/
 - Tu Bambu Lab P2S no extruye: lo que encontramos dentro del cabezal — https://www.emisha.com.mx/blog/p2s-no-extruye-sensor-de-filamento-y-cortador/
 - Bambu Lab X2D no detecta la boquilla derecha: el cable del sensor Eddy roto — https://www.emisha.com.mx/blog/x2d-no-detecta-la-boquilla-sensor-eddy/
 

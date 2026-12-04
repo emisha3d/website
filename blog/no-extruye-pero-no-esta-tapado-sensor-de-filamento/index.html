@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«El extrusor no extruye, pero no está tapado»: el sensor de filamento en dos A1 y una P1S | Blog Emisha</title>
+<meta name="description" content="Casos reales del taller: dos Bambu Lab A1 con el aviso de que el extrusor no extruye sin estar tapadas, y una P1S que no detectaba el filamento. Un sensor de filamento dañado, un hub del AMS lite sin resorte y un imán del sensor fuera de lugar.">
+<link rel="canonical" href="https://www.emisha.com.mx/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Emisha">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="«El extrusor no extruye, pero no está tapado»: el sensor de filamento en dos A1 y una P1S">
+<meta property="og:description" content="Casos reales del taller: dos Bambu Lab A1 con el aviso de que el extrusor no extruye sin estar tapadas, y una P1S que no detectaba el filamento. Un sensor de filamento dañado, un hub del AMS lite sin resorte y un imán del sensor fuera de lugar.">
+<meta property="og:url" content="https://www.emisha.com.mx/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/">
+<meta property="og:image" content="https://www.emisha.com.mx/assets/img/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/a1-prueba-sensor-nuevo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/emisha-logo-512.png">
+<link rel="stylesheet" href="../../assets/css/styles.css?v=663641aa">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.emisha.com.mx/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/#post",
+      "url": "https://www.emisha.com.mx/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/",
+      "headline": "«El extrusor no extruye, pero no está tapado»: el sensor de filamento en dos A1 y una P1S",
+      "description": "Casos reales del taller: dos Bambu Lab A1 con el aviso de que el extrusor no extruye sin estar tapadas, y una P1S que no detectaba el filamento. Un sensor de filamento dañado, un hub del AMS lite sin resorte y un imán del sensor fuera de lugar.",
+      "image": "https://www.emisha.com.mx/assets/img/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/a1-prueba-sensor-nuevo.webp",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "es-MX",
+      "articleSection": "Caso del taller",
+      "keywords": "A1 extrusor no extruye no está tapado, sensor de filamento A1, P1S no detecta filamento en extrusor, hub AMS lite resorte, imán sensor filamento, reparación Bambu Lab CDMX",
+      "author": {
+        "@id": "https://www.emisha.com.mx/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.emisha.com.mx/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.emisha.com.mx/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.emisha.com.mx/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.emisha.com.mx/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.emisha.com.mx/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "«El extrusor no extruye, pero no está tapado»: el sensor de filamento en dos A1 y una P1S",
+          "item": "https://www.emisha.com.mx/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname)r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../" aria-label="Emisha — inicio">
+      <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:34px;width:auto">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-productos">Productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-productos">
+          <a href="../../liquid-ultra/">Liquid Ultra</a>
+          <a href="../../filamentos/">Filamentos</a>
+          <a href="../../hotends/">Hotends</a>
+          <a href="../../placas/">Placas</a>
+          <a href="../../bambulab/">Bambu Lab</a>
+          <a href="../../refacciones/">Refacciones pieza por pieza</a>
+        </div>
+      </div>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-servicios">Servicios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-servicios">
+          <a href="../../servicios/">Servicios y reparación</a>
+          <a href="../../reparacion/mantenimiento-preventivo/">Mantenimiento preventivo</a>
+          <a href="../../impresion-3d-cdmx/">Impresión 3D en CDMX</a>
+          <a href="../../renta/">Renta de impresoras</a>
+          <a href="../../cotizador/">Cotizar pieza</a>
+          <a href="../../servicios/cotizador-laser/">Cotizar corte láser</a>
+        </div>
+      </div>
+      <a href="../../reparacion/">Agendar reparación</a>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-herramientas">Herramientas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-herramientas">
+          <a href="../../cortador/">Cortador</a>
+          <a href="../../calculadora/">Calculadora</a>
+        </div>
+      </div>
+      <a href="../../blog/" aria-current="page">Blog</a>
+      <a href="../../diseno/">Diseño</a>
+      <a href="../../contacto/">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section">
+    <div class="wrap">
+
+      <div class="post-header">
+        <span class="eyebrow eyebrow--accent">Caso del taller</span>
+        <h1>«El extrusor no extruye, pero no está tapado»: el sensor de filamento en dos A1 y una P1S</h1>
+        <p class="muted"><time datetime="2026-12-04">4 de diciembre de 2026</time> · Caso del taller</p>
+        <p class="lede">«Me avisa que el extrusor no extruye, pero no está tapado.» Llegaron dos A1 del mismo dueño con ese mismo mensaje, y semanas después una P1S que decía que no detectaba el filamento en el extrusor. En ninguna de las tres el problema era la boquilla.</p>
+      </div>
+
+      <div class="hero__figure">
+        <img src="../../assets/img/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/a1-prueba-sensor-nuevo.webp"
+             alt="Bambu Lab A1 imprimiendo bien después de cambiar el sensor de filamento"
+             width="1200" height="900" fetchpriority="high">
+      </div>
+
+      <div class="prose">
+
+        <h2>Por qué la impresora cree que no extruye</h2>
+        <p>La impresora no ve el plástico salir de la boquilla. Lo que hace es leer sensores: uno que detecta si hay filamento en el cabezal y otros que miden cómo avanza. Si un sensor falla o algo lo engaña, la impresora avisa que no extruye aunque la boquilla esté perfectamente limpia.</p><p>Por eso destapar la boquilla no arregla nada en estos casos.</p>
+        <h2>A1 número 1: el sensor de filamento dañado</h2>
+        <p>Abrimos el cabezal y probamos con un sensor de filamento que sabíamos que funcionaba. Con ese, la impresora imprimió bien. El sensor original estaba dañado. Lo cambiamos por uno nuevo y repetimos la prueba.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/a1-cabezal-abierto-sensor.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="Cabezal de la A1 abierto para revisar el sensor de filamento.">
+          <figcaption>Cabezal de la A1 abierto para revisar el sensor de filamento.</figcaption>
+        </figure>
+        <figure class="foto">
+          <img src="../../assets/img/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/sensor-de-filamento-danado.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="El sensor de filamento dañado, ya fuera del cabezal.">
+          <figcaption>El sensor de filamento dañado, ya fuera del cabezal.</figcaption>
+        </figure>
+        <h2>A1 número 2: un resorte que no estaba</h2>
+        <p>La segunda A1 tenía el mismo aviso con otra causa. Dentro del hub de alimentación del AMS lite, la pieza donde se juntan los filamentos, faltaba un resorte. Sin él, el filamento no queda bien guiado y la impresora pierde la lectura. Con un resorte nuevo en su lugar imprimió sin problema.</p>
+        <h2>La P1S: un imán fuera de lugar</h2>
+        <p>La P1S marcaba que no detectaba el filamento en el extrusor. El imán del sensor se había salido de su posición y, además de dar una lectura falsa, bloqueaba el filamento que entraba. Lo regresamos a su lugar original, le dimos mantenimiento interno y la probamos con el AMS y cuatro filamentos.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/p1s-piezas-de-prueba.webp" width="1200" height="1600"
+               loading="lazy" decoding="async" alt="Piezas de prueba sobre la cama de la P1S.">
+          <figcaption>Piezas de prueba sobre la cama de la P1S.</figcaption>
+        </figure>
+        <h2>Qué puedes revisar tú en casa</h2>
+        <ol><li><strong>Confirma que de verdad no está tapada.</strong> Calienta la boquilla y empuja filamento a mano. Si sale parejo, el problema no es la boquilla.</li><li><strong>Corta la punta del filamento</strong> limpia antes de cargarlo. Una punta doblada o con rebaba puede no activar el sensor.</li><li><strong>Revisa el tubo y la entrada del cabezal.</strong> Que el tubo esté bien metido y que no haya pedazos de filamento en la entrada.</li><li><strong>Si tienes AMS o AMS lite, prueba sin él.</strong> Carga filamento directo. Si así funciona, el problema está en el camino del AMS y no en el cabezal.</li></ol><p>Si el aviso sigue con la boquilla limpia y el filamento bien cargado, lo más probable es un sensor o una pieza del camino del filamento. Ahí conviene abrir el cabezal con cuidado, porque los cables de los sensores son delgados y se dañan fácil.</p>
+
+        <h2>Sigue leyendo</h2>
+        <ul>
+          <li><a href="../../reparacion/bambu-lab-a1/">Reparación de Bambu Lab A1</a></li>
+          <li><a href="../../reparacion/bambu-lab-p1s/">Reparación de Bambu Lab P1S</a></li>
+          <li><a href="../../reparacion/fallas/bambu-lab-p1s-no-extruye/">P1S no extruye</a></li>
+          <li><a href="../../reparacion/">Agendar reparación</a></li>
+        </ul>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="eyebrow eyebrow--accent">Taller Emisha · CDMX</span>
+        <h2>¿Tu impresora tiene algo parecido?</h2>
+        <p>Diagnóstico en el taller con fotos de lo que encontramos y la cotización antes de
+          cambiar cualquier pieza. Recibimos impresoras de todo México por paquetería.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent btn--lg" href="../../reparacion/">Agendar reparación</a>
+          <a class="btn btn--ghost btn--lg" href="https://wa.me/525575639255?text=Hola%2C%20mi%20Bambu%20Lab%20A1%20tiene%20una%20falla%2C%20%C2%BFme%20pueden%20ayudar%3F" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:32px;width:auto">
+        <p>Compuesto térmico de metal líquido y filamento para impresión 3D. Inventario en
+          Ciudad de México, envío a todo el país.</p>
+      </div>
+      <div>
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../../liquid-ultra/">Liquid Ultra</a></li>
+          <li><a href="../../liquid-ultra/#mundial">Edición Mundial</a></li>
+          <li><a href="../../filamentos/">Filamentos 1.75 mm</a></li>
+          <li><a href="../../hotends/">Hotends y boquillas</a></li>
+          <li><a href="../../placas/">Placas de impresión</a></li>
+          <li><a href="../../bambulab/">Refacciones Bambu Lab</a></li>
+          <li><a href="../../servicios/">Servicios y reparación</a></li>
+          <li><a href="../../impresion-3d-cdmx/">Impresión 3D en CDMX</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Herramientas</h4>
+        <ul>
+          <li><a href="../../liquid-ultra/#aplicacion">Cómo aplicar</a></li>
+          <li><a href="../../liquid-ultra/#seguridad">Seguridad</a></li>
+          <li><a href="../../liquid-ultra/#faq">Preguntas frecuentes</a></li>
+          <li><a href="../../assets/docs/emisha-liquid-ultra-sds.pdf">Hoja de seguridad (PDF)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/525575639255" target="_blank" rel="noopener">WhatsApp +52 55 7563 9255</a></li>
+          <li><a href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Tienda MercadoLibre</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Emisha Design And Consulting S.A. de C.V. · RFC EDC140515CJ7</span>
+      <span class="footer-legal"><a href="../../terminos/">Términos y condiciones</a> · <a href="../../privacidad/">Aviso de privacidad</a> · <a href="../../devoluciones/">Devoluciones</a></span>
+      <span>Ciudad de México, México</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=7782446c" defer></script>
+</body>
+</html>
