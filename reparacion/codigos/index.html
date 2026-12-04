@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Códigos de error de Bambu Lab: qué significan y qué hacer | Emisha CDMX</title>
+<meta name="description" content="Busca cualquier código de error o HMS de Bambu Lab (0300-8008, 0700-8010, 0300-4002…): qué dice, de qué parte es, qué puedes intentar tú y cuándo llevarla al taller. Reparación en CDMX.">
+<link rel="canonical" href="https://www.emisha.com.mx/reparacion/codigos/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emisha">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Códigos de error de Bambu Lab — buscador gratis">
+<meta property="og:description" content="Pega el código de tu Bambu Lab y ve qué significa, de qué parte es y qué hacer. Del taller de Emisha en CDMX.">
+<meta property="og:url" content="https://www.emisha.com.mx/reparacion/codigos/">
+<meta property="og:image" content="https://www.emisha.com.mx/assets/img/emisha-logo-512.png">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/emisha-logo-512.png">
+<link rel="stylesheet" href="../../assets/css/styles.css?v=663641aa">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.emisha.com.mx/reparacion/codigos/#app",
+      "name": "Buscador de códigos de error de Bambu Lab",
+      "url": "https://www.emisha.com.mx/reparacion/codigos/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Cualquier navegador moderno",
+      "inLanguage": "es-MX",
+      "isAccessibleForFree": true,
+      "description": "Busca cualquier código de error o HMS de una impresora Bambu Lab y ve el mensaje oficial en español, el módulo al que pertenece, qué puedes revisar tú y cuándo conviene llevarla al taller.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "MXN" },
+      "provider": { "@type": "Organization", "name": "Emisha", "url": "https://www.emisha.com.mx/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.emisha.com.mx/" },
+        { "@type": "ListItem", "position": 2, "name": "Agendar reparación", "item": "https://www.emisha.com.mx/reparacion/" },
+        { "@type": "ListItem", "position": 3, "name": "Códigos de error de Bambu Lab", "item": "https://www.emisha.com.mx/reparacion/codigos/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "¿Dónde veo el código de error de mi Bambu Lab?", "acceptedAnswer": { "@type": "Answer", "text": "En la pantalla de la impresora, cuando la impresión se detiene, o en Bambu Studio y Bambu Handy, en la sección «Asistente» (HMS) del dispositivo. Copia el código tal cual y pégalo en el buscador." } },
+        { "@type": "Question", "name": "¿Qué es un código HMS?", "acceptedAnswer": { "@type": "Answer", "text": "HMS es el sistema con el que la impresora se revisa sola. Cada aviso tiene un código de 16 dígitos, por ejemplo HMS_0300-0100-0001-0002. Los primeros cuatro dicen el módulo (impresora, AMS, placa) y el resto la pieza y el problema." } },
+        { "@type": "Question", "name": "¿Todos los códigos significan que la impresora está descompuesta?", "acceptedAnswer": { "@type": "Answer", "text": "No. Muchos son avisos: el filamento se acabó, la impresión se pausó, falta actualizar el firmware o el archivo no coincide con la impresora. El buscador te dice cuáles puedes resolver tú y cuáles normalmente son una pieza o una tarjeta." } },
+        { "@type": "Question", "name": "¿Cuánto cuesta revisar un error en el taller?", "acceptedAnswer": { "@type": "Answer", "text": "El diagnóstico cuesta $300 MXN. La mano de obra de la reparación es $700 MXN, o $400 MXN si el diagnóstico ya se hizo aquí. Las refacciones van aparte y nunca se cambian sin que tú lo autorices." } },
+        { "@type": "Question", "name": "¿De dónde salen los mensajes?", "acceptedAnswer": { "@type": "Answer", "text": "El mensaje de cada código es el que publica Bambu Lab en su lista oficial de códigos. Lo que dice «qué hacer» es nuestra guía, escrita desde el taller." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  .cb-hero { padding-bottom: 56px; }
+  .cb-buscador { margin-top: 28px; max-width: 900px; padding: 22px; }
+  .cb-buscador__fila { display: grid; grid-template-columns: 1fr 200px auto; gap: 14px; align-items: end; }
+  .cb-buscador__codigo input { font-family: var(--font-mono); font-size: 1.08rem; letter-spacing: .03em; padding: 0 14px; height: 52px; }
+  .cb-buscador__modelo select { padding: 0 12px; height: 52px; }
+  .cb-buscador__btn { padding: 0 26px; height: 52px; }
+  .cb-buscador .field__hint { margin-top: 12px; line-height: 2; }
+  .cb-ejemplo { font: inherit; font-family: var(--font-mono); font-size: .76rem; padding: 2px 9px; margin: 0 2px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text-2); cursor: pointer; }
+  .cb-ejemplo:hover { border-color: var(--brand); color: var(--brand-600); }
+  .cb-resultado { max-width: 900px; margin-top: 18px; }
+  .cb-resultado:empty { display: none; }
+  .cb-card { padding: 26px; }
+  .cb-card__top { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+  .cb-card__code { font-family: var(--font-mono); font-size: 1.25rem; font-weight: 650; letter-spacing: .03em; word-break: break-all; }
+  .cb-card__mod { margin: 6px 0 0; color: var(--text-2); }
+  .cb-msg { margin: 18px 0 0; padding: 14px 18px; border-left: 3px solid var(--brand); background: var(--surface-2); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+  .cb-msg p { margin: 0; font-size: 1.02rem; }
+  .cb-msg cite { display: block; margin-top: 6px; font-style: normal; font-family: var(--font-mono); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .cb-guia { margin-top: 22px; }
+  .cb-guia h3 { font-size: 1.05rem; margin: 0 0 4px; }
+  .cb-guia__de { font-family: var(--font-mono); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
+  .cb-guia ol { margin: 0; padding-left: 1.3em; display: grid; gap: 7px; color: var(--text-2); }
+  .cb-taller { margin-top: 16px; padding: 14px 18px; border-radius: var(--radius-sm); background: var(--accent-dim); color: var(--text); }
+  .cb-pagina { display: block; margin-top: 18px; padding: 16px 18px; border: 2px solid var(--brand); border-radius: var(--radius-sm); text-decoration: none; background: var(--brand-dim); }
+  .cb-pagina:hover { text-decoration: none; background: #fff; }
+  .cb-pagina small { display: block; font-family: var(--font-mono); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--brand-600); }
+  .cb-pagina strong { color: var(--text); }
+  .cb-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .cb-sug { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 8px; }
+  .cb-sug button { width: 100%; text-align: left; font: inherit; padding: 10px 14px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: #fff; cursor: pointer; color: var(--text-2); }
+  .cb-sug button:hover { border-color: var(--brand); }
+  .cb-sug code { font-weight: 650; color: var(--text); margin-right: 8px; }
+  .cb-comun__code { font-family: var(--font-mono); font-weight: 650; font-size: 1.05rem; color: var(--brand-600); margin: 0 0 4px; }
+  .cb-comun h3 { font-size: 1.02rem; margin: 0 0 8px; }
+  .cb-comun__links { margin: 10px 0 0; font-size: .9rem; }
+  .cb-tabla { width: 100%; border-collapse: collapse; font-size: .93rem; }
+  .cb-tabla th, .cb-tabla td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  .cb-tabla th { font-family: var(--font-mono); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .cb-tabla tr:last-child td { border-bottom: 0; }
+  @media (max-width: 720px) {
+    .cb-buscador__fila { grid-template-columns: 1fr; }
+    .cb-buscador { padding: 18px; }
+    .cb-card { padding: 20px; }
+    .cb-cta .btn { flex: 1 1 100%; }
+  }
+</style>
+<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname)r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../" aria-label="Emisha — inicio">
+      <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:34px;width:auto">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-productos">Productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-productos">
+          <a href="../../liquid-ultra/">Liquid Ultra</a>
+          <a href="../../filamentos/">Filamentos</a>
+          <a href="../../hotends/">Hotends</a>
+          <a href="../../placas/">Placas</a>
+          <a href="../../bambulab/">Bambu Lab</a>
+          <a href="../../refacciones/">Refacciones pieza por pieza</a>
+        </div>
+      </div>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-servicios">Servicios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-servicios">
+          <a href="../../servicios/">Servicios y reparación</a>
+          <a href="../../reparacion/mantenimiento-preventivo/">Mantenimiento preventivo</a>
+          <a href="../../impresion-3d-cdmx/">Impresión 3D en CDMX</a>
+          <a href="../../renta/">Renta de impresoras</a>
+          <a href="../../cotizador/">Cotizar pieza</a>
+          <a href="../../servicios/cotizador-laser/">Cotizar corte láser</a>
+        </div>
+      </div>
+      <a href="../../reparacion/">Agendar reparación</a>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn is-current" aria-expanded="false" aria-haspopup="true" aria-controls="nav-herramientas">Herramientas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-herramientas">
+          <a href="../../cortador/">Cortador</a>
+          <a href="../../calculadora/">Calculadora</a>
+          <a href="../../me-alcanza-un-kilo/">¿Me alcanza un kilo?</a>
+          <a href="../../reparacion/codigos/" aria-current="page">Códigos de error</a>
+          <a href="../../reparacion/mantenimiento-preventivo/que-le-toca/">¿Qué mantenimiento le toca?</a>
+          <a href="../../que-impresora-comprar/">¿Qué impresora comprar?</a>
+          <a href="../../regalos-personalizados/">Regalos personalizados</a>
+        </div>
+      </div>
+      <a href="../../blog/">Blog</a>
+      <a href="../../diseno/">Diseño</a>
+      <a href="../../contacto/">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero cb-hero">
+    <div class="wrap">
+      <div style="max-width:780px">
+        <span class="eyebrow eyebrow--accent">Herramienta gratis · Taller en Benito Juárez</span>
+        <h1>Códigos de error de Bambu Lab</h1>
+        <p class="lede">Escribe o pega el código que te marca tu impresora o Bambu Studio y te decimos qué significa, de qué parte es, qué puedes intentar tú y cuándo ya conviene traerla al taller.</p>
+      </div>
+      <form class="card cb-buscador" id="cb-form" role="search" autocomplete="off" action="/reparacion/codigos/" method="get">
+        <div class="cb-buscador__fila">
+          <div class="field cb-buscador__codigo">
+            <label for="cb-codigo">Código de error</label>
+            <input id="cb-codigo" name="codigo" type="text" inputmode="text" spellcheck="false" autocapitalize="characters"
+                   placeholder="Ej. 0300-8008 o 0300-0100-0001-0002" aria-describedby="cb-ayuda">
+          </div>
+          <div class="field cb-buscador__modelo">
+            <label for="cb-modelo">Tu impresora (opcional)</label>
+            <select id="cb-modelo">
+              <option value="">Elige tu modelo</option>
+              <option value="bambu-lab-a1-mini">A1 mini</option>
+              <option value="bambu-lab-a1">A1</option>
+              <option value="bambu-lab-a2l">A2L</option>
+              <option value="bambu-lab-p1p">P1P</option>
+              <option value="bambu-lab-p1s">P1S</option>
+              <option value="bambu-lab-p2s">P2S</option>
+              <option value="bambu-lab-x1-carbon">X1 Carbon</option>
+              <option value="bambu-lab-x1e">X1E</option>
+              <option value="bambu-lab-x2d">X2D</option>
+              <option value="bambu-lab-h2s">H2S</option>
+              <option value="bambu-lab-h2d">H2D</option>
+              <option value="bambu-lab-h2d-pro">H2D Pro</option>
+              <option value="bambu-lab-h2c">H2C</option>
+              <option value="bambu-lab-h3c">H3C</option>
+            </select>
+          </div>
+          <button class="btn btn--accent cb-buscador__btn" type="submit">Buscar</button>
+        </div>
+        <p class="field__hint" id="cb-ayuda">Sirve con o sin guiones, con espacios o con «HMS_» adelante. Prueba:
+          <button type="button" class="cb-ejemplo" data-codigo="0300-8008">0300-8008</button>
+          <button type="button" class="cb-ejemplo" data-codigo="0700-8010">0700-8010</button>
+          <button type="button" class="cb-ejemplo" data-codigo="0300-4002">0300-4002</button>
+          <button type="button" class="cb-ejemplo" data-codigo="HMS_0300_0100_0001_0002">HMS_0300_0100_0001_0002</button>
+        </p>
+      </form>
+      <div id="cb-resultado" class="cb-resultado" aria-live="polite"></div>
+      <noscript><p class="muted" style="margin-top:16px">El buscador necesita JavaScript. Abajo están los códigos más comunes, o mándanos el código por <a href="https://wa.me/525575639255">WhatsApp</a>.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="comunes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Los que más vemos</span>
+        <h2>Códigos más comunes de Bambu Lab</h2>
+        <p>El mensaje entre comillas es el de Bambu Lab. Abre cada uno para ver qué hacer.</p>
+      </div>
+      <div class="grid grid--3">
+<!-- codigos:inicio -->
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-8008</p>
+          <h3>Hotend: temperatura de la boquilla</h3>
+          <p class="muted">«Fallo de la temperatura de la boquilla. Compruebe la página del Asistente y resuelva el problema antes de volver a intentar calentar.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-8008">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-8008-bambu-lab/">Error 0300-8008: fallo de la temperatura de la boquilla</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-8009</p>
+          <h3>Cama caliente</h3>
+          <p class="muted">«Fallo en la temperatura de la cama caliente.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-8009">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-8009-cama-caliente-bambu-lab/">Error 0300-8009: temperatura de la cama caliente</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-4002</p>
+          <h3>Nivelación y sensores de la cama</h3>
+          <p class="muted">«La impresión se detuvo porque falló la nivelación automática de la cama.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-4002">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-4002-nivelacion-de-cama-bambu-lab/">Error 0300-4002: falló la nivelación de la cama</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-8016</p>
+          <h3>Extrusor y boquilla (atasco)</h3>
+          <p class="muted">«La boquilla está obstruida con filamentos. Por favor, cancele esta impresión y limpie la boquilla o pulsa el botón &quot;Reanudar&quot; para continuar con la impresión.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-8016">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-8016-boquilla-obstruida-bambu-lab/">Errores 0300-8016 y 0300-4006: boquilla obstruida</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-4006</p>
+          <h3>Extrusor y boquilla (atasco)</h3>
+          <p class="muted">«La boquilla está obstruida.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-4006">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-8016-boquilla-obstruida-bambu-lab/">Errores 0300-8016 y 0300-4006: boquilla obstruida</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-800D</p>
+          <h3>Extrusor y boquilla (atasco)</h3>
+          <p class="muted">«Se ha detectado que el extrusor no está extruyendo con normalidad. Si los defectos son aceptables, selecciona &quot;Reanudar&quot; para continuar con la impresión.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-800D">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-8016-boquilla-obstruida-bambu-lab/">Errores 0300-8016 y 0300-4006: boquilla obstruida</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-800C</p>
+          <h3>Ejes, correas y motores</h3>
+          <p class="muted">«Se ha detectado la pérdida de varios pasos de movimiento. Compruebe que el cabezal no esté bloqueado por obstrucciones o haciendo ruido anormal. Puede continuar imprimiendo y observar la calidad de impresión. Si la impresión muestra desplazamiento de capas, consulte la Wiki para el mantenimiento.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-800C">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-800c-perdida-de-pasos-bambu-lab/">Error 0300-800C: pérdida de pasos</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0700-8010</p>
+          <h3>AMS: carga y regreso del filamento</h3>
+          <p class="muted">«El motor de asistencia AMS está sobrecargado. Esto podría deberse a un filamento enredado o a una bobina atascada.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0700-8010">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0700-8010-ams-bambu-lab/">Error 0700-8010: motor del AMS sobrecargado</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0700-8005</p>
+          <h3>AMS: carga y regreso del filamento</h3>
+          <p class="muted">«El AMS no pudo enviar el filamento. Puede recortar el extremo del filamento y volver a insertarlo. Si este mensaje persiste, revise los tubos de PTFE en AMS para detectar signos de desgaste.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0700-8005">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-ams-bambu-lab/">Tu AMS no carga el filamento o marca error</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0700-8004</p>
+          <h3>AMS: carga y regreso del filamento</h3>
+          <p class="muted">«AMS no pudo retirar el filamento. Esto podría deberse a que una bobina se atascó o que el extremo del filamento quedó atascado en el camino.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0700-8004">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-ams-bambu-lab/">Tu AMS no carga el filamento o marca error</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0700-8006</p>
+          <h3>AMS: carga y regreso del filamento</h3>
+          <p class="muted">«No se puede introducir el filamento en el extrusor. Esto podría deberse a un filamento enredado o a una bobina atascada. De no ser así, compruebe si el tubo de PTFE AMS está conectado.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0700-8006">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-ams-bambu-lab/">Tu AMS no carga el filamento o marca error</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0700-8003</p>
+          <h3>Extrusor y boquilla (atasco)</h3>
+          <p class="muted">«No se pudo sacar el filamento del extrusor. Esto podría deberse a un extrusor obstruido o a un filamento roto dentro del extrusor.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0700-8003">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-8016-boquilla-obstruida-bambu-lab/">Errores 0300-8016 y 0300-4006: boquilla obstruida</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-800B</p>
+          <h3>Cortador de filamento</h3>
+          <p class="muted">«El cortador está atascado. Asegúrese de que el mango del cortador esté fuera.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-800B">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-8016-boquilla-obstruida-bambu-lab/">Errores 0300-8016 y 0300-4006: boquilla obstruida</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-8010</p>
+          <h3>Ventiladores</h3>
+          <p class="muted">«La velocidad de la boquilla no es normal.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-8010">Ver qué hacer</a> · <a href="../../reparacion/fallas/bambu-lab-hace-ruido/">Tu Bambu Lab hace un ruido nuevo</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-8014</p>
+          <h3>Nivelación y sensores de la cama</h3>
+          <p class="muted">«La boquilla está cubierta con filamento o la cama térmica está mal instalada. Por favor, cancele esta impresión y limpie la boquilla o ajuste la plataforma de impresión, según el estado actual. También puede pulsar el botón &quot;Reanudar&quot; para continuar con la impresión.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-8014">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-4002-nivelacion-de-cama-bambu-lab/">Error 0300-4002: falló la nivelación de la cama</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-8003</p>
+          <h3>Detección de fallas en la pieza</h3>
+          <p class="muted">«La monitorización de impresión por IA ha detectado defectos de espagueti. Comprueba la calidad del modelo impreso antes de continuar con la impresión. Limpiar la placa de construcción con detergente o secar el filamento puede reducir eficazmente el riesgo de fallo de espagueti.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-8003">Ver qué hacer</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-4000</p>
+          <h3>Nivelación y sensores de la cama</h3>
+          <p class="muted">«La impresión se ha detenido porque falló el eje Z de referencia.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-4000">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-4002-nivelacion-de-cama-bambu-lab/">Error 0300-4002: falló la nivelación de la cama</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0300-4009</p>
+          <h3>Ejes, correas y motores</h3>
+          <p class="muted">«Homing Ejes XY Fallido»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0300-4009">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-800c-perdida-de-pasos-bambu-lab/">Error 0300-800C: pérdida de pasos</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0700-8001</p>
+          <h3>Cortador de filamento</h3>
+          <p class="muted">«No se ha podido cortar el filamento. Compruebe el cortador.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0700-8001">Ver qué hacer</a> · <a href="../../reparacion/fallas/error-0300-8016-boquilla-obstruida-bambu-lab/">Errores 0300-8016 y 0300-4006: boquilla obstruida</a></p>
+        </article>
+        <article class="card cb-comun">
+          <p class="cb-comun__code">0500-4001</p>
+          <h3>Red, nube y vinculación</h3>
+          <p class="muted">«No se ha podido conectar a la Nube Bambu. Por favor, compruebe su conexión de red.»</p>
+          <p class="cb-comun__links"><a href="../../reparacion/codigos/?codigo=0500-4001">Ver qué hacer</a></p>
+        </article>
+<!-- codigos:fin -->
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="como-leer">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Cómo se lee</span>
+        <h2>Qué dice el código de tu Bambu Lab</h2>
+        <p>Bambu Lab usa dos tipos de código. Los dos empiezan igual: los primeros dígitos dicen de qué parte viene el aviso.</p>
+      </div>
+      <div class="grid grid--2" style="margin-bottom:22px">
+        <div class="card">
+          <h3>Error de impresión: 8 dígitos</h3>
+          <p class="muted">Sale cuando la impresión se pausa o se cancela, por ejemplo <strong>0300-8008</strong>. Los primeros cuatro dicen el módulo y los últimos cuatro el error.</p>
+        </div>
+        <div class="card">
+          <h3>Código HMS: 16 dígitos</h3>
+          <p class="muted">Lo muestra la pantalla o la sección «Asistente» de Bambu Studio y Handy, por ejemplo <strong>HMS_0300-0100-0001-0002</strong>. El segundo bloque dice la pieza exacta (cama, boquilla, una ranura del AMS).</p>
+        </div>
+      </div>
+      <div class="card table-scroll">
+        <table class="cb-tabla">
+          <thead><tr><th>Empieza con</th><th>Módulo</th><th>Qué cubre</th></tr></thead>
+          <tbody>
+            <tr><td><code>03</code></td><td>Impresora</td><td>Cama caliente, temperatura de la boquilla, ventiladores, motores y ejes, nivelación, extrusor, cámara de impresión.</td></tr>
+            <tr><td><code>05</code></td><td>Placa principal y sistema</td><td>Red y nube, firmware, microSD, archivos, cámara y conexión con el AMS.</td></tr>
+            <tr><td><code>07</code></td><td>AMS</td><td>Carga y regreso del filamento, motores, sensores, RFID y secado. <code>0700</code> es el AMS A, <code>0701</code> el B, y así. <code>07FF</code> es el carrete externo.</td></tr>
+            <tr><td><code>0C</code></td><td>Visión</td><td>Cámara, lidar y la detección de espagueti o fallas de primera capa.</td></tr>
+            <tr><td><code>18</code></td><td>AMS HT</td><td>El AMS de una ranura con secado.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="taller">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Si no sale</span>
+        <h2>Tráela al taller</h2>
+        <p>Revisamos la impresora con el código que te marca, te mandamos la cotización con fotos y no cambiamos nada sin tu autorización.</p>
+      </div>
+      <div class="grid grid--3">
+        <div class="card">
+          <h3>Diagnóstico — $300 MXN</h3>
+          <p class="muted">Te decimos qué tiene, qué hay que cambiar y cuánto sale.</p>
+        </div>
+        <div class="card">
+          <h3>Mano de obra — $700 MXN</h3>
+          <p class="muted">La reparación completa; <strong>$400 MXN</strong> si el diagnóstico ya se hizo aquí. Refacciones aparte, siempre con tu autorización. Garantía de 90 días.</p>
+        </div>
+        <div class="card">
+          <h3>Desde otro estado</h3>
+          <p class="muted">Mándala por paquetería: en <a href="../../reparacion/envio/">envío al taller</a> cotizas la guía y te decimos cómo empacarla.</p>
+        </div>
+      </div>
+      <div class="hero__cta" style="margin-top:26px">
+        <a class="btn btn--accent btn--lg" href="../../reparacion/">Agendar mi cita</a>
+        <a class="btn btn--ghost btn--lg" href="https://wa.me/525575639255?text=Hola%2C%20mi%20Bambu%20Lab%20marca%20un%20c%C3%B3digo%20de%20error." target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="faq">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">Preguntas frecuentes</span>
+        <h2>Lo que nos preguntan</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>¿Dónde veo el código de error de mi Bambu Lab?</summary>
+          <div class="faq__body"><p>En la pantalla de la impresora, cuando la impresión se detiene, o en Bambu Studio y Bambu Handy, en la sección «Asistente» (HMS) del dispositivo. Copia el código tal cual y pégalo arriba.</p></div>
+        </details>
+        <details>
+          <summary>¿Qué es un código HMS?</summary>
+          <div class="faq__body"><p>HMS es el sistema con el que la impresora se revisa sola. Cada aviso tiene un código de 16 dígitos, por ejemplo HMS_0300-0100-0001-0002. Los primeros cuatro dicen el módulo (impresora, AMS, placa) y el resto la pieza y el problema.</p></div>
+        </details>
+        <details>
+          <summary>¿Todos los códigos significan que la impresora está descompuesta?</summary>
+          <div class="faq__body"><p>No. Muchos son avisos: el filamento se acabó, la impresión se pausó, falta actualizar el firmware o el archivo no coincide con la impresora. El buscador te dice cuáles puedes resolver tú y cuáles normalmente son una pieza o una tarjeta.</p></div>
+        </details>
+        <details>
+          <summary>¿Cuánto cuesta revisar un error en el taller?</summary>
+          <div class="faq__body"><p>El diagnóstico cuesta <strong>$300 MXN</strong>. La mano de obra de la reparación es <strong>$700 MXN</strong>, o <strong>$400 MXN</strong> si el diagnóstico ya se hizo aquí. Las refacciones van aparte y nunca se cambian sin que tú lo autorices.</p></div>
+        </details>
+        <details>
+          <summary>¿De dónde salen los mensajes?</summary>
+          <div class="faq__body"><p>El mensaje de cada código es el que publica Bambu Lab en su lista oficial de códigos. Lo que dice «qué hacer» es nuestra guía, escrita desde el taller.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:32px;width:auto">
+        <p>Compuesto térmico de metal líquido y filamento para impresión 3D. Inventario en
+          Ciudad de México, envío a todo el país.</p>
+      </div>
+      <div>
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../../liquid-ultra/">Liquid Ultra</a></li>
+          <li><a href="../../filamentos/">Filamentos 1.75 mm</a></li>
+          <li><a href="../../hotends/">Hotends y boquillas</a></li>
+          <li><a href="../../placas/">Placas de impresión</a></li>
+          <li><a href="../../bambulab/">Refacciones Bambu Lab</a></li>
+          <li><a href="../../#tienda">Tienda</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reparación</h4>
+        <ul>
+          <li><a href="../../reparacion/bambu-lab-a1/">Reparación Bambu Lab A1</a></li>
+          <li><a href="../../reparacion/bambu-lab-a1-mini/">Reparación Bambu Lab A1 mini</a></li>
+          <li><a href="../../reparacion/bambu-lab-a2l/">Reparación Bambu Lab A2L</a></li>
+          <li><a href="../../reparacion/bambu-lab-p1p/">Reparación Bambu Lab P1P</a></li>
+          <li><a href="../../reparacion/bambu-lab-p1s/">Reparación Bambu Lab P1S</a></li>
+          <li><a href="../../reparacion/bambu-lab-p2s/">Reparación Bambu Lab P2S</a></li>
+          <li><a href="../../reparacion/bambu-lab-x1-carbon/">Reparación Bambu Lab X1 Carbon</a></li>
+          <li><a href="../../reparacion/bambu-lab-x1e/">Reparación Bambu Lab X1E</a></li>
+          <li><a href="../../reparacion/bambu-lab-x2d/">Reparación Bambu Lab X2D</a></li>
+          <li><a href="../../reparacion/bambu-lab-h2d/">Reparación Bambu Lab H2D</a></li>
+          <li><a href="../../reparacion/bambu-lab-h2d-pro/">Reparación Bambu Lab H2D Pro</a></li>
+          <li><a href="../../reparacion/bambu-lab-h2s/">Reparación Bambu Lab H2S</a></li>
+          <li><a href="../../reparacion/bambu-lab-h2c/">Reparación Bambu Lab H2C</a></li>
+          <li><a href="../../reparacion/bambu-lab-h3c/">Reparación Bambu Lab H3C</a></li>
+          <li><a href="../../reparacion/ams/">Reparación AMS</a></li>
+          <li><a href="../../reparacion/creality-k1/">Reparación Creality K1</a></li>
+          <li><a href="../../reparacion/creality-k2/">Reparación Creality K2 Plus</a></li>
+          <li><a href="../../reparacion/creality-hi/">Reparación Creality Hi</a></li>
+          <li><a href="../../reparacion/creality-ender-3-v3/">Reparación Creality Ender-3 V3</a></li>
+          <li><a href="../../reparacion/creality-cfs/">Reparación Creality CFS</a></li>
+          <li><a href="../../reparacion/anycubic-kobra-s1/">Reparación Anycubic Kobra S1</a></li>
+          <li><a href="../../reparacion/anycubic-kobra-3/">Reparación Anycubic Kobra 3</a></li>
+          <li><a href="../../reparacion/anycubic-kobra-x/">Reparación Anycubic Kobra X</a></li>
+          <li><a href="../../reparacion/anycubic-ace-pro/">Reparación Anycubic ACE Pro</a></li>
+          <li><a href="../../reparacion/fallas/">Fallas comunes</a></li>
+          <li><a href="../../reparacion/">Agendar reparación</a></li>
+          <li><a href="../../servicios/">Todos los servicios</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/525575639255" target="_blank" rel="noopener">WhatsApp +52 55 7563 9255</a></li>
+          <li><a href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Tienda MercadoLibre</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Emisha Design And Consulting S.A. de C.V. · RFC EDC140515CJ7</span>
+      <span class="footer-legal"><a href="../../terminos/">Términos y condiciones</a> · <a href="../../privacidad/">Aviso de privacidad</a> · <a href="../../devoluciones/">Devoluciones</a></span>
+      <span>Ciudad de México, México</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=7782446c" defer></script>
+<script src="../../assets/vendor/sentry-browser-11.12.0.min.js" defer></script>
+<script src="../../assets/js/sentry-web.js?v=28663bf7" defer></script>
+<script src="../../assets/js/codigos-bambu.js?v=ec017201" defer></script>
+</body>
+</html>

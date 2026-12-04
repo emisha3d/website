@@ -200,8 +200,8 @@ La Snapmaker U1 y la Orange Storm no llevan AMS. La A1 mini no se renta.
   domicilio. Por eso no lleva depósito ni anticipo: se paga completo al empezar.
 - Requisitos al recoger: identificación oficial vigente (INE o pasaporte),
   comprobante de domicilio de menos de tres meses, contrato y pagaré firmados.
-- La mitad de lo pagado en renta se abona al precio de la impresora si se
-  compra el mismo modelo dentro de los tres meses siguientes.
+- Emisha no vende impresoras, solo las renta. Para más tiempo se extiende la
+  renta (por semana o por mes sale más barato que por día).
 
 ### 2.4 Corte y grabado láser bajo pedido
 
@@ -1473,6 +1473,22 @@ o cortar.
 - Calculadora de costos de impresión — https://www.emisha.com.mx/calculadora/
   Material, electricidad, desgaste y merma, y tres precios de venta sugeridos.
   Densidades usadas: PLA 1.24 g/cm³, PETG 1.27 g/cm³.
+- ¿Me alcanza un kilo? — https://www.emisha.com.mx/me-alcanza-un-kilo/
+  Cuántas piezas salen de 1 kg de filamento (con merma) y cuánto queda en un
+  carrete: peso en báscula menos el carrete vacío de su marca.
+- Códigos de error Bambu Lab — https://www.emisha.com.mx/reparacion/codigos/
+  Busca cualquier código HMS o de error (más de 2,500), muestra el mensaje de
+  Bambu Lab, qué parte de la impresora es y si se arregla en casa o en el taller.
+- ¿Qué mantenimiento le toca? — https://www.emisha.com.mx/reparacion/mantenimiento-preventivo/que-le-toca/
+  Lista de mantenimiento por modelo, horas de uso y materiales, con los
+  intervalos del fabricante; recordatorio para el calendario.
+- ¿Qué impresora 3D comprar? — https://www.emisha.com.mx/que-impresora-comprar/
+  Test de 7 preguntas: recomienda modelo con precio aproximado en México y
+  ofrece rentar ese modelo (o uno parecido) antes de comprar. Emisha no vende
+  impresoras.
+- Regalos personalizados — https://www.emisha.com.mx/regalos-personalizados/
+  Litofanía con foto del cliente o llavero/letrero con nombre, vista 3D,
+  precio al momento y pago en línea; se imprime en el taller.
 
 El cotizador de corte y grabado láser (https://www.emisha.com.mx/servicios/cotizador-laser/) es
 la excepción: ahí los archivos SÍ se suben a nuestro servidor, porque hay que

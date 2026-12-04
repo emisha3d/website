@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Me alcanza un kilo de filamento? Piezas por kg y peso de bobina vacía | Emisha</title>
+<meta name="description" content="Calcula cuántas piezas salen de 1 kg de filamento y cuánto te queda en el carrete: pésalo en la báscula, resta el peso de la bobina vacía (Bambu Lab, Creality, eSun, Sunlu y más) y ve gramos y metros. Gratis, sin registro.">
+<link rel="canonical" href="https://www.emisha.com.mx/me-alcanza-un-kilo/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emisha">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="¿Me alcanza un kilo de filamento?">
+<meta property="og:description" content="Cuántas piezas salen de 1 kg y cuánto filamento te queda en el carrete, con el peso de la bobina vacía de cada marca. Gratis.">
+<meta property="og:url" content="https://www.emisha.com.mx/me-alcanza-un-kilo/">
+<meta property="og:image" content="https://www.emisha.com.mx/assets/img/filamentos/petg-deep-orange.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/emisha-logo-512.png">
+<link rel="stylesheet" href="../assets/css/styles.css?v=663641aa">
+<style>
+  .ka-big { font-family: var(--font-mono); font-size: clamp(2.4rem, 7vw, 3.4rem); font-weight: 660; line-height: 1; font-variant-numeric: tabular-nums; }
+  .ka-veredicto { margin: 16px 0 0; padding: 14px 16px; border-radius: var(--radius); font-size: .95rem; }
+  .ka-veredicto--si { background: #ecfdf3; border: 1px solid rgba(21,128,61,.25); }
+  .ka-veredicto--si strong { color: #15803d; }
+  .ka-veredicto--no { background: #fffbeb; border: 1px solid rgba(180,83,9,.24); }
+  .ka-veredicto--no strong { color: var(--warn, #b45309); }
+  .ka-archivo { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+  .ka-archivo input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  .ka-archivo:focus-within { outline: 2px solid var(--brand); outline-offset: 2px; }
+  .ka-paso { display: inline-flex; width: 28px; height: 28px; border-radius: 50%; align-items: center; justify-content: center; background: var(--ink); color: #fff; font-size: .9rem; font-weight: 600; margin-right: 8px; vertical-align: 2px; }
+  #main [hidden] { display: none !important; }
+  #main .calc > * { min-width: 0; }
+  #main .field select, #main .field input { width: 100%; max-width: 100%; box-sizing: border-box; }
+  .ka-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 480px) { .ka-2col { grid-template-columns: 1fr; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.emisha.com.mx/me-alcanza-un-kilo/#app",
+      "name": "¿Me alcanza un kilo? Calculadora de filamento",
+      "url": "https://www.emisha.com.mx/me-alcanza-un-kilo/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Cualquier navegador moderno",
+      "inLanguage": "es-MX",
+      "isAccessibleForFree": true,
+      "description": "Herramienta gratuita que calcula cuántas piezas salen de un kilo de filamento, cuántos kilos hacen falta para un lote, y cuánto filamento queda en un carrete a partir de su peso en báscula y el peso aproximado de la bobina vacía de cada marca. Funciona en el navegador, sin registro.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "MXN" },
+      "provider": { "@id": "https://www.emisha.com.mx/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.emisha.com.mx/" },
+        { "@type": "ListItem", "position": 2, "name": "¿Me alcanza un kilo?", "item": "https://www.emisha.com.mx/me-alcanza-un-kilo/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.emisha.com.mx/me-alcanza-un-kilo/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuántas piezas salen de 1 kg de filamento?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Divide 1,000 gramos entre lo que pesa tu pieza más la merma. Si tu rebanador dice 25 g por pieza y le sumas 8 % de merma, cada pieza gasta 27 g, así que de un kilo salen 37 piezas. Los gramos de la pieza te los da tu rebanador antes de imprimir, y ya incluyen el relleno y los soportes." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto pesa una bobina vacía de filamento?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Depende de la marca y de si el carrete es de plástico o de cartón. Aproximadamente: Emisha 130 g (entre 115 y 150 g); Bambu Lab de plástico 250 g y de cartón 190 g; Creality 140 g; eSun de plástico 240 g y de cartón 145 g; Sunlu de plástico 220 g y su carrete ligero 140 g; Elegoo 155 g; Polymaker 140 g; Anycubic 170 g. Un carrete genérico de plástico ronda 220 g y uno de cartón 150 g. Son valores de referencia: el mismo fabricante cambia de carrete entre lotes, así que lo más exacto es pesar uno vacío de los tuyos y apuntarlo." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo sé cuánto filamento le queda a mi carrete?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Pésalo completo en una báscula de cocina y réstale lo que pesa el carrete vacío. Lo que sobra son los gramos de filamento. Para pasarlo a metros, divide esos gramos entre lo que pesa un metro: en 1.75 mm, un metro de PLA pesa unos 3 g, uno de PETG 3.05 g y uno de ABS 2.5 g." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántos metros tiene un kilo de filamento de 1.75 mm?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Depende de la densidad del material. Un kilo de PLA de 1.75 mm tiene unos 335 metros, PETG unos 327, TPU unos 344, ASA unos 389 y ABS unos 400. El ABS rinde más metros porque es más ligero." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué hay que contar merma?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Porque no todo el filamento termina en la pieza. La impresora tira una línea de limpieza antes de empezar, una primera capa que no pega se cancela y se repite, y si imprimes con varios colores cada cambio purga material. Para piezas de un solo color, entre 5 y 10 % es razonable. Con varios colores en el mismo archivo la merma puede ser de 20 % o más." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname)r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../" aria-label="Emisha — inicio">
+      <img src="../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:34px;width:auto">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-productos">Productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-productos">
+          <a href="../liquid-ultra/">Liquid Ultra</a>
+          <a href="../filamentos/">Filamentos</a>
+          <a href="../hotends/">Hotends</a>
+          <a href="../placas/">Placas</a>
+          <a href="../bambulab/">Bambu Lab</a>
+          <a href="../refacciones/">Refacciones pieza por pieza</a>
+        </div>
+      </div>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-servicios">Servicios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-servicios">
+          <a href="../servicios/">Servicios y reparación</a>
+          <a href="../reparacion/mantenimiento-preventivo/">Mantenimiento preventivo</a>
+          <a href="../impresion-3d-cdmx/">Impresión 3D en CDMX</a>
+          <a href="../renta/">Renta de impresoras</a>
+          <a href="../cotizador/">Cotizar pieza</a>
+          <a href="../servicios/cotizador-laser/">Cotizar corte láser</a>
+        </div>
+      </div>
+      <a href="../reparacion/">Agendar reparación</a>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn is-current" aria-expanded="false" aria-haspopup="true" aria-controls="nav-herramientas">Herramientas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-herramientas">
+          <a href="../cortador/">Cortador</a>
+          <a href="../calculadora/">Calculadora</a>
+          <a href="../me-alcanza-un-kilo/" aria-current="page">¿Me alcanza un kilo?</a>
+          <a href="../reparacion/codigos/">Códigos de error</a>
+          <a href="../reparacion/mantenimiento-preventivo/que-le-toca/">¿Qué mantenimiento le toca?</a>
+          <a href="../que-impresora-comprar/">¿Qué impresora comprar?</a>
+          <a href="../regalos-personalizados/">Regalos personalizados</a>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../diseno/">Diseño</a>
+      <a href="../contacto/">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" style="padding-bottom:20px">
+    <div class="wrap" style="max-width:800px;text-align:center">
+      <span class="eyebrow">Herramienta libre</span>
+      <h1 style="font-size:clamp(2rem,4.6vw,3rem);margin:16px 0 18px">¿Me alcanza un kilo de filamento?</h1>
+      <p class="lede" style="margin-inline:auto">
+        Cuántas piezas salen de 1 kg, cuántos kilos necesitas para tu lote y cuánto le queda
+        a ese carrete que ya está a medias. Pésalo en la báscula de la cocina y listo.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:34px">
+    <div class="wrap" style="max-width:980px">
+      <div class="calc">
+
+        <!-- ------------------------------------------------ 1. tu pieza -->
+        <div class="card">
+          <h2 style="font-size:1.15rem;margin-bottom:20px"><span class="ka-paso">1</span>¿Cuántas piezas salen de un kilo?</h2>
+          <div class="calc-inputs">
+            <div class="field">
+              <label for="ka-material">Material</label>
+              <select id="ka-material">
+                <option value="pla" selected>PLA</option>
+                <option value="petg">PETG</option>
+                <option value="abs">ABS</option>
+                <option value="asa">ASA</option>
+                <option value="tpu">TPU</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ka-gramos">Gramos por pieza</label>
+              <input type="number" id="ka-gramos" value="25" min="0" step="0.1" inputmode="decimal">
+              <span class="field__hint">Tu rebanador te lo dice antes de imprimir (ya trae relleno y soportes).</span>
+            </div>
+            <div>
+              <label class="btn btn--ghost btn--sm ka-archivo">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 16V4m0 0-4 4m4-4 4 4M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+                ¿No sabes cuánto pesa? Sube tu STL o 3MF
+                <input type="file" id="ka-archivo" accept=".stl,.3mf,model/stl,model/3mf" data-motor="/assets/js/cotizador.js">
+              </label>
+              <p class="field__hint" id="ka-archivo-estado" aria-live="polite" style="margin:8px 0 0"></p>
+              <div class="field" id="ka-relleno-campo" style="margin-top:12px" hidden>
+                <label for="ka-relleno">Relleno</label>
+                <select id="ka-relleno">
+                  <option value="0.1">10 %</option>
+                  <option value="0.15" selected>15 % (lo normal)</option>
+                  <option value="0.2">20 %</option>
+                  <option value="0.4">40 % (piezas que cargan peso)</option>
+                  <option value="1">100 % (sólida)</option>
+                </select>
+              </div>
+              <p class="field__hint" style="margin:8px 0 0">Tu archivo no sale de tu computadora: se lee aquí mismo en el navegador.</p>
+            </div>
+            <div class="ka-2col">
+              <div class="field">
+                <label for="ka-cantidad">¿Cuántas piezas quieres?</label>
+                <input type="number" id="ka-cantidad" value="50" min="1" step="1" inputmode="numeric">
+              </div>
+              <div class="field">
+                <label for="ka-merma">Merma</label>
+                <select id="ka-merma">
+                  <option value="5">5 % · bien calibrada</option>
+                  <option value="8" selected>8 % · lo normal</option>
+                  <option value="10">10 % · pieza nueva o difícil</option>
+                  <option value="20">20 % · varios colores</option>
+                </select>
+              </div>
+            </div>
+            <p class="field__hint" style="margin:0">
+              La <strong>merma</strong> es el filamento que no llega a la pieza: la línea de limpieza
+              antes de imprimir, la primera capa que no pegó y hay que repetir, y la purga en cada
+              cambio de color.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <div class="card" style="margin-bottom:18px" aria-live="polite">
+            <p class="muted" id="ka-res-vacio" style="margin:0">Escribe los gramos de tu pieza para ver el resultado.</p>
+            <div id="ka-res" hidden>
+              <p style="margin:0 0 6px">De 1 kg te salen</p>
+              <p style="margin:0 0 4px"><span class="ka-big" id="ka-n">—</span> <span id="ka-n-txt" style="font-size:1.2rem;font-weight:600">piezas</span></p>
+              <p class="muted" style="font-size:.85rem;margin:0 0 18px">
+                Cada una gasta <span id="ka-pieza-real">—</span> con <span id="ka-merma-txt">—</span> de merma
+                (unos <span id="ka-metros-pieza">—</span> de filamento).
+              </p>
+              <p class="muted" id="ka-n0" style="font-size:.85rem" hidden>Tu pieza pesa más de un kilo: necesitas más de 1 kg para una sola.</p>
+              <div class="calc-breakdown" style="margin-bottom:0">
+                <div class="calc-row"><span id="ka-para">Para tus piezas necesitas</span><span id="ka-necesario">—</span></div>
+                <div class="calc-row"><span>En gramos</span><span id="ka-necesario-g">—</span></div>
+                <div class="calc-row calc-row--total"><span>Pide</span><span id="ka-comprar">—</span></div>
+                <div class="calc-row"><span class="muted">Te sobran para la siguiente</span><span id="ka-sobra">—</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="border:2px solid var(--brand,#0b6bcb)">
+            <h2 style="font-size:1.1rem;margin-bottom:8px">Filamento PLA y PETG desde $249 el kg</h2>
+            <p style="font-size:.93rem;margin:0 0 14px">Ya sabes cuántos kg necesitas. Lo tenemos en CDMX y te lo mandamos a todo el país.</p>
+            <a class="btn btn--primary btn--lg" href="../filamentos/" style="display:block;text-align:center">Ver filamentos</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ---------------------------------------- 2. lo que te queda -->
+      <div class="calc" style="margin-top:30px">
+        <div class="card">
+          <h2 style="font-size:1.15rem;margin-bottom:20px"><span class="ka-paso">2</span>¿Me alcanza lo que me queda?</h2>
+          <div class="calc-inputs">
+            <div class="field">
+              <label for="ka-bascula">Peso del carrete en la báscula (g)</label>
+              <input type="number" id="ka-bascula" placeholder="Por ejemplo 640" min="0" step="1" inputmode="decimal">
+              <span class="field__hint">Pésalo con todo y carrete. Una báscula de cocina basta.</span>
+            </div>
+            <div class="field">
+              <label for="ka-carrete">¿De qué marca es el carrete?</label>
+              <select id="ka-carrete">
+                <option value="emisha" selected>Emisha</option>
+                <option value="bambu-plastico">Bambu Lab · plástico (o recarga montada en él)</option>
+                <option value="bambu-carton">Bambu Lab · cartón</option>
+                <option value="creality">Creality</option>
+                <option value="esun-plastico">eSun · plástico</option>
+                <option value="esun-carton">eSun · cartón</option>
+                <option value="sunlu-plastico">Sunlu · plástico</option>
+                <option value="sunlu-ligero">Sunlu · carrete ligero</option>
+                <option value="elegoo">Elegoo</option>
+                <option value="polymaker">Polymaker · cartón</option>
+                <option value="anycubic">Anycubic</option>
+                <option value="generico-plastico">Otra marca · plástico</option>
+                <option value="generico-carton">Otra marca · cartón</option>
+                <option value="otro">Ya pesé uno vacío</option>
+              </select>
+              <span class="field__hint">Carrete vacío: <strong id="ka-vacio-dato">—</strong>. Es aproximado; ve la tabla abajo.</span>
+            </div>
+            <div class="field" id="ka-vacio-campo" hidden>
+              <label for="ka-vacio">Peso del carrete vacío (g)</label>
+              <input type="number" id="ka-vacio" placeholder="Por ejemplo 230" min="0" step="1" inputmode="decimal">
+            </div>
+            <p class="field__hint" style="margin:0">Usamos el material y la pieza que pusiste en el paso 1.</p>
+          </div>
+        </div>
+
+        <div class="card" aria-live="polite">
+          <p class="muted" id="ka-q-vacio" style="margin:0">Pon el peso de tu carrete para ver cuánto le queda.</p>
+          <div id="ka-q" hidden>
+            <p id="ka-q-cero" hidden style="margin:0">Con ese peso el carrete está vacío, o el carrete pesa más de lo que pusimos. Si pesaste uno vacío de la misma marca, elige «Ya pesé uno vacío».</p>
+            <div id="ka-q-datos">
+              <p style="margin:0 0 6px">Te quedan</p>
+              <p style="margin:0 0 4px"><span class="ka-big" id="ka-queda">—</span></p>
+              <p class="muted" style="font-size:.85rem;margin:0">≈ <span id="ka-queda-m">—</span></p>
+              <p class="ka-veredicto" id="ka-veredicto" hidden></p>
+              <p class="muted" id="ka-justo" style="font-size:.85rem;margin:10px 0 0" hidden>Va muy justo: el peso del carrete vacío es aproximado, así que ten otro a la mano.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:30px;max-width:640px;margin-inline:auto">
+        <h2 style="font-size:1.15rem;margin-bottom:8px">¿Prefieres que la imprimamos nosotros?</h2>
+        <p style="font-size:.95rem;margin:0 0 14px">Sube tu STL o 3MF y ve el precio exacto en un minuto, sin registrarte. Recoges en Benito Juárez, CDMX, o te la mandamos.</p>
+        <a class="btn btn--ghost btn--lg" href="../cotizador/?desde=me-alcanza" style="display:block;text-align:center">Subir mi archivo y ver el precio</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================================================================ FAQ -->
+  <section class="section section--alt" id="faq">
+    <div class="wrap" style="max-width:840px">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">Preguntas frecuentes</span>
+        <h2>Kilos, gramos y carretes</h2>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>¿Cuántas piezas salen de 1 kg de filamento?</summary>
+          <div class="faq__body">
+            <p>Divide 1,000 gramos entre lo que pesa tu pieza más la merma. Si tu rebanador dice
+              25 g por pieza y le sumas 8 % de merma, cada pieza gasta 27 g, así que de un kilo
+              salen 37 piezas. Los gramos de la pieza te los da tu rebanador antes de imprimir, y
+              ya incluyen el relleno y los soportes.</p>
+          </div>
+        </details>
+
+        <details open>
+          <summary>¿Cuánto pesa una bobina vacía de filamento?</summary>
+          <div class="faq__body">
+            <p>Depende de la marca y de si el carrete es de plástico o de cartón. Estos son valores
+              aproximados para carretes de 1 kg:</p>
+            <div class="table-scroll" style="margin:16px 0">
+              <table class="specs">
+                <thead><tr><th scope="col">Carrete</th><th scope="col">Peso vacío aprox.</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Emisha</th><td>~130 g (115–150 g)</td></tr>
+                  <tr><th scope="row">Bambu Lab · plástico (reutilizable)</th><td>~250 g (215–260 g)</td></tr>
+                  <tr><th scope="row">Bambu Lab · cartón</th><td>~190 g</td></tr>
+                  <tr><th scope="row">Creality</th><td>~140 g</td></tr>
+                  <tr><th scope="row">eSun · plástico</th><td>~240 g (210–260 g)</td></tr>
+                  <tr><th scope="row">eSun · cartón</th><td>~145 g</td></tr>
+                  <tr><th scope="row">Sunlu · plástico</th><td>~220 g</td></tr>
+                  <tr><th scope="row">Sunlu · carrete ligero</th><td>~140 g</td></tr>
+                  <tr><th scope="row">Elegoo</th><td>~155 g</td></tr>
+                  <tr><th scope="row">Polymaker · cartón</th><td>~140 g</td></tr>
+                  <tr><th scope="row">Anycubic</th><td>~170 g</td></tr>
+                  <tr><th scope="row">Otra marca · plástico</th><td>~220 g</td></tr>
+                  <tr><th scope="row">Otra marca · cartón</th><td>~150 g</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>El mismo fabricante cambia de carrete entre lotes y el cartón gana o pierde unos
+              gramos con la humedad. Lo más exacto: cuando se te acabe uno, pésalo vacío y apúntalo
+              con plumón en el próximo de la misma marca.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>¿Cómo sé cuánto filamento le queda a mi carrete?</summary>
+          <div class="faq__body">
+            <p>Pésalo completo en una báscula de cocina y réstale lo que pesa el carrete vacío. Lo
+              que sobra son los gramos de filamento. Para pasarlo a metros, divide esos gramos entre
+              lo que pesa un metro: en 1.75 mm, un metro de PLA pesa unos 3 g, uno de PETG 3.05 g y
+              uno de ABS 2.5 g.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>¿Cuántos metros tiene un kilo de filamento de 1.75 mm?</summary>
+          <div class="faq__body">
+            <p>Depende de la densidad del material. Un kilo de PLA de 1.75 mm tiene unos 335 metros,
+              PETG unos 327, TPU unos 344, ASA unos 389 y ABS unos 400. El ABS rinde más metros
+              porque es más ligero.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>¿Por qué hay que contar merma?</summary>
+          <div class="faq__body">
+            <p>Porque no todo el filamento termina en la pieza. La impresora tira una línea de
+              limpieza antes de empezar, una primera capa que no pega se cancela y se repite, y si
+              imprimes con varios colores cada cambio purga material. Para piezas de un solo color,
+              entre 5 y 10 % es razonable. Con varios colores en el mismo archivo la merma puede ser
+              de 20 % o más.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight" style="padding-bottom:84px">
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="eyebrow">¿Ya sabes cuántos kg necesitas?</span>
+        <h2>Filamento PLA y PETG desde $249 el kg</h2>
+        <p>Inventario en la Ciudad de México y envío a todo el país. ¿Quieres saber cuánto te
+          cuesta cada pieza? Usa la <a href="../calculadora/">calculadora de costos</a>.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary btn--lg" href="../filamentos/">Ver filamentos</a>
+          <a class="btn btn--ghost btn--lg" href="../cotizador/">Mejor que la impriman ustedes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:32px;width:auto">
+        <p>Compuesto térmico de metal líquido y filamento para impresión 3D. Inventario en
+          Ciudad de México, envío a todo el país.</p>
+      </div>
+      <div>
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../liquid-ultra/">Liquid Ultra</a></li>
+          <li><a href="../liquid-ultra/#mundial">Edición Mundial</a></li>
+          <li><a href="../filamentos/">Filamentos 1.75 mm</a></li>
+          <li><a href="../hotends/">Hotends y boquillas</a></li>
+          <li><a href="../placas/">Placas de impresión</a></li>
+          <li><a href="../bambulab/">Refacciones Bambu Lab</a></li>
+          <li><a href="../servicios/">Servicios y reparación</a></li>
+          <li><a href="../impresion-3d-cdmx/">Impresión 3D en CDMX</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Herramientas</h4>
+        <ul>
+          <li><a href="../cotizador/">Cotizador 3D</a></li>
+          <li><a href="../servicios/cotizador-laser/">Cotizador láser</a></li>
+          <li><a href="../cortador/">Cortador de piezas</a></li>
+          <li><a href="../calculadora/">Calculadora de costos</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../assets/docs/emisha-liquid-ultra-sds.pdf">Hoja de seguridad (PDF)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/525575639255" target="_blank" rel="noopener">WhatsApp +52 55 7563 9255</a></li>
+          <li><a href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Tienda MercadoLibre</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Emisha Design And Consulting S.A. de C.V. · RFC EDC140515CJ7</span>
+      <span class="footer-legal"><a href="../terminos/">Términos y condiciones</a> · <a href="../privacidad/">Aviso de privacidad</a> · <a href="../devoluciones/">Devoluciones</a></span>
+      <span>Ciudad de México, México</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js?v=7782446c" defer></script>
+<script src="../assets/js/me-alcanza.js?v=a25df17d" defer></script>
+</body>
+</html>

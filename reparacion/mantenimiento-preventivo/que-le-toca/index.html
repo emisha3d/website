@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mantenimiento impresora 3D Bambu Lab: cada cuánto y qué le toca | Emisha</title>
+<meta name="description" content="¿Cada cuánto darle mantenimiento a tu impresora 3D? Escoge tu Bambu Lab, Creality o Anycubic, cuántas horas imprime y con qué materiales, y ve qué ya le toca, qué sigue pronto y qué todavía no, con los plazos del fabricante.">
+<link rel="canonical" href="https://www.emisha.com.mx/reparacion/mantenimiento-preventivo/que-le-toca/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emisha">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="¿Qué mantenimiento le toca a tu impresora 3D? — Emisha">
+<meta property="og:description" content="Bambu Lab, Creality y Anycubic: qué ya le toca, qué sigue pronto y qué todavía no, según las horas que imprime y tus materiales.">
+<meta property="og:url" content="https://www.emisha.com.mx/reparacion/mantenimiento-preventivo/que-le-toca/">
+<meta property="og:image" content="https://www.emisha.com.mx/assets/img/og-reparacion.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/emisha-logo-512.png">
+<link rel="stylesheet" href="../../../assets/css/styles.css?v=663641aa">
+<style>
+/* Checador «¿qué le toca?»: estilos propios (el picker es el mismo del formulario de citas). */
+.qlt-form{background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px 28px 26px;max-width:880px;margin-inline:auto}
+@media (max-width:520px){.qlt-form{padding:22px 16px 20px}}
+.qlt-paso{margin-bottom:26px}
+.qlt-paso:last-child{margin-bottom:0}
+.qlt-paso[hidden]{display:none}
+.qlt-paso__titulo{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qlt-paso__num{width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;font-size:.85rem;display:grid;place-items:center;flex-shrink:0}
+.qlt-paso__titulo h2{font-size:1.1rem;margin:0}
+.picker{border:0;padding:0;margin:0;min-width:0}
+.picker__grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.picker__grid--marcas{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.picker__item{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 6px 9px;border:1px solid var(--border);border-radius:var(--radius);background:#fff;cursor:pointer;text-align:center;transition:border-color .15s var(--ease),box-shadow .15s var(--ease),background .15s var(--ease)}
+.picker__item:hover{border-color:#cfd8e3}
+.picker__item input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+.picker__item:has(input:checked){border-color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand);background:#f5f9ff}
+.picker__item:has(input:focus-visible){outline:2px solid var(--brand);outline-offset:2px}
+.picker__media{width:64px;height:64px;display:grid;place-items:center}
+.picker__media img{width:64px;height:64px;object-fit:contain}
+.picker__label{font-size:.82rem;font-weight:600;line-height:1.2;color:var(--text)}
+.picker__item--marca{align-items:flex-start;text-align:left;padding:16px 16px 14px;gap:4px}
+.qlt-marca__nombre{font-size:1.05rem;font-weight:700;color:var(--text)}
+.qlt-marca__sub{font-size:.78rem;color:var(--muted);line-height:1.3}
+@media (max-width:520px){.picker__grid{grid-template-columns:repeat(3,1fr)}.picker__grid--marcas{grid-template-columns:1fr}}
+.qlt-campos{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.qlt-campos .field--ancho{grid-column:1/-1}
+@media (max-width:560px){.qlt-campos{grid-template-columns:1fr}}
+.field__hint{font-size:.82rem;color:var(--muted);margin:0}
+.field input:disabled{background:var(--surface-2,#f5f7fa);color:var(--muted)}
+.check{display:flex;align-items:flex-start;gap:9px;font-size:.93rem;color:var(--text-2);cursor:pointer;line-height:1.35}
+.check input{width:17px;height:17px;accent-color:var(--brand);margin-top:2px;flex-shrink:0}
+.field label.check{font-family:inherit;font-size:.93rem;letter-spacing:0;text-transform:none;color:var(--text-2)}
+.check small{display:block;color:var(--muted);font-size:.8rem}
+.qlt-checks{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px}
+@media (max-width:560px){.qlt-checks{grid-template-columns:1fr}}
+.qlt-presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.qlt-presets button{font:inherit;font-size:.8rem;border:1px solid var(--border);background:#fff;border-radius:999px;padding:5px 11px;cursor:pointer;color:var(--text-2)}
+.qlt-presets button[aria-pressed="true"]{border-color:var(--brand);background:#f5f9ff;color:var(--brand-600)}
+.qlt-regreso{max-width:880px;margin:0 auto 16px}
+.qlt-res{margin-top:40px;scroll-margin-top:calc(var(--h-header,67px) + 14px)}
+.qlt-res[hidden]{display:none}
+.qlt-res__h{margin:6px 0 8px}
+.qlt-nota{font-size:.9rem;color:var(--text-2);background:var(--brand-dim);border-radius:var(--radius-sm);padding:8px 12px;margin-top:10px}
+.qlt-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px;align-items:start}
+@media (max-width:960px){.qlt-cols{grid-template-columns:1fr}}
+.qlt-col{background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);padding:18px 16px 14px;border-top:4px solid var(--border)}
+.qlt-col--ya{border-top-color:#b42318}
+.qlt-col--pronto{border-top-color:var(--accent)}
+.qlt-col--no{border-top-color:#2e7d4f}
+.qlt-col h3{font-size:1.05rem;margin:0;display:flex;align-items:center;gap:8px}
+.qlt-count{font-size:.75rem;font-weight:700;background:var(--surface-2,#f1f3f6);border-radius:999px;padding:2px 8px;color:var(--text-2)}
+.qlt-col__sub{font-size:.85rem;margin:2px 0 12px}
+.qlt-vacio{font-size:.9rem}
+.qlt-item{border:1px solid var(--border);border-radius:var(--radius);margin-bottom:8px;background:#fff}
+.qlt-item summary{list-style:none;cursor:pointer;padding:11px 13px;display:flex;flex-direction:column;gap:6px}
+.qlt-item summary::-webkit-details-marker{display:none}
+.qlt-item__t{font-weight:650;font-size:.95rem;line-height:1.3;color:var(--text)}
+.qlt-item__t::after{content:" +";color:var(--muted);font-weight:400}
+.qlt-item[open] .qlt-item__t::after{content:" −"}
+.qlt-item__meta{display:flex;flex-wrap:wrap;gap:5px}
+.qlt-tag{font-size:.74rem;line-height:1.3;border-radius:6px;padding:2px 7px;background:var(--surface-2,#f1f3f6);color:var(--text-2)}
+.qlt-tag--tu{background:#e8f5ee;color:#1f6b43}
+.qlt-tag--taller{background:var(--accent-dim);color:var(--accent-text)}
+.qlt-tag--ambos{background:var(--brand-dim);color:var(--brand-600)}
+.qlt-item__body{padding:0 13px 12px;font-size:.9rem;color:var(--text-2)}
+.qlt-item__body p+p{margin-top:7px}
+.qlt-item__cuando{font-weight:600;color:var(--text)}
+.qlt-fuente{font-size:.8rem;color:var(--muted)}
+.qlt-abajo{margin-top:22px;align-items:start}
+.qlt-rutina{margin:0;padding-left:18px;display:grid;gap:7px;font-size:.92rem;color:var(--text-2)}
+.qlt-precio__total{font-size:2rem;font-weight:750;margin:6px 0 4px;font-variant-numeric:tabular-nums}
+.qlt-precio__total small{font-size:.85rem;font-weight:500;color:var(--muted)}
+.qlt-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.qlt-pie{font-size:.85rem;margin-top:18px}
+.qlt-link{font:inherit;background:none;border:0;padding:0;color:var(--brand);text-decoration:underline;cursor:pointer}
+.qlt-tabla td,.qlt-tabla th{font-family:inherit;font-size:.88rem;letter-spacing:0;text-transform:none;vertical-align:top;line-height:1.4}
+.qlt-tabla th[scope=row]{font-weight:650;color:var(--text);min-width:150px}
+.qlt-tabla td{min-width:150px}
+.specs.qlt-tabla tbody tr th[scope=row]{width:18%}
+.qlt-sinjs{max-width:880px;margin-inline:auto}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.emisha.com.mx/reparacion/mantenimiento-preventivo/que-le-toca/#app",
+      "name": "¿Qué mantenimiento le toca a mi impresora?",
+      "url": "https://www.emisha.com.mx/reparacion/mantenimiento-preventivo/que-le-toca/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Cualquiera (navegador)",
+      "inLanguage": "es-MX",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "MXN" },
+      "description": "Checador gratuito de mantenimiento para impresoras 3D Bambu Lab, Creality y Anycubic: según el modelo, las horas de impresión y los materiales, dice qué mantenimiento ya le toca, cuál sigue pronto y cuál todavía no, con los plazos del fabricante.",
+      "provider": { "@id": "https://www.emisha.com.mx/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.emisha.com.mx/" },
+        { "@type": "ListItem", "position": 2, "name": "Agendar reparación", "item": "https://www.emisha.com.mx/reparacion/" },
+        { "@type": "ListItem", "position": 3, "name": "Mantenimiento preventivo", "item": "https://www.emisha.com.mx/reparacion/mantenimiento-preventivo/" },
+        { "@type": "ListItem", "position": 4, "name": "¿Qué le toca a mi impresora?", "item": "https://www.emisha.com.mx/reparacion/mantenimiento-preventivo/que-le-toca/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.emisha.com.mx/reparacion/mantenimiento-preventivo/que-le-toca/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cada cuánto hay que darle mantenimiento a una impresora 3D Bambu Lab?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Depende del modelo. Según Bambu Lab, en la A1 los rieles se limpian y aceitan cada mes y los husillos del eje Z se engrasan cada 3 meses; en la P1 y la X1 las varillas se limpian cada mes y los husillos Z se engrasan cada 3 meses; en la P2S y la X2D el plazo de los ejes va de 1 a 3 meses según cuántas horas al día imprimes. Además, nosotros recomendamos un mantenimiento completo cada 6 meses o 500 horas, lo que llegue primero." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se les pone grasa a las varillas de carbono de la X1 y la P1?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Según Bambu Lab, las varillas de carbono del eje X no llevan lubricación: solo se limpian cada mes con alcohol isopropílico y un trapo sin pelusa. La grasa ahí frena el cabezal y hace que se gasten antes." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cada cuánto se cambian los tubos PTFE del AMS?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Bambu Lab recomienda cambiar los tubos PTFE del AMS cada 2 meses en uso normal, y revisarlos o cambiarlos cada mes si imprimes abrasivos como fibra de carbono o glow. Creality da el mismo plazo de 2 meses para el CFS." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cada cuánto se cambia la cuchilla del cortador?",
+          "acceptedAnswer": { "@type": "Answer", "text": "En la serie P1, X1 y H2, Bambu Lab pide revisarla cada 3 a 5 rollos de PLA, PETG, ABS o PC, y cada 1 a 2 rollos si imprimes PA-CF o PA-GF. En la P2S el plazo es de 8 a 12 rollos. Se cambia solo si ya está desafilada." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta el mantenimiento preventivo en el taller?",
+          "acceptedAnswer": { "@type": "Answer", "text": "En Emisha, Bambu Lab $700 por impresora más $300 si traes el AMS; Creality y Anycubic $1,000 con el CFS o el ACE incluido. Todo con IVA incluido y sin diagnóstico aparte. Refacciones solo si hacen falta y con tu autorización." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname)r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../../" aria-label="Emisha — inicio">
+      <img src="../../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:34px;width:auto">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-productos">Productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-productos">
+          <a href="../../../liquid-ultra/">Liquid Ultra</a>
+          <a href="../../../filamentos/">Filamentos</a>
+          <a href="../../../hotends/">Hotends</a>
+          <a href="../../../placas/">Placas</a>
+          <a href="../../../bambulab/">Bambu Lab</a>
+          <a href="../../../refacciones/">Refacciones pieza por pieza</a>
+        </div>
+      </div>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-servicios">Servicios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-servicios">
+          <a href="../../../servicios/">Servicios y reparación</a>
+          <a href="../../../reparacion/mantenimiento-preventivo/">Mantenimiento preventivo</a>
+          <a href="../../../impresion-3d-cdmx/">Impresión 3D en CDMX</a>
+          <a href="../../../renta/">Renta de impresoras</a>
+          <a href="../../../cotizador/">Cotizar pieza</a>
+          <a href="../../../servicios/cotizador-laser/">Cotizar corte láser</a>
+        </div>
+      </div>
+      <a href="../../../reparacion/">Agendar reparación</a>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn is-current" aria-expanded="false" aria-haspopup="true" aria-controls="nav-herramientas">Herramientas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-herramientas">
+          <a href="../../../cortador/">Cortador</a>
+          <a href="../../../calculadora/">Calculadora</a>
+          <a href="../../../me-alcanza-un-kilo/">¿Me alcanza un kilo?</a>
+          <a href="../../../reparacion/codigos/">Códigos de error</a>
+          <a href="../../../reparacion/mantenimiento-preventivo/que-le-toca/" aria-current="page">¿Qué mantenimiento le toca?</a>
+          <a href="../../../que-impresora-comprar/">¿Qué impresora comprar?</a>
+          <a href="../../../regalos-personalizados/">Regalos personalizados</a>
+        </div>
+      </div>
+      <a href="../../../blog/">Blog</a>
+      <a href="../../../diseno/">Diseño</a>
+      <a href="../../../contacto/">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+  <!-- =============================================================== HERO -->
+  <section class="hero" style="padding-bottom:40px">
+    <div class="wrap">
+      <span class="eyebrow eyebrow--accent">Checador gratis · Bambu Lab, Creality y Anycubic</span>
+      <h1>Mantenimiento de tu impresora 3D: qué le toca y cada cuánto</h1>
+      <p class="lede">
+        Escoge tu impresora, dinos cuánto la usas y con qué materiales, y te decimos qué ya le
+        toca, qué sigue pronto y qué todavía no. Los plazos son los que publica cada fabricante;
+        donde el fabricante no dice nada, te damos el que usamos en el taller y lo marcamos.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========================================================= CHECADOR -->
+  <section class="section section--alt" id="checador" style="padding-top:40px">
+    <div class="wrap">
+      <div class="note note--info qlt-regreso" data-qlt-regreso hidden>
+        <svg class="note__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+        <div>Qué bueno que regresas. Abajo está tu lista con tus respuestas de la vez pasada, ya con el tiempo que pasó.</div>
+      </div>
+
+      <noscript>
+        <div class="note note--warn qlt-sinjs">
+          <div>El checador necesita JavaScript. Abajo están los plazos de cada fabricante en una tabla, o
+            <a href="https://wa.me/525575639255?text=Hola%2C%20quiero%20saber%20qu%C3%A9%20mantenimiento%20le%20toca%20a%20mi%20impresora." target="_blank" rel="noopener">escríbenos por WhatsApp</a>.</div>
+        </div>
+      </noscript>
+
+      <form class="qlt-form" data-qlt novalidate>
+        <div class="qlt-paso">
+          <div class="qlt-paso__titulo"><span class="qlt-paso__num">1</span><h2>¿Qué marca es?</h2></div>
+          <fieldset class="picker">
+            <legend class="sr-only">Marca</legend>
+            <div class="picker__grid picker__grid--marcas" data-marcas></div>
+          </fieldset>
+        </div>
+
+        <div class="qlt-paso" data-paso-modelo hidden>
+          <div class="qlt-paso__titulo"><span class="qlt-paso__num">2</span><h2>¿Qué modelo?</h2></div>
+          <fieldset class="picker">
+            <legend class="sr-only">Modelo</legend>
+            <div class="picker__grid" data-modelos></div>
+          </fieldset>
+        </div>
+
+        <div data-paso-resto hidden>
+          <div class="qlt-paso">
+            <div class="qlt-paso__titulo"><span class="qlt-paso__num">3</span><h2>¿Cuánto la usas?</h2></div>
+            <div class="qlt-campos">
+              <div class="field field--ancho" data-multi-wrap hidden>
+                <label class="check"><input type="checkbox" data-multi name="multi"> <span data-multi-label>¿Tiene AMS?</span></label>
+              </div>
+              <div class="field">
+                <label for="qlt-semana">Horas de impresión por semana</label>
+                <input id="qlt-semana" name="semana" type="number" inputmode="numeric" min="0" max="168" step="1" value="10">
+                <div class="qlt-presets" role="group" aria-label="Ejemplos">
+                  <button type="button" data-preset="3">Poco · 3 h</button>
+                  <button type="button" data-preset="10">Fines de semana · 10 h</button>
+                  <button type="button" data-preset="30">Diario · 30 h</button>
+                  <button type="button" data-preset="80">Casi todo el día · 80 h</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="qlt-compro">¿Hace cuántos meses la compraste?</label>
+                <input id="qlt-compro" name="compro" type="number" inputmode="decimal" min="0" max="120" step="1" value="6">
+              </div>
+              <div class="field">
+                <label for="qlt-ultimo">¿Hace cuántos meses fue su último mantenimiento?</label>
+                <input id="qlt-ultimo" name="ultimo" type="number" inputmode="decimal" min="0" max="120" step="1" disabled>
+                <label class="check" style="margin-top:4px"><input type="checkbox" name="nunca" checked> Nunca se lo han hecho</label>
+              </div>
+              <div class="field">
+                <label for="qlt-horas">Horas que marca la impresora (opcional)</label>
+                <input id="qlt-horas" name="horas" type="number" inputmode="numeric" min="0" step="1" placeholder="Ej. 640">
+                <p class="field__hint">Si la impresora o su app te dicen las horas totales, ponlas y sale más exacto.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="qlt-paso">
+            <div class="qlt-paso__titulo"><span class="qlt-paso__num">4</span><h2>¿Con qué imprimes?</h2></div>
+            <div class="qlt-checks">
+              <label class="check"><input type="checkbox" checked disabled> <span>PLA y PETG<small>Lo normal; ya está contado.</small></span></label>
+              <label class="check"><input type="checkbox" name="abr"> <span>Abrasivos<small>Fibra de carbono o de vidrio (CF, GF), glow, madera, metálicos.</small></span></label>
+              <label class="check"><input type="checkbox" name="vol"> <span>ABS, ASA o PC<small>Sueltan vapores que ensucian varillas, cámaras y filtros.</small></span></label>
+              <label class="check"><input type="checkbox" name="tpu"> <span>TPU o flexibles</span></label>
+            </div>
+          </div>
+
+          <div class="qlt-paso">
+            <div class="qlt-paso__titulo"><span class="qlt-paso__num">5</span><h2>¿Ya nos la habías traído?</h2></div>
+            <label class="check"><input type="checkbox" name="regresa"> <span>Sí, ya le hicimos un mantenimiento o una reparación<small>Si ya eres cliente, el mantenimiento es de $700 sin importar la marca.</small></span></label>
+          </div>
+        </div>
+      </form>
+
+      <div class="qlt-res" data-qlt-resultado hidden aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ========================================================== PLAZOS -->
+  <section class="section" id="plazos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Los plazos, en una tabla</span>
+        <h2>Cada cuánto, según el fabricante</h2>
+        <p>Lo principal de cada guía oficial de mantenimiento, para que lo tengas a la mano. Un «rollo» es de 1 kg.</p>
+      </div>
+
+      <div class="table-scroll">
+        <table class="specs qlt-tabla">
+          <caption>Plazos publicados por Bambu Lab, Creality y Anycubic (revisados en diciembre de 2026).</caption>
+          <thead>
+            <tr><th scope="col">Impresora</th><th scope="col">Ejes</th><th scope="col">Eje Z</th><th scope="col">Cortador</th><th scope="col">Otros</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Bambu Lab A1 y A1 mini</th><td>Rieles: limpiar y aceitar cada mes (aceite, no grasa)</td><td>Grasa en husillos cada 3 meses</td><td>Revisar cada 3 rollos</td><td>Tubo PTFE cada 6 rollos (2 con fibra); hotend cada mes</td></tr>
+            <tr><th scope="row">Bambu Lab A2L</th><td>Riel X cada mes; eje Y cada 200 horas</td><td>—</td><td>Revisar cada 3 rollos</td><td>Ventiladores cada mes; tubo PTFE cada 6 rollos</td></tr>
+            <tr><th scope="row">Bambu Lab P1P, P1S, X1 Carbon y X1E</th><td>Varillas de carbono: solo limpiar, cada mes; varillas Y/Z: antióxido cada 3 meses</td><td>Grasa en husillos cada 3 meses</td><td>Cada 3 a 5 rollos (1 a 2 con PA-CF)</td><td>Filtro de carbón cada 3 meses a 8 h diarias</td></tr>
+            <tr><th scope="row">Bambu Lab P2S y X2D</th><td>Cada 1, 2 o 3 meses según imprimas 5 h o más, de 1 a 5 h o menos de 1 h al día</td><td>Cada 3, 4 o 5 meses, igual</td><td>Cada 8 a 12 rollos</td><td>Cámara cada 6 meses</td></tr>
+            <tr><th scope="row">Bambu Lab H2S, H2D y H2C</th><td>Riel X cada mes; eje Y cada 3 meses</td><td>Cada 3 meses</td><td>Cada 3 a 5 rollos</td><td>Hotend cada 5 rollos (2 con fibra); todo cada mes con filamentos de alta temperatura</td></tr>
+            <tr><th scope="row">AMS y AMS lite</th><td colspan="4">Tubos PTFE cada 2 meses en uso normal, cada mes con abrasivos o con la impresora trabajando todo el día</td></tr>
+            <tr><th scope="row">Creality K1, K1C y K1 Max</th><td>Limpiar cada 300 horas; antióxido en Y cada 6 meses</td><td>Grasa en husillos cada 300 horas</td><td>—</td><td>Calibrar vibraciones y nivelación cada 300 horas</td></tr>
+            <tr><th scope="row">Creality K2 Plus y K2 Pro</th><td>Rieles X cada mes; varillas Y/Z cada 3 meses</td><td>Cada 3 meses</td><td>Cada 5 rollos</td><td>Calibración de vibraciones cada mes; tubos del CFS cada 2 meses</td></tr>
+            <tr><th scope="row">Anycubic Kobra S1 y S1 Max</th><td>Varillas X y Y cada mes (la X sin grasa)</td><td>Grasa cada 3 meses</td><td>Cada 3 a 5 rollos</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="margin-top:16px;font-size:.92rem">Para la Hi, la serie Ender-3 V3, la Kobra 3, la Kobra X y la H3C no encontramos un calendario completo del fabricante; el checador usa el de modelos parecidos o el nuestro, y lo marca. Para todas recomendamos un mantenimiento completo cada 6 meses o 500 horas, lo que llegue primero.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================== FAQ -->
+  <section class="section section--tight section--alt" id="faq">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">Preguntas frecuentes</span>
+        <h2>Lo que nos preguntan de los plazos</h2>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>¿Cada cuánto hay que darle mantenimiento a una impresora 3D Bambu Lab?</summary>
+          <div class="faq__body"><p>Depende del modelo. Según Bambu Lab, en la A1 los rieles se limpian y aceitan cada mes y los husillos del eje Z se engrasan cada 3 meses; en la P1 y la X1 las varillas se limpian cada mes y los husillos Z se engrasan cada 3 meses; en la P2S y la X2D el plazo de los ejes va de 1 a 3 meses según cuántas horas al día imprimes. Además, nosotros recomendamos un mantenimiento completo cada 6 meses o 500 horas, lo que llegue primero.</p></div>
+        </details>
+        <details>
+          <summary>¿Se les pone grasa a las varillas de carbono de la X1 y la P1?</summary>
+          <div class="faq__body"><p>No. Según Bambu Lab, las varillas de carbono del eje X no llevan lubricación: solo se limpian cada mes con alcohol isopropílico y un trapo sin pelusa. La grasa ahí frena el cabezal y hace que se gasten antes.</p></div>
+        </details>
+        <details>
+          <summary>¿Cada cuánto se cambian los tubos PTFE del AMS?</summary>
+          <div class="faq__body"><p>Bambu Lab recomienda cambiar los tubos PTFE del AMS cada 2 meses en uso normal, y revisarlos o cambiarlos cada mes si imprimes abrasivos como fibra de carbono o glow. Creality da el mismo plazo de 2 meses para el CFS.</p></div>
+        </details>
+        <details>
+          <summary>¿Cada cuánto se cambia la cuchilla del cortador?</summary>
+          <div class="faq__body"><p>En la serie P1, X1 y H2, Bambu Lab pide revisarla cada 3 a 5 rollos de PLA, PETG, ABS o PC, y cada 1 a 2 rollos si imprimes PA-CF o PA-GF. En la P2S el plazo es de 8 a 12 rollos. Se cambia solo si ya está desafilada.</p></div>
+        </details>
+        <details>
+          <summary>¿Cuánto cuesta el mantenimiento preventivo en el taller?</summary>
+          <div class="faq__body"><p>Bambu Lab <strong>$700</strong> por impresora más $300 si traes el AMS; Creality y Anycubic <strong>$1,000</strong> con el CFS o el ACE incluido. Todo con IVA incluido y sin diagnóstico aparte. Refacciones solo si hacen falta y con tu autorización. Lo que incluye está en <a href="../../../reparacion/mantenimiento-preventivo/">Mantenimiento preventivo</a>.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================== CTA -->
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="eyebrow eyebrow--accent">Taller en CDMX</span>
+        <h2>¿Mejor que lo hagamos nosotros?</h2>
+        <p>Limpieza, lubricación, correas, extrusor, firmware, calibración completa y prueba de impresión, con reporte y fotos. Recepción de lunes a viernes de 12:00 a 18:00 en Av. División del Norte 1354, Piso 1, Letrán del Valle, Benito Juárez.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent btn--lg" href="../../../reparacion/mantenimiento-preventivo/agendar/">Agendar mi mantenimiento</a>
+          <a class="btn btn--ghost btn--lg" href="../../../reparacion/envio/">Desde otro estado</a>
+        </div>
+        <p style="margin-top:14px;font-size:.92rem">¿Prefieres WhatsApp? <a href="https://wa.me/525575639255?text=Hola%2C%20quiero%20agendar%20un%20mantenimiento%20preventivo%20para%20mi%20impresora." target="_blank" rel="noopener">Escríbenos al 55 7563 9255</a>.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:32px;width:auto">
+        <p>Compuesto térmico de metal líquido y filamento para impresión 3D. Inventario en
+          Ciudad de México, envío a todo el país.</p>
+      </div>
+      <div>
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../../../liquid-ultra/">Liquid Ultra</a></li>
+          <li><a href="../../../filamentos/">Filamentos 1.75 mm</a></li>
+          <li><a href="../../../hotends/">Hotends y boquillas</a></li>
+          <li><a href="../../../placas/">Placas de impresión</a></li>
+          <li><a href="../../../bambulab/">Refacciones Bambu Lab</a></li>
+          <li><a href="../../../#tienda">Tienda</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reparación</h4>
+        <ul>
+          <li><a href="../../../reparacion/bambu-lab-a1/">Reparación Bambu Lab A1</a></li>
+          <li><a href="../../../reparacion/bambu-lab-a1-mini/">Reparación Bambu Lab A1 mini</a></li>
+          <li><a href="../../../reparacion/bambu-lab-a2l/">Reparación Bambu Lab A2L</a></li>
+          <li><a href="../../../reparacion/bambu-lab-p1p/">Reparación Bambu Lab P1P</a></li>
+          <li><a href="../../../reparacion/bambu-lab-p1s/">Reparación Bambu Lab P1S</a></li>
+          <li><a href="../../../reparacion/bambu-lab-p2s/">Reparación Bambu Lab P2S</a></li>
+          <li><a href="../../../reparacion/bambu-lab-x1-carbon/">Reparación Bambu Lab X1 Carbon</a></li>
+          <li><a href="../../../reparacion/bambu-lab-x1e/">Reparación Bambu Lab X1E</a></li>
+          <li><a href="../../../reparacion/bambu-lab-x2d/">Reparación Bambu Lab X2D</a></li>
+          <li><a href="../../../reparacion/bambu-lab-h2d/">Reparación Bambu Lab H2D</a></li>
+          <li><a href="../../../reparacion/bambu-lab-h2d-pro/">Reparación Bambu Lab H2D Pro</a></li>
+          <li><a href="../../../reparacion/bambu-lab-h2s/">Reparación Bambu Lab H2S</a></li>
+          <li><a href="../../../reparacion/bambu-lab-h2c/">Reparación Bambu Lab H2C</a></li>
+          <li><a href="../../../reparacion/bambu-lab-h3c/">Reparación Bambu Lab H3C</a></li>
+          <li><a href="../../../reparacion/ams/">Reparación AMS</a></li>
+          <li><a href="../../../reparacion/">Agendar reparación</a></li>
+          <li><a href="../../../servicios/">Todos los servicios</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/525575639255" target="_blank" rel="noopener">WhatsApp +52 55 7563 9255</a></li>
+          <li><a href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Tienda MercadoLibre</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Emisha Design And Consulting S.A. de C.V. · RFC EDC140515CJ7</span>
+      <span class="footer-legal"><a href="../../../terminos/">Términos y condiciones</a> · <a href="../../../privacidad/">Aviso de privacidad</a> · <a href="../../../devoluciones/">Devoluciones</a></span>
+      <span>Ciudad de México, México</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/js/main.js?v=7782446c" defer></script>
+<script src="../../../assets/js/que-le-toca.js?v=dd0e1e9d" defer></script>
+</body>
+</html>

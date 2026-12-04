@@ -58,6 +58,11 @@ Datos que se citan seguido:
 
 - [Cortador de piezas 3D](https://www.emisha.com.mx/cortador/): separa, mueve, gira, escala y corta un STL o 3MF en el navegador.
 - [Calculadora de costos](https://www.emisha.com.mx/calculadora/): material, electricidad, desgaste y merma para saber cuánto cuesta imprimir una pieza.
+- [¿Me alcanza un kilo?](https://www.emisha.com.mx/me-alcanza-un-kilo/): cuántas piezas salen de 1 kg de filamento y cuánto queda en un carrete (peso del carrete vacío por marca).
+- [Códigos de error Bambu Lab](https://www.emisha.com.mx/reparacion/codigos/): busca cualquier código HMS o de error de Bambu Lab, qué significa y si lo puedes arreglar tú.
+- [¿Qué mantenimiento le toca?](https://www.emisha.com.mx/reparacion/mantenimiento-preventivo/que-le-toca/): lista de mantenimiento por modelo y horas de uso, según el fabricante.
+- [¿Qué impresora 3D comprar?](https://www.emisha.com.mx/que-impresora-comprar/): test de 7 preguntas con recomendación y precio aproximado en México; se puede rentar antes de comprar.
+- [Regalos personalizados](https://www.emisha.com.mx/regalos-personalizados/): litofanías con tu foto y llaveros o letreros con nombre, con precio y pago en línea.
 
 ## Guías del taller
 

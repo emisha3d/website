@@ -1,0 +1,7 @@
+Letras para /regalos-personalizados/ (subconjunto latin de Google Fonts, woff2).
+Todas bajo la SIL Open Font License 1.1 (https://openfontlicense.org): se pueden
+usar, incrustar y redistribuir, también en productos que se venden.
+
+pacifico-latin.woff2     Pacifico   (c) Vernon Adams, The Pacifico Project Authors
+fredoka-600-latin.woff2  Fredoka    (c) The Fredoka Project Authors
+anton-latin.woff2        Anton      (c) The Anton Project Authors
