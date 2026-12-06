@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://emisha-checkout.matosic-hrvoje.workers.dev" crossorigin>
 <link rel="preconnect" href="https://catalogo.emisha.com.mx" crossorigin>
 <link rel="preconnect" href="https://admin.canalpulse.com">
-<link rel="stylesheet" href="assets/css/styles.css?v=663641aa">
+<link rel="stylesheet" href="assets/css/styles.css?v=73b09740">
 
 <style>
 /* Estilos propios de la tienda (la hoja global no se toca desde aquí). */
@@ -175,6 +175,15 @@ a.prod__media{cursor:pointer}
 .drawer__cuenta div{display:flex;justify-content:space-between}
 .drawer__cuenta .drawer__total{font-weight:700;font-size:1.06rem;border-top:1px solid var(--border);padding-top:8px;margin-top:3px}
 .drawer__falta{color:var(--brand);font-size:.85rem}
+.atajos{display:none}
+@media (max-width:720px){
+.atajos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 4px}
+.atajos__item{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius);background:#fff;color:var(--text);text-decoration:none;min-height:58px;justify-content:center}
+.atajos__item b{font-size:.92rem;font-weight:650;line-height:1.2}
+.atajos__item span{font-size:.78rem;color:var(--muted)}
+.atajos__item--fuerte{background:var(--ink);border-color:var(--ink);color:#fff}
+.atajos__item--fuerte span{color:rgba(255,255,255,.75)}
+}
 </style>
 
 <script type="application/ld+json">
@@ -294,7 +303,7 @@ a.prod__media{cursor:pointer}
   ]
 }
 </script>
-<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname)r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
+<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname||/(^|\.)(emisha\.com\.mx|workers\.dev|mercadopago\.com(\.mx)?|mpago\.la)$/.test(r))r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -379,6 +388,15 @@ a.prod__media{cursor:pointer}
       <!-- Sin hidden a propósito: la caja vacía ya ocupa la altura de la tira
            (.banner:empty en styles.css) y al llenarse no empuja la tienda. -->
       <div class="banner" data-banner aria-label="Avisos" role="region" tabindex="0"></div>
+
+      <!-- Accesos rápidos, solo en celular: ahí la tienda mide ~40 pantallas y
+           los servicios quedaban solo en la tira de avisos. -->
+      <nav class="atajos" aria-label="Servicios">
+        <a class="atajos__item atajos__item--fuerte" href="reparacion/"><b>Reparar mi impresora</b><span>Diagnóstico $300</span></a>
+        <a class="atajos__item" href="cotizador/"><b>Cotizar una pieza</b><span>Sube tu STL o 3MF</span></a>
+        <a class="atajos__item" href="filamentos/"><b>Filamento</b><span>Desde $249 el kg</span></a>
+        <a class="atajos__item" href="refacciones/"><b>Refacciones</b><span>Bambu Lab y más</span></a>
+      </nav>
 
       <!-- El encabezado se quitó para que las piezas empiecen justo bajo el
            buscador. El h1 se queda oculto a la vista: es la señal principal

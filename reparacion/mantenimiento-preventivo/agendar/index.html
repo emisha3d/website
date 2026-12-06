@@ -14,7 +14,7 @@
 
 <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../assets/img/emisha-logo-512.png">
-<link rel="stylesheet" href="../../../assets/css/styles.css?v=663641aa">
+<link rel="stylesheet" href="../../../assets/css/styles.css?v=73b09740">
 
 <style>
 /* Mismo formulario que /reparacion/ (sus estilos viven en esa página, no en la
@@ -53,7 +53,7 @@
 [data-agregar-equipo]{margin-top:6px}
 [data-agregar-equipo][hidden]{display:none}
 .picker{border:0;padding:0;margin:0;min-width:0;grid-column:1/-1}
-.picker legend{font-family:var(--font-mono);font-size:.665rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:0;margin-bottom:8px}
+.picker legend{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:0;margin-bottom:8px}
 .picker__grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
 .picker__item{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 6px 9px;border:1px solid var(--border);border-radius:var(--radius);background:#fff;cursor:pointer;text-align:center;transition:border-color .15s var(--ease),box-shadow .15s var(--ease),background .15s var(--ease)}
 .picker__item:hover{border-color:#cfd8e3}
@@ -104,7 +104,7 @@
 .dato svg{width:18px;height:18px;flex-shrink:0;color:var(--brand);margin-top:2px}
 .incluye{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:.92rem;color:var(--text-2)}
 .incluye li{display:flex;gap:8px}
-.picker__marca{display:block;font-family:var(--font-mono);font-size:.58rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.picker__marca{display:block;font-family:var(--font-mono);font-size:.66rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 .incluye li::before{content:"✓";color:var(--brand);font-weight:700}
 .confirmacion{background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);padding:32px 30px}
 @media (max-width:520px){.confirmacion{padding:24px 18px}}
@@ -128,8 +128,20 @@
 .cita-encabezado h1{font-size:clamp(1.35rem,2.6vw,1.6rem);margin:0 0 6px}
 .cita-encabezado__linea{margin:0;color:var(--muted);font-size:.88rem;line-height:1.5}
 @media (max-width:600px){.cita-encabezado{padding:16px 0 12px}}
+/* Marca: en el HTML (antes la ponía configurador.js y la página brincaba al cargar). */
+.picker__grid--marcas{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+[data-cfg-marcas]{margin-bottom:16px}
+.picker__item--marca{align-items:flex-start;text-align:left;padding:16px 16px 14px;gap:4px}
+.picker__item--marca .cfg-marca__nombre{font-size:1.05rem;font-weight:700;color:var(--text)}
+.picker__item--marca .cfg-marca__sub{font-size:.78rem;color:var(--muted);line-height:1.3}
+[data-cfg-listo] .picker__marca{display:none}
+/* Sin marca todavía: los modelos no se muestran (eran 3 pantallas en celular). */
+.cfg-elige-marca{display:none;margin:0;font-size:.88rem;color:var(--muted)}
+[data-equipo]:not(:has([data-cfg-marcas] input:checked)) [data-picker-modelo] .picker__grid{display:none}
+[data-equipo]:not(:has([data-cfg-marcas] input:checked)) [data-picker-modelo] .cfg-elige-marca{display:block}
+@media (max-width:520px){.picker__grid--marcas{grid-template-columns:1fr}}
 </style>
-<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname)r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
+<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname||/(^|\.)(emisha\.com\.mx|workers\.dev|mercadopago\.com(\.mx)?|mpago\.la)$/.test(r))r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -213,13 +225,18 @@
               <div class="cita-paso__titulo"><span class="cita-paso__num">1</span><h2>Tu impresora</h2></div>
               <div class="cita-campos">
                 <div data-equipos>
-                  <div class="equipo-bloque" data-equipo>
+                  <div class="equipo-bloque" data-equipo data-cfg-listo>
                     <div class="equipo-bloque__cab">
                       <span class="equipo-bloque__num" data-equipo-titulo></span>
                       <button type="button" class="equipo-bloque__quitar" data-quitar-equipo hidden>Quitar</button>
                     </div>
+                <fieldset class="picker cfg-paso" data-cfg-marcas>
+                  <legend>Marca</legend>
+                  <div class="picker__grid picker__grid--marcas"><label class="picker__item picker__item--marca"><input type="radio" name="cfg_marca" value="bambu"><span class="cfg-marca__nombre">Bambu Lab</span><span class="cfg-marca__sub">A1, P1, P2, X1, X2, H2, H3 y AMS</span></label><label class="picker__item picker__item--marca"><input type="radio" name="cfg_marca" value="creality"><span class="cfg-marca__nombre">Creality</span><span class="cfg-marca__sub">K1, K2, Hi, Ender-3 V3 y CFS</span></label><label class="picker__item picker__item--marca"><input type="radio" name="cfg_marca" value="anycubic"><span class="cfg-marca__nombre">Anycubic</span><span class="cfg-marca__sub">Kobra S1, Kobra 3, Kobra X y ACE Pro</span></label></div>
+                </fieldset>
                 <fieldset class="picker" data-picker-modelo>
                   <legend>Modelo</legend>
+                  <p class="cfg-elige-marca">Primero elige la marca.</p>
                   <div class="picker__grid picker__grid--modelos">
                     <label class="picker__item"><input type="radio" data-campo="modelo" name="modelo" value="A1" required><span class="picker__media picker__media--modelo"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 41h32"/><path d="M13 41V9M35 41V9"/><path d="M13 17h22"/><rect x="21" y="17" width="6" height="7" rx="1"/><path d="M15 34h18"/></svg></span><span class="picker__label">A1</span></label>
                     <label class="picker__item"><input type="radio" data-campo="modelo" name="modelo" value="A1 mini"><span class="picker__media picker__media--modelo"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 41h26"/><path d="M15 41V13"/><path d="M15 21h18"/><rect x="21" y="21" width="6" height="6" rx="1"/><path d="M17 34h14"/></svg></span><span class="picker__label">A1 mini</span></label>
@@ -456,6 +473,6 @@
 <script src="../../../assets/vendor/sentry-browser-11.12.0.min.js" defer></script>
 <script src="../../../assets/js/sentry-web.js?v=28663bf7" defer></script>
 <script src="../../../assets/js/mantenimiento.js?v=c0d9eed4" defer></script>
-<script src="../../../assets/js/configurador.js?v=54a7107b" defer></script>
+<script src="../../../assets/js/configurador.js?v=98053c21" defer></script>
 </body>
 </html>

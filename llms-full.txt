@@ -9,11 +9,11 @@
 > hotends y el compuesto térmico de metal líquido Liquid Ultra). Enviamos a
 > todo México.
 
-Generado: 2026-12-04
+Generado: 2026-12-05
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
-- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-04
+- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-06
 - Productos propios Emisha: site/assets/data/propios-3d.json (2026-09-09)
 
 Los precios están en pesos mexicanos (MXN) e incluyen IVA salvo que se indique
@@ -429,14 +429,14 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-986 piezas con existencia confirmada, listas para salir de la Ciudad de
+987 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
 comprar, porque boquillas y hotends NO son iguales entre las series A1, P1,
 X1 y H2. Emisha no es distribuidor autorizado de Bambu Lab.
 
-### 4.1 Refacciones y piezas de repuesto (651 piezas)
+### 4.1 Refacciones y piezas de repuesto (652 piezas)
 
 Rango de precio: $49 MXN a $80,989 MXN.
 
@@ -545,7 +545,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Carril lineal del eje Y para A1 — $1,919 MXN · Compatible: A1 · SKU FAC042
 - Carro del cabezal de impresión para serie X2D — $1,089 MXN · Compatible: X2D · SKU FAE057
 - Cinturón X y y para series P2S — $509 MXN · Compatible: P2S · SKU FAC169
-- Cinturón Y para A1 — $289 MXN · Compatible: A1 · SKU FAB007
+- Cinturón Y para A1 — $469 MXN · Compatible: A1 · SKU FAB007
 - Cinturón Y para A1 mini — $289 MXN · Compatible: A1 mini · SKU FAB004
 - Cinturón Z para A1 — $219 MXN · Compatible: A1 · SKU FAB008
 - Coleccion de kit de componentes de raton inalambrico Bambu Lab — $509 MXN · SKU MH002
@@ -595,6 +595,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Cortador de filamento de repuesto para A1 mini y A1 — $219 MXN · Compatible: A1 mini, A1 · SKU FAC034
 - Cortador de filamento para serie X2D — derecho — $219 MXN · Compatible: X2D · SKU FAC204
 - Cortador de filamento para serie X2D — izquierdo — $219 MXN · Compatible: X2D · SKU FAC203
+- Creality Pika escáner 3D portátil con IA — $25,989 MXN · SKU CR-PIKA-SCANNER
 - Cristal lateral izquierdo para H2D — $869 MXN · Compatible: H2D · SKU FAS042
 - Cubierta de placa AP compatible con serie H2 — $509 MXN · Compatible: serie H2 · SKU FAC103
 - Cubierta de placa de CA compatible con serie H2 — $289 MXN · Compatible: serie H2 · SKU FAC104
@@ -1296,7 +1297,7 @@ Rango de precio: $479 MXN a $6,839 MXN.
 - Placa de ingeniería para series H2 — $1,829 MXN · Compatible: serie H2 · SKU FAP038
 - Placa fría (supertack) Pro de Bambu Lab para series H2C y h3c — $2,639 MXN · Compatible: H2C · SKU FAP041
 - Placa PEI lisa compatible con A1 mini — $749 MXN · Compatible: A1 mini · SKU FAP008
-- Placa PEI lisa compatible con H2D/H2S — $2,399 MXN · Compatible: H2D, H2S · SKU FAP026
+- Placa PEI lisa compatible con H2D/H2S — $2,429 MXN · Compatible: H2D, H2S · SKU FAP026
 - Placa PEI texturizada compatible con A1 mini — $679 MXN · Compatible: A1 mini · SKU FAP009
 - Placa PEI texturizada compatible con H2D/H2S — $1,829 MXN · Compatible: H2D, H2S · SKU FAP025
 - Placa PEI texturizada para serie A1 mini — $809 MXN · Compatible: serie A1 · SKU FAP012
@@ -1552,7 +1553,7 @@ puedan consultarlo y CITARLO. Se permite reproducir y citar su contenido con
 atribución a Emisha y un enlace a https://www.emisha.com.mx.
 
 Al citar precios o existencias, conviene decir que son del catálogo del
-2026-12-04 y que se confirman al tomar el pedido. Emisha no se hace responsable
+2026-12-05 y que se confirman al tomar el pedido. Emisha no se hace responsable
 de decisiones tomadas sobre datos desactualizados que se hayan copiado de una
 versión anterior de este archivo.
 

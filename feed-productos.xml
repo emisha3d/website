@@ -4,7 +4,7 @@
     <title>Emisha — filamento, refacciones y placas para impresión 3D</title>
     <link>https://www.emisha.com.mx/tienda/</link>
     <description>Catálogo de Emisha: filamento propio 1.75 mm, hotends, boquillas, placas de impresión y refacciones Bambu Lab. Inventario en Ciudad de México, envío a todo México.</description>
-    <lastBuildDate>2026-12-04</lastBuildDate>
+    <lastBuildDate>2026-12-05</lastBuildDate>
     <item>
       <g:id>EMI-PL-NEO-257</g:id>
       <title><![CDATA[Placa Emisha Neo Ultra Sticky 257 × 257 mm]]></title>
@@ -2795,7 +2795,7 @@
       <link>https://www.emisha.com.mx/refacciones/cinturon-y-para-a1-fab007/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAB007.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>289.00 MXN</g:price>
+      <g:price>469.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAB007</g:mpn>
@@ -6225,7 +6225,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-pei-lisa-compatible-con-h2d-h2s-fap026/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAP026.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2399.00 MXN</g:price>
+      <g:price>2429.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAP026</g:mpn>
@@ -9185,6 +9185,20 @@
       <g:mpn>FAZ031</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>CR-PIKA-SCANNER</g:id>
+      <title><![CDATA[Creality Pika escáner 3D portátil con IA]]></title>
+      <description><![CDATA[Creality Pika escáner 3D portátil con IA. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/creality-pika-escaner-3d-portatil-con-ia-cr-scanner/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/CR-PIKA-SCANNER.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>25989.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Creality</g:brand>
+      <g:mpn>CR-PIKA-SCANNER</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
     <item>
       <g:id>FAZ054</g:id>
@@ -15185,7 +15199,7 @@
       <link>https://www.emisha.com.mx/refacciones/lamina-de-repuesto-para-placa-de-alta-temperatura-fap002-1/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/FAP002-1</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>759.00 MXN</g:price>
+      <g:price>769.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAP002-1</g:mpn>
@@ -15199,7 +15213,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-pei-texturizada-compatible-con-p1-x1-a1-fap007/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/FAP007</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>1589.00 MXN</g:price>
+      <g:price>1609.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAP007</g:mpn>
@@ -15213,7 +15227,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-fria-supertrack-compatible-con-a1-mini-fap024/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/FAP024</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>1069.00 MXN</g:price>
+      <g:price>1079.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAP024</g:mpn>
@@ -15315,20 +15329,6 @@
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4008060266</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
-    </item>
-    <item>
-      <g:id>CR-PIKA-SCANNER</g:id>
-      <title><![CDATA[Creality Pika escáner 3D portátil con IA]]></title>
-      <description><![CDATA[Creality Pika escáner 3D portátil con IA. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/creality-pika-escaner-3d-portatil-con-ia-cr-scanner/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/CR-PIKA-SCANNER</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>22469.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Creality</g:brand>
-      <g:mpn>CR-PIKA-SCANNER</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
