@@ -428,14 +428,14 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-985 piezas con existencia confirmada, listas para salir de la Ciudad de
+986 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
 comprar, porque boquillas y hotends NO son iguales entre las series A1, P1,
 X1 y H2. Emisha no es distribuidor autorizado de Bambu Lab.
 
-### 4.1 Refacciones y piezas de repuesto (652 piezas)
+### 4.1 Refacciones y piezas de repuesto (653 piezas)
 
 Rango de precio: $49 MXN a $80,989 MXN.
 
@@ -992,6 +992,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Tarjeta micro SD de 32 gb para A1, serie X1 y P1 — $469 MXN · Compatible: A1, serie P1, serie X1 · SKU FAZ015
 - Tarjeta principal para Ender-3 Creality — $2,399 MXN · SKU 6001020007
 - Tarjeta principal para serie a2l — $2,689 MXN · SKU DLB078
+- Tarjeta TH para serie a2l — $1,019 MXN · SKU DLB074
 - Tarjeta TH para serie X2D — $1,669 MXN · Compatible: X2D · SKU DLB064
 - Tensor de banda XY para P2S — $289 MXN · Compatible: P2S · SKU FAC174
 - Tensor de correa XY compatible con H2D — $289 MXN · Compatible: H2D · SKU FAB009
@@ -1012,7 +1013,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Tubo de acero inoxidable para impresora 3D Ender 3 Max — $129 MXN · SKU 4004050002
 - Tubo de garganta de aleación de cobre+titanio para CR-10 Smart Pro/Ender-3S1 pr — $709 MXN · SKU 4004050019
 - Tubo de PTFE (alimentación filamento AMS y externo) compatible con H2D — $259 MXN · Compatible: H2D, AMS · SKU FAT010
-- Tubo de PTFE (cabezal) compatible con H2D — $319 MXN · Compatible: H2D · SKU FAT009
+- Tubo de PTFE (cabezal) compatible con H2D — $289 MXN · Compatible: H2D · SKU FAT009
 - Tubo de PTFE 185 mm*2 + 225 mm*2 (interno) compatible con AMS 2 Pro — $219 MXN · Compatible: AMS 2 Pro · SKU FAT008
 - Tubo de PTFE 195 mm*4 + 230 mm*4 (interno) compatible con AMS 1 — $219 MXN · Compatible: AMS · SKU FAT002-8
 - Tubo de PTFE 263 mm*1 compatible con AMS HT — $259 MXN · Compatible: AMS HT · SKU FAT011
@@ -1071,7 +1072,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Ventilador de capa 4010 24 V compatible con series Ender y series CR — $279 MXN · SKU 4004110082
 - Ventilador de capa 5015 24 V para impresora 3D Sermoon D3 — $349 MXN · SKU 3205010294
 - Ventilador de circulacion de calor de la cámara compatible con serie H2 — $869 MXN · Compatible: serie H2 · SKU FAF018
-- Ventilador de enfriamento de hotend compatible con A1 mini y A1 — $749 MXN · Compatible: A1 mini, A1 · SKU FAF007
+- Ventilador de enfriamento de hotend compatible con A1 mini y A1 — $509 MXN · Compatible: A1 mini, A1 · SKU FAF007
 - Ventilador de enfriamento de piezas compatible con A1 mini y A1 — $439 MXN · Compatible: A1 mini, A1 · SKU FAF006
 - Ventilador de enfriamiento de pieza compatible con a2l — $769 MXN · SKU FAF026
 - Ventilador de enfriamiento del hotend compatible con a2l — $769 MXN · SKU FAF027
@@ -1312,7 +1313,7 @@ Rango de precio: $249 MXN a $10,709 MXN.
 - AMS hub compatible con P1P,P1S,X1C — $1,379 MXN · Compatible: P1P, P1S, X1C, AMS · SKU SA002-N
 - AMS Lite hub compartible con serie A1 — $1,359 MXN · Compatible: serie A1, AMS lite · SKU BAMBULAB-AMS-HUB
 - Bobina RFID AMS HT — $309 MXN · Compatible: AMS HT · SKU SAA059
-- Concentrador de filamentos para AMS Lite — $249 MXN · Compatible: AMS lite · SKU SA006-N
+- Concentrador de filamentos para AMS Lite — $359 MXN · Compatible: AMS lite · SKU SA006-N
 - Mango redondo para abrir y cerrar la tapa superior del AMS — $249 MXN · Compatible: AMS · SKU SAA026
 - Marco principal AMS 2 Pro — $879 MXN · Compatible: AMS 2 Pro · SKU SAA032
 - Marco principal AMS HT — $1,489 MXN · Compatible: AMS HT · SKU SAA051
@@ -1341,8 +1342,8 @@ Rango de precio: $199 MXN a $4,739 MXN.
 - Filamento Bambu Lab ABS GF naranja 1.75 mm 1 kg — $989 MXN · SKU BAMBULAB-ABS-GF-NARANJA
 - Filamento Bambu Lab ABS GF rojo 1.75 mm 1 kg — $989 MXN · SKU BAMBULAB-ABS-GF-ROJO
 - Filamento Bambu Lab ABS naranja 1.75 mm 1 kg — $849 MXN · SKU BAMBULAB-ABS-NARANJA
-- Filamento Bambu Lab ABS plateado 1.75 mm 1 kg — $639 MXN · SKU BAMBULAB-ABS-PLATEADO
-- Filamento Bambu Lab ABS verde 1.75 mm 1 kg — $849 MXN · SKU BAMBULAB-ABS-VERDE
+- Filamento Bambu Lab ABS plateado 1.75 mm 1 kg — $509 MXN · SKU BAMBULAB-ABS-PLATEADO
+- Filamento Bambu Lab ABS verde 1.75 mm 1 kg — $509 MXN · SKU BAMBULAB-ABS-VERDE
 - Filamento Bambu Lab PA6 GF azul 1.75 mm 1 kg — $1,149 MXN · SKU BAMBULAB-PA6-GF-AZUL
 - Filamento Bambu Lab PA6 GF blanco 1.75 mm 1 kg — $1,159 MXN · SKU BAMBULAB-PA6-GF-BLANCO
 - Filamento Bambu Lab PA6 GF gris 1.75 mm 1 kg — $1,159 MXN · SKU BAMBULAB-PA6-GF-GRIS

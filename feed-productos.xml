@@ -667,7 +667,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-abs-plateado-1-75-mm-1-kg-abs-plateado/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-ABS-PLATEADO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>639.00 MXN</g:price>
+      <g:price>509.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-ABS-PLATEADO</g:mpn>
@@ -681,7 +681,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-abs-verde-1-75-mm-1-kg-abs-verde/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-ABS-VERDE.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>849.00 MXN</g:price>
+      <g:price>509.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-ABS-VERDE</g:mpn>
@@ -4951,7 +4951,7 @@
       <link>https://www.emisha.com.mx/refacciones/ventilador-de-enfriamiento-de-hotend-compatible-con-a1-faf007/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAF007.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>749.00 MXN</g:price>
+      <g:price>509.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAF007</g:mpn>
@@ -7037,7 +7037,7 @@
       <link>https://www.emisha.com.mx/refacciones/tubo-de-ptfe-cabezal-compatible-con-h2d-fat009/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAT009.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>319.00 MXN</g:price>
+      <g:price>289.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAT009</g:mpn>
@@ -7499,7 +7499,7 @@
       <link>https://www.emisha.com.mx/refacciones/concentrador-de-filamentos-para-ams-lite-sa006-n/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SA006-N.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>249.00 MXN</g:price>
+      <g:price>359.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SA006-N</g:mpn>
@@ -13061,6 +13061,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB078</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>DLB074</g:id>
+      <title><![CDATA[Tarjeta TH para serie A2L]]></title>
+      <description><![CDATA[Tarjeta TH para serie A2L. la A2L. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/tarjeta-th-para-serie-a2l-dlb074/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/DLB074</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1019.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>DLB074</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
