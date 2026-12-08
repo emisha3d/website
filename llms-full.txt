@@ -9,11 +9,11 @@
 > hotends y el compuesto térmico de metal líquido Liquid Ultra). Enviamos a
 > todo México.
 
-Generado: 2026-12-07
+Generado: 2026-12-08
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
-- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-07
+- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-08
 - Productos propios Emisha: site/assets/data/propios-3d.json (2026-09-09)
 
 Los precios están en pesos mexicanos (MXN) e incluyen IVA salvo que se indique
@@ -243,7 +243,6 @@ WhatsApp. Un asistente con IA puede enviar a su usuario directo a esa liga.
 
 ### 2.5 Diseño a la medida
 
-Página y formulario: https://www.emisha.com.mx/diseno/
 
 - Qué diseñamos y fabricamos: objetos de marca (merch, regalos corporativos,
   pines, portavasos, llaveros, figuras, juegos, empaques), reconocimientos y
@@ -254,8 +253,8 @@ Página y formulario: https://www.emisha.com.mx/diseno/
   desde el archivo digital, sin moldes.
 - No hace falta un diseño listo: una idea o el logo bastan. Proceso: idea,
   boceto, render y la pieza; la propuesta incluye una ronda de ajustes.
-- Para empezar: objetivo, cantidad, fecha y presupuesto, en el formulario de
-  la página o en 3dprint@emisha.com.mx.
+- Para empezar: objetivo, cantidad, fecha y presupuesto, por WhatsApp
+  +52 55 7563 9255 o en 3dprint@emisha.com.mx.
 
 ## 3. Productos propios Emisha
 
@@ -429,7 +428,7 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-987 piezas con existencia confirmada, listas para salir de la Ciudad de
+985 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
@@ -1328,7 +1327,7 @@ Rango de precio: $249 MXN a $10,709 MXN.
 - Wash & Cure 3 Plus Anycubic — $5,849 MXN · SKU ANC-11IA
 - Wash & Cure Max Anycubic — $10,539 MXN · SKU ANC-XI6
 
-### 4.6 Filamento Bambu Lab y accesorios de filamento (90 piezas)
+### 4.6 Filamento Bambu Lab y accesorios de filamento (88 piezas)
 
 Rango de precio: $199 MXN a $4,739 MXN.
 
@@ -1369,7 +1368,6 @@ Rango de precio: $199 MXN a $4,739 MXN.
 - Filamento Bambu Lab PLA Basic negro 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-NEGRO
 - Filamento Bambu Lab PLA Basic plateado 1.75 mm 1 kg — $589 MXN · SKU BAMBULAB-PLA-PLATEADO
 - Filamento Bambu Lab PLA Basic rojo 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-ROJO
-- Filamento Bambu Lab PLA bronce 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-BRONCE
 - Filamento Bambu Lab PLA café 1.75 mm 1 kg — $599 MXN · SKU BAMBULAB-PLA-CAFE
 - Filamento Bambu Lab PLA CF azul mezcla 1.75 mm 1 kg — $959 MXN · SKU BAMBULAB-PLA-CF-AZUL-MEZC
 - Filamento Bambu Lab PLA CF azul rey 1.75 mm 1 kg — $959 MXN · SKU BAMBULAB-PLA-CF-AZUL-REY
@@ -1390,7 +1388,6 @@ Rango de precio: $199 MXN a $4,739 MXN.
 - Filamento Bambu Lab PLA Matte gris 1.75 mm 1 kg — $599 MXN · SKU BAMBULAB-PLA-MATTE-GRIS
 - Filamento Bambu Lab PLA Matte rojo 1.75 mm 1 kg — $849 MXN · SKU BAMBULAB-PLA-MATTE-ROJO
 - Filamento Bambu Lab PLA Matte rojo escarlata 1.75 mm 1 kg — $819 MXN · SKU BAMBULAB-PLA-MATTE-ROJO-E
-- Filamento Bambu Lab PLA menta lima 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-MENTA-LIMA
 - Filamento Bambu Lab PLA metal azul 1.75 mm 1 kg — $919 MXN · SKU BAMBULAB-PLA-METAL-AZUL
 - Filamento Bambu Lab PLA metal café 1.75 mm 1 kg — $919 MXN · SKU BAMBULAB-PLA-METAL-CAFE
 - Filamento Bambu Lab PLA metal gris 1.75 mm 1 kg — $919 MXN · SKU BAMBULAB-PLA-METAL-GRIS
@@ -1553,7 +1550,7 @@ puedan consultarlo y CITARLO. Se permite reproducir y citar su contenido con
 atribución a Emisha y un enlace a https://www.emisha.com.mx.
 
 Al citar precios o existencias, conviene decir que son del catálogo del
-2026-12-07 y que se confirman al tomar el pedido. Emisha no se hace responsable
+2026-12-08 y que se confirman al tomar el pedido. Emisha no se hace responsable
 de decisiones tomadas sobre datos desactualizados que se hayan copiado de una
 versión anterior de este archivo.
 
