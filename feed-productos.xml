@@ -4,7 +4,7 @@
     <title>Emisha — filamento, refacciones y placas para impresión 3D</title>
     <link>https://www.emisha.com.mx/tienda/</link>
     <description>Catálogo de Emisha: filamento propio 1.75 mm, hotends, boquillas, placas de impresión y refacciones Bambu Lab. Inventario en Ciudad de México, envío a todo México.</description>
-    <lastBuildDate>2026-12-08</lastBuildDate>
+    <lastBuildDate>2026-12-09</lastBuildDate>
     <item>
       <g:id>EMI-PL-NEO-257</g:id>
       <title><![CDATA[Placa Emisha Neo Ultra Sticky 257 × 257 mm]]></title>
@@ -633,6 +633,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-ABS-GF-NEGRO</g:id>
+      <title><![CDATA[Filamento Bambu Lab ABS GF negro 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab ABS GF negro 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-abs-gf-negro-1-75-mm-1-kg-abs-gf-negro/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-ABS-GF-NEGRO</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>989.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-ABS-GF-NEGRO</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-ABS-GF-ROJO</g:id>
       <title><![CDATA[Filamento Bambu Lab ABS GF rojo 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab ABS GF rojo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -783,6 +797,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-LASER-UPGRADE-KT</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PA6-CF-NEGRO</g:id>
+      <title><![CDATA[Filamento Bambu Lab PA6 CF negro 1.75 mm 0.5 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PA6 CF negro 1.75 mm 0.5 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pa6-cf-negro-1-75-mm-0-5-kg-pa6-cf-negro/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PA6-CF-NEGRO</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1219.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PA6-CF-NEGRO</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -969,6 +997,34 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PETG-CF-ROJO-LAD</g:id>
+      <title><![CDATA[Filamento Bambu Lab PETG CF rojo ladrillo 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PETG CF rojo ladrillo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-cf-rojo-ladrillo-1-75-mm-1-kg-lad/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-CF-ROJO-LAD</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>979.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PETG-CF-ROJO-LAD</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PETG-CF-VERDE-MA</g:id>
+      <title><![CDATA[Filamento Bambu Lab PETG CF verde marea 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PETG CF verde marea 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-cf-verde-marea-1-75-mm-1-kg-ma/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-CF-VERDE-MA.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>979.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PETG-CF-VERDE-MA</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PETG-GRIS</g:id>
       <title><![CDATA[Filamento Bambu Lab PETG gris 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PETG gris 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -997,13 +1053,55 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PETG-TRANSP-AZCL</g:id>
+      <title><![CDATA[Filamento Bambu Lab PETG transparente azul claro 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PETG transparente azul claro 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-azul-claro-1-75-transp-azcl/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-TRANSP-AZCL</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>589.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PETG-TRANSP-AZCL</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PETG-TRANSP-CAFE</g:id>
+      <title><![CDATA[Filamento Bambu Lab PETG transparente café 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PETG transparente café 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-cafe-1-75-mm-1-kg-transp/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-TRANSP-CAFE.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>589.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PETG-TRANSP-CAFE</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PETG-TRANSP-GRIS</g:id>
+      <title><![CDATA[Filamento Bambu Lab PETG transparente gris 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PETG transparente gris 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-gris-1-75-mm-1-kg-transp/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-TRANSP-GRIS</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>589.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PETG-TRANSP-GRIS</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PETG-TRANSP-MORA</g:id>
       <title><![CDATA[Filamento Bambu Lab PETG transparente morado 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PETG transparente morado 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-morado-1-75-mm-1-transp-mora/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-TRANSP-MORA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>589.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-TRANSP-MORA</g:mpn>
@@ -1021,6 +1119,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-TRANSP-NARA</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PETG-TRANSP-ROSA</g:id>
+      <title><![CDATA[Filamento Bambu Lab PETG transparente rosa 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PETG transparente rosa 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-rosa-1-75-mm-1-kg-transp/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-TRANSP-ROSA</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>589.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PETG-TRANSP-ROSA</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -1053,13 +1165,27 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PLA-AMARILLO</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA amarillo 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA amarillo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-amarillo-1-75-mm-1-kg-pla-amarillo/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-AMARILLO</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>509.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-AMARILLO</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PLA-ARANDANO-BUB</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA arándano burbuja 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA arándano burbuja 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-arandano-burbuja-1-75-mm-1-kg-bub/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-ARANDANO-BUB.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>679.00 MXN</g:price>
+      <g:price>639.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-ARANDANO-BUB</g:mpn>
@@ -1081,13 +1207,69 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PLA-BAMBU-VERDE</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA Bambu verde 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA Bambu verde 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-bambu-verde-1-75-mm-1-kg-pla-bambu-verde/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-BAMBU-VERDE</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>509.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-BAMBU-VERDE</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-BEIGE</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA beige 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA beige 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-beige-1-75-mm-1-kg-pla-beige/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-BEIGE</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>509.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-BEIGE</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-BLANCO-JADE</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA basic blanco jade 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA basic blanco jade 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-blanco-jade-1-75-mm-1-kg-pla-blanco-jade/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-BLANCO-JADE</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>509.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-BLANCO-JADE</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-BRONCE</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA bronce 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA bronce 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-bronce-1-75-mm-1-kg-pla-bronce/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-BRONCE.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>509.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-BRONCE</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PLA-CAFE</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA café 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA café 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-cafe-1-75-mm-1-kg-pla-cafe/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-CAFE.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>599.00 MXN</g:price>
+      <g:price>509.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CAFE</g:mpn>
@@ -1119,6 +1301,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CF-AZUL-REY</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-CF-GRIS-LAVA</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA CF gris lava 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA CF gris lava 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-cf-gris-lava-1-75-mm-1-kg-pla-cf-gris-lava/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-CF-GRIS-LAVA</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>959.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-CF-GRIS-LAVA</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -1185,7 +1381,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-cyan-1-75-mm-1-kg-pla-cyan/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-CYAN.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
+      <g:price>589.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CYAN</g:mpn>
@@ -1193,16 +1389,30 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PLA-GRIS-AZULADO</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA gris azulado 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA gris azulado 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-gris-azulado-1-75-mm-1-kg-pla-gris-azulado/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-GRIS-AZULADO.webp</g:image_link>
+      <g:id>BAMBULAB-PLA-GIRASOL-AMAR</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA girasol amarillo 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA girasol amarillo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-girasol-amarillo-1-75-mm-1-kg-amar/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-GIRASOL-AMAR</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
+      <g:price>599.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-GRIS-AZULADO</g:mpn>
+      <g:mpn>BAMBULAB-PLA-GIRASOL-AMAR</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-GRIS</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA gris 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA gris 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-gris-1-75-mm-1-kg-pla-gris/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-GRIS</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>589.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-GRIS</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -1217,6 +1427,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-LITE-AZUL</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-LITE-SPL-AMA</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA Lite refill amarillo 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA Lite refill amarillo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-refill-amarillo-1-75-mm-1-spl-ama/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-LITE-SPL-AMA</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>469.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-LITE-SPL-AMA</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -1249,6 +1473,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PLA-LITE-SPL-G-A</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA Lite refill girasol amarillo 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA Lite refill girasol amarillo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-refill-girasol-amarillo-spl-g-a/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-LITE-SPL-G-A.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>469.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-LITE-SPL-G-A</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PLA-LITE-SPL-GRI</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA Lite refill gris 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA Lite refill gris 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -1277,13 +1515,27 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PLA-MAGENTA</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA basic magenta 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA basic magenta 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-magenta-1-75-mm-1-kg-pla-magenta/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-MAGENTA</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>589.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-MAGENTA</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PLA-MATTE-ARENA</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA matte arena 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA matte arena 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-arena-1-75-mm-1-kg-pla-matte-arena/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MATTE-ARENA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>819.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-MATTE-ARENA</g:mpn>
@@ -1297,7 +1549,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-azul-1-75-mm-1-kg-pla-matte-azul/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MATTE-AZUL.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>629.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-MATTE-AZUL</g:mpn>
@@ -1311,7 +1563,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-azul-hielo-1-75-mm-1-kg-h/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MATTE-AZUL-H.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>829.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-MATTE-AZUL-H</g:mpn>
@@ -1325,10 +1577,38 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-azul-marino-1-75-mm-1-kg-m/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MATTE-AZUL-M.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>819.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-MATTE-AZUL-M</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-MATTE-BLANCO</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA matte blanco 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA matte blanco 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-blanco-1-75-mm-1-kg-pla-matte-blanco/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-MATTE-BLANCO</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>589.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-MATTE-BLANCO</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-MATTE-CAFE</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA matte café 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA matte café 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-cafe-1-75-mm-1-kg-pla-matte-cafe/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MATTE-CAFE.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>589.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-MATTE-CAFE</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -1339,7 +1619,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-gris-1-75-mm-1-kg-pla-matte-gris/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MATTE-GRIS.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>599.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-MATTE-GRIS</g:mpn>
@@ -1353,7 +1633,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-rojo-1-75-mm-1-kg-pla-matte-rojo/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MATTE-ROJO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>849.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-MATTE-ROJO</g:mpn>
@@ -1367,7 +1647,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-rojo-escarlata-1-75-mm-1-e/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MATTE-ROJO-E.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>819.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-MATTE-ROJO-E</g:mpn>
@@ -1445,6 +1725,48 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PLA-MORADO</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA basic morado 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA basic morado 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-morado-1-75-mm-1-kg-pla-morado/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-MORADO</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>509.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-MORADO</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-MUERDAGO-VER</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA muérdago verde 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA muérdago verde 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-muerdago-verde-1-75-mm-1-kg-ver/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-MUERDAGO-VER</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>509.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-MUERDAGO-VER</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-NARANJA</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA naranja 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA naranja 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-naranja-1-75-mm-1-kg-pla-naranja/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-NARANJA</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>509.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-NARANJA</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PLA-NEGRO</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA basic negro 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA basic negro 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -1465,7 +1787,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-nube-algodon-dulce-1-75-mm-1-kg-alg-dul/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-NUBE-ALG-DUL.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>679.00 MXN</g:price>
+      <g:price>639.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-NUBE-ALG-DUL</g:mpn>
@@ -1479,7 +1801,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-plateado-1-75-mm-1-kg-pla-plateado/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-PLATEADO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>589.00 MXN</g:price>
+      <g:price>509.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-PLATEADO</g:mpn>
@@ -1515,13 +1837,27 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PLA-ROSA</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA rosa 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA rosa 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-rosa-1-75-mm-1-kg-pla-rosa/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-ROSA</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>509.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-ROSA</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PLA-ROSA-CITRICO</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA rosa cítrico 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA rosa cítrico 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-rosa-citrico-1-75-mm-1-kg-pla-rosa-citrico/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-ROSA-CITRICO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
+      <g:price>509.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-ROSA-CITRICO</g:mpn>
@@ -1585,6 +1921,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PLA-SPL-NEGRO</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA refill negro 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA refill negro 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-refill-negro-1-75-mm-1-kg-spl/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-SPL-NEGRO</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>469.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-SPL-NEGRO</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PLA-SPL-PLATA</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA refill plata 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA refill plata 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -1609,6 +1959,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-SPL-ROJO</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PPA-CF-NEGRO</g:id>
+      <title><![CDATA[Filamento Bambu Lab PPA CF negro 1.75 mm 0.75 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PPA CF negro 1.75 mm 0.75 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-ppa-cf-negro-1-75-mm-0-75-kg-ppa-cf-negro/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PPA-CF-NEGRO</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2939.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PPA-CF-NEGRO</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -2767,7 +3131,7 @@
       <link>https://www.emisha.com.mx/refacciones/cinturon-y-para-a1-fab007/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAB007.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>469.00 MXN</g:price>
+      <g:price>289.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAB007</g:mpn>
@@ -2851,7 +3215,7 @@
       <link>https://www.emisha.com.mx/refacciones/ensamblaje-de-varillas-de-carbono-del-eje-x-compatible-fac003/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC003.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3789.00 MXN</g:price>
+      <g:price>2829.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC003</g:mpn>
@@ -4041,7 +4405,7 @@
       <link>https://www.emisha.com.mx/refacciones/bloqueador-de-flujo-compatible-con-h2d-y-laser-h2d-fac125/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC125.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>569.00 MXN</g:price>
+      <g:price>439.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC125</g:mpn>
@@ -5217,7 +5581,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-completo-con-boquilla-de-acero-inoxidable-0-4-mm-fah002/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAH002.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1399.00 MXN</g:price>
+      <g:price>489.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAH002</g:mpn>
@@ -5469,7 +5833,7 @@
       <link>https://www.emisha.com.mx/refacciones/boquilla-de-acero-inoxidable-0-2-mm-compatible-fah018/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAH018.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>619.00 MXN</g:price>
+      <g:price>509.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAH018</g:mpn>
@@ -5795,20 +6159,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAH056</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>FAH059</g:id>
-      <title><![CDATA[Boquilla de acero endurecido 0.2 mm estándar compatible con H2/P2S/X2D/A2L]]></title>
-      <description><![CDATA[Boquilla de acero endurecido 0.2 mm estándar compatible con H2/P2S/X2D/A2L. toda la serie H2, la P2S, la X2D y la A2L. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/boquilla-de-acero-endurecido-0-2-mm-estandar-compatible-fah059/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAH059.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>659.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>FAH059</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -6149,6 +6499,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>FAP007</g:id>
+      <title><![CDATA[Placa PEI texturizada compatible con P1/X1/A1]]></title>
+      <description><![CDATA[Placa PEI texturizada compatible con P1/X1/A1. toda la serie P1, la A1 y la X1. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/placa-pei-texturizada-compatible-con-p1-x1-a1-fap007/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/FAP007</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1079.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>FAP007</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>FAP008</g:id>
       <title><![CDATA[Placa PEI lisa compatible con A1 mini]]></title>
       <description><![CDATA[Placa PEI lisa compatible con A1 mini. la A1 mini. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -6309,7 +6673,7 @@
       <link>https://www.emisha.com.mx/refacciones/panel-de-plastico-derecho-para-p1s-fas005/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAS005.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1449.00 MXN</g:price>
+      <g:price>989.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAS005</g:mpn>
@@ -6799,7 +7163,7 @@
       <link>https://www.emisha.com.mx/refacciones/ventana-de-seguridad-para-laser-fas056/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAS056.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3379.00 MXN</g:price>
+      <g:price>729.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAS056</g:mpn>
@@ -6883,7 +7247,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-de-cubierta-de-vidrio-para-p2s-fas069/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAS069.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2079.00 MXN</g:price>
+      <g:price>1019.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAS069</g:mpn>
@@ -7429,7 +7793,7 @@
       <link>https://www.emisha.com.mx/refacciones/conjunto-de-eje-de-soporte-activo-ams-compatible-sa001-s2/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SA001-S2.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>289.00 MXN</g:price>
+      <g:price>339.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SA001-S2</g:mpn>
@@ -7499,7 +7863,7 @@
       <link>https://www.emisha.com.mx/refacciones/concentrador-de-filamentos-para-ams-lite-sa006-n/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SA006-N.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>359.00 MXN</g:price>
+      <g:price>249.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SA006-N</g:mpn>
@@ -9165,7 +9529,7 @@
       <link>https://www.emisha.com.mx/refacciones/creality-pika-escaner-3d-portatil-con-ia-cr-scanner/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/CR-PIKA-SCANNER.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>25989.00 MXN</g:price>
+      <g:price>22189.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>CR-PIKA-SCANNER</g:mpn>
@@ -10853,20 +11217,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
     <item>
-      <g:id>SLA001</g:id>
-      <title><![CDATA[Acoplador del tubo de asistencia de aire para láser de 40 W para series H2]]></title>
-      <description><![CDATA[Acoplador del tubo de asistencia de aire para láser de 40 W para series H2. toda la serie H2. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/acoplador-del-tubo-de-asistencia-de-aire-para-laser-sla001/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SLA001.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>729.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>SLA001</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>FAC189</g:id>
       <title><![CDATA[Actuador del pestillo del hotend por inducción]]></title>
       <description><![CDATA[Actuador del pestillo del hotend por inducción. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -11367,6 +11717,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAH070</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>FAH057</g:id>
+      <title><![CDATA[Conjunto de calentamiento del hotend para serie X2D — izquierdo]]></title>
+      <description><![CDATA[Conjunto de calentamiento del hotend para serie X2D — izquierdo. la X2D. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/conjunto-de-calentamiento-del-hotend-para-serie-x2d-fah057/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/FAH057</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>979.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>FAH057</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -14339,20 +14703,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-ABS-GF-NEGRO</g:id>
-      <title><![CDATA[Filamento Bambu Lab ABS GF negro 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab ABS GF negro 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-abs-gf-negro-1-75-mm-1-kg-abs-gf-negro/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-ABS-GF-NEGRO</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>989.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-ABS-GF-NEGRO</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-ABS-MENTA</g:id>
       <title><![CDATA[Filamento Bambu Lab ABS menta 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab ABS menta 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14409,20 +14759,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PA6-CF-NEGRO</g:id>
-      <title><![CDATA[Filamento Bambu Lab PA6 CF negro 1.75 mm 0.5 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PA6 CF negro 1.75 mm 0.5 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pa6-cf-negro-1-75-mm-0-5-kg-pa6-cf-negro/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PA6-CF-NEGRO</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>889.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PA6-CF-NEGRO</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-PETG-AZUL</g:id>
       <title><![CDATA[Filamento Bambu Lab PETG azul 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PETG azul 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14447,34 +14783,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-CF-AZUL-IND</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PETG-CF-ROJO-LAD</g:id>
-      <title><![CDATA[Filamento Bambu Lab PETG CF rojo ladrillo 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PETG CF rojo ladrillo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-cf-rojo-ladrillo-1-75-mm-1-kg-lad/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-CF-ROJO-LAD</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>979.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PETG-CF-ROJO-LAD</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PETG-CF-VERDE-MA</g:id>
-      <title><![CDATA[Filamento Bambu Lab PETG CF verde marea 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PETG CF verde marea 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-cf-verde-marea-1-75-mm-1-kg-ma/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-CF-VERDE-MA.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>979.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PETG-CF-VERDE-MA</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -14507,62 +14815,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PETG-TRANSP-AZCL</g:id>
-      <title><![CDATA[Filamento Bambu Lab PETG transparente azul claro 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PETG transparente azul claro 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-azul-claro-1-75-transp-azcl/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-TRANSP-AZCL</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PETG-TRANSP-AZCL</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PETG-TRANSP-CAFE</g:id>
-      <title><![CDATA[Filamento Bambu Lab PETG transparente café 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PETG transparente café 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-cafe-1-75-mm-1-kg-transp/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-TRANSP-CAFE.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PETG-TRANSP-CAFE</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PETG-TRANSP-GRIS</g:id>
-      <title><![CDATA[Filamento Bambu Lab PETG transparente gris 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PETG transparente gris 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-gris-1-75-mm-1-kg-transp/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-TRANSP-GRIS</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PETG-TRANSP-GRIS</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PETG-TRANSP-ROSA</g:id>
-      <title><![CDATA[Filamento Bambu Lab PETG transparente rosa 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PETG transparente rosa 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-rosa-1-75-mm-1-kg-transp/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-TRANSP-ROSA</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>469.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PETG-TRANSP-ROSA</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-PETG-VERDE</g:id>
       <title><![CDATA[Filamento Bambu Lab PETG verde 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PETG verde 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14577,76 +14829,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PLA-AMARILLO</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA amarillo 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA amarillo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-amarillo-1-75-mm-1-kg-pla-amarillo/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-AMARILLO</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-AMARILLO</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-BAMBU-VERDE</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA Bambu verde 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA Bambu verde 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-bambu-verde-1-75-mm-1-kg-pla-bambu-verde/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-BAMBU-VERDE</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-BAMBU-VERDE</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-BEIGE</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA beige 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA beige 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-beige-1-75-mm-1-kg-pla-beige/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-BEIGE</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-BEIGE</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-BLANCO-JADE</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA basic blanco jade 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA basic blanco jade 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-blanco-jade-1-75-mm-1-kg-pla-blanco-jade/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-BLANCO-JADE</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-BLANCO-JADE</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-BRONCE</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA bronce 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA bronce 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-bronce-1-75-mm-1-kg-pla-bronce/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-BRONCE.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-BRONCE</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-PLA-CALABAZA-NAR</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA calabaza naranja 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA calabaza naranja 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14657,20 +14839,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CALABAZA-NAR</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-CF-GRIS-LAVA</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA CF gris lava 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA CF gris lava 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-cf-gris-lava-1-75-mm-1-kg-pla-cf-gris-lava/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-CF-GRIS-LAVA</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>959.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-CF-GRIS-LAVA</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -14717,30 +14885,16 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PLA-GIRASOL-AMAR</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA girasol amarillo 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA girasol amarillo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-girasol-amarillo-1-75-mm-1-kg-amar/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-GIRASOL-AMAR</g:image_link>
+      <g:id>BAMBULAB-PLA-GRIS-AZULADO</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA gris azulado 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA gris azulado 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-gris-azulado-1-75-mm-1-kg-pla-gris-azulado/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-GRIS-AZULADO.webp</g:image_link>
       <g:availability>out_of_stock</g:availability>
       <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-GIRASOL-AMAR</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-GRIS</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA gris 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA gris 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-gris-1-75-mm-1-kg-pla-gris/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-GRIS</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-GRIS</g:mpn>
+      <g:mpn>BAMBULAB-PLA-GRIS-AZULADO</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -14843,20 +14997,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PLA-LITE-SPL-AMA</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA Lite refill amarillo 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA Lite refill amarillo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-refill-amarillo-1-75-mm-1-spl-ama/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-LITE-SPL-AMA</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>369.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-LITE-SPL-AMA</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-PLA-LITE-SPL-AZU</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA Lite refill azul 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA Lite refill azul 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14867,20 +15007,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-LITE-SPL-AZU</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-LITE-SPL-G-A</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA Lite refill girasol amarillo 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA Lite refill girasol amarillo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-refill-girasol-amarillo-spl-g-a/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-LITE-SPL-G-A.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>369.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-LITE-SPL-G-A</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -14927,20 +15053,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PLA-MAGENTA</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA basic magenta 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA basic magenta 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-magenta-1-75-mm-1-kg-pla-magenta/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-MAGENTA</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-MAGENTA</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-PLA-MARRON-COCOA</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA marrón cocoa 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA marrón cocoa 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14955,41 +15067,13 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PLA-MATTE-BLANCO</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA matte blanco 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA matte blanco 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-blanco-1-75-mm-1-kg-pla-matte-blanco/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-MATTE-BLANCO</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>599.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-MATTE-BLANCO</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-MATTE-CAFE</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA matte café 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA matte café 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-cafe-1-75-mm-1-kg-pla-matte-cafe/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MATTE-CAFE.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>629.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-MATTE-CAFE</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-PLA-MATTE-CHARCO</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA matte charco 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA matte charco 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-matte-charco-1-75-mm-1-kg-pla-matte-charco/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MATTE-CHARCO.webp</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>599.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-MATTE-CHARCO</g:mpn>
@@ -15011,62 +15095,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PLA-MORADO</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA basic morado 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA basic morado 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-morado-1-75-mm-1-kg-pla-morado/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-MORADO</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-MORADO</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-MUERDAGO-VER</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA muérdago verde 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA muérdago verde 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-muerdago-verde-1-75-mm-1-kg-ver/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-MUERDAGO-VER</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-MUERDAGO-VER</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-NARANJA</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA naranja 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA naranja 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-naranja-1-75-mm-1-kg-pla-naranja/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-NARANJA</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-NARANJA</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-ROSA</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA rosa 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA rosa 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-rosa-1-75-mm-1-kg-pla-rosa/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-ROSA</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-ROSA</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-PLA-SPL-BLANCO-J</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA refill blanco jade 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA refill blanco jade 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -15077,34 +15105,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-SPL-BLANCO-J</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-SPL-NEGRO</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA refill negro 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA refill negro 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-refill-negro-1-75-mm-1-kg-spl/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-SPL-NEGRO</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-SPL-NEGRO</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PPA-CF-NEGRO</g:id>
-      <title><![CDATA[Filamento Bambu Lab PPA CF negro 1.75 mm 0.75 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PPA CF negro 1.75 mm 0.75 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-ppa-cf-negro-1-75-mm-0-75-kg-ppa-cf-negro/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PPA-CF-NEGRO</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>3179.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PPA-CF-NEGRO</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -15207,6 +15207,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>FAH059</g:id>
+      <title><![CDATA[Boquilla de acero endurecido 0.2 mm estándar compatible con H2/P2S/X2D/A2L]]></title>
+      <description><![CDATA[Boquilla de acero endurecido 0.2 mm estándar compatible con H2/P2S/X2D/A2L. toda la serie H2, la P2S, la X2D y la A2L. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/boquilla-de-acero-endurecido-0-2-mm-estandar-compatible-fah059/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAH059.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>919.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>FAH059</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>FAP002-1</g:id>
       <title><![CDATA[Lamina de repuesto para placa de alta temperatura compatible con P1/X1]]></title>
       <description><![CDATA[Lamina de repuesto para placa de alta temperatura compatible con P1/X1. toda la serie P1 y la X1. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -15217,20 +15231,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAP002-1</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>FAP007</g:id>
-      <title><![CDATA[Placa PEI texturizada compatible con P1/X1/A1]]></title>
-      <description><![CDATA[Placa PEI texturizada compatible con P1/X1/A1. toda la serie P1, la A1 y la X1. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/placa-pei-texturizada-compatible-con-p1-x1-a1-fap007/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/FAP007</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>1609.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>FAP007</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>

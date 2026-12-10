@@ -340,6 +340,7 @@
 
 </main>
 
+<script src="../../assets/js/turnstile.js?v=93587fad"></script>
 <script>
 (function () {
   'use strict';
@@ -347,6 +348,7 @@
   var form = document.getElementById('giga-form');
   var msg = document.getElementById('giga-msg');
   var boton = form.querySelector('button[type=submit]');
+  if (window.emishaTurnstile) window.emishaTurnstile.preparar(form).catch(function () {});
   function decir(t, error) { msg.textContent = t; msg.style.color = error ? '#b42318' : ''; }
   form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -359,7 +361,8 @@
     if (!form.acepto.checked) { decir('Marca la casilla del anticipo para continuar.', true); return; }
     boton.disabled = true;
     decir('Abriendo el pago…');
-    fetch(API + '/giga', { method: 'POST', body: JSON.stringify(d), headers: { 'Content-Type': 'text/plain;charset=UTF-8' } })
+    (window.emishaTurnstile ? window.emishaTurnstile.agregar(form, d) : Promise.resolve(d))
+      .then(function () { return fetch(API + '/giga', { method: 'POST', body: JSON.stringify(d), headers: { 'Content-Type': 'text/plain;charset=UTF-8' } }); })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (x) {
         if (x.ok && x.j && x.j.pagar) {
