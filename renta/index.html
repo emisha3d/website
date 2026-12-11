@@ -65,12 +65,16 @@
             "itemOffered": { "@type": "Product", "name": "Bambu Lab A2L" } },
           { "@type": "Offer", "name": "Bambu Lab P1S — renta por día", "price": "650", "priceCurrency": "MXN",
             "itemOffered": { "@type": "Product", "name": "Bambu Lab P1S" } },
+          { "@type": "Offer", "name": "Bambu Lab P3C — renta por día", "price": "1100", "priceCurrency": "MXN",
+            "itemOffered": { "@type": "Product", "name": "Bambu Lab P3C" } },
           { "@type": "Offer", "name": "Snapmaker U1 — renta por día", "price": "1200", "priceCurrency": "MXN",
             "itemOffered": { "@type": "Product", "name": "Snapmaker U1" } },
           { "@type": "Offer", "name": "Bambu Lab X1 Carbon — renta por día", "price": "1200", "priceCurrency": "MXN",
             "itemOffered": { "@type": "Product", "name": "Bambu Lab X1 Carbon" } },
           { "@type": "Offer", "name": "Bambu Lab H2S — renta por día", "price": "1600", "priceCurrency": "MXN",
             "itemOffered": { "@type": "Product", "name": "Bambu Lab H2S" } },
+          { "@type": "Offer", "name": "Bambu Lab H3C — renta por día", "price": "2400", "priceCurrency": "MXN",
+            "itemOffered": { "@type": "Product", "name": "Bambu Lab H3C" } },
           { "@type": "Offer", "name": "Elegoo Orange Storm — renta por día", "price": "4000", "priceCurrency": "MXN",
             "itemOffered": { "@type": "Product", "name": "Elegoo Orange Storm" } }
         ]
@@ -392,6 +396,20 @@
         </article>
 
         <article class="maquina">
+          <img class="maquina__foto" src="../assets/img/modelos/estudio/p3c.webp" alt="Bambu Lab P3C" width="400" height="400" loading="lazy" decoding="async">
+          <h3 class="maquina__nombre"><span class="maquina__marca">Bambu Lab</span>P3C</h3>
+                    <p class="maquina__para">Cambiador de herramientas con 7 boquillas: cambia de color o de material en segundos casi sin desperdicio. Para piezas multicolor y de varios materiales.</p>
+          <dl class="maquina__precios">
+            <div class="maquina__precio"><dt>Día</dt><dd>$1,100</dd></div>
+            <div class="maquina__precio"><dt>Semana</dt><dd>$4,000</dd></div>
+            <div class="maquina__precio"><dt>Mes</dt><dd>$9,900</dd></div>
+          </dl>
+          <p class="maquina__ams"><b>AMS incluido</b> en el precio</p>
+          <p class="maquina__deposito">Depósito en garantía <b>$7,500</b> · se devuelve completo</p>
+          <button type="button" class="btn btn--primary btn--sm" data-rentar="P3C">Rentar esta</button>
+        </article>
+
+        <article class="maquina">
           <img class="maquina__foto" src="../assets/img/modelos/estudio/snapmaker-u1.webp" alt="Snapmaker U1" width="400" height="400" loading="lazy" decoding="async">
           <h3 class="maquina__nombre"><span class="maquina__marca">Snapmaker</span>U1</h3>
                     <p class="maquina__para">Volumen grande. Para piezas que sencillamente no caben en las demás.</p>
@@ -430,6 +448,20 @@
           <p class="maquina__ams"><b>+ AMS</b> $100 día · $360 semana · $900 mes</p>
           <p class="maquina__deposito">Depósito en garantía <b>$10,800</b> · se devuelve completo</p>
           <button type="button" class="btn btn--primary btn--sm" data-rentar="H2S">Rentar esta</button>
+        </article>
+
+        <article class="maquina">
+          <img class="maquina__foto" src="../assets/img/modelos/estudio/h3c.webp" alt="Bambu Lab H3C" width="400" height="400" loading="lazy" decoding="async">
+          <h3 class="maquina__nombre"><span class="maquina__marca">Bambu Lab</span>H3C</h3>
+                    <p class="maquina__para">La más completa: cambiador de herramientas, cámara calefactada y secador de filamento. Para materiales técnicos combinados y trabajos multicolor grandes.</p>
+          <dl class="maquina__precios">
+            <div class="maquina__precio"><dt>Día</dt><dd>$2,400</dd></div>
+            <div class="maquina__precio"><dt>Semana</dt><dd>$8,600</dd></div>
+            <div class="maquina__precio"><dt>Mes</dt><dd>$21,600</dd></div>
+          </dl>
+          <p class="maquina__ams"><b>AMS incluido</b> en el precio</p>
+          <p class="maquina__deposito">Depósito en garantía <b>$16,500</b> · se devuelve completo</p>
+          <button type="button" class="btn btn--primary btn--sm" data-rentar="H3C">Rentar esta</button>
         </article>
 
         <article class="maquina">
@@ -526,9 +558,11 @@
                     <label class="picker__item"><input type="radio" name="maquina" value="A1" required><span class="picker__media"><img src="../assets/img/modelos/estudio/a1.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="picker__marca">Bambu Lab</span><span class="picker__label">A1</span><span class="picker__desde">$350/día</span></label>
                     <label class="picker__item"><input type="radio" name="maquina" value="A2L"><span class="picker__media"><img src="../assets/img/modelos/estudio/a2l.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="picker__marca">Bambu Lab</span><span class="picker__label">A2L</span><span class="picker__desde">$520/día</span></label>
                     <label class="picker__item"><input type="radio" name="maquina" value="P1S"><span class="picker__media"><img src="../assets/img/modelos/estudio/p1s.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="picker__marca">Bambu Lab</span><span class="picker__label">P1S</span><span class="picker__desde">$650/día</span></label>
+                    <label class="picker__item"><input type="radio" name="maquina" value="P3C"><span class="picker__media"><img src="../assets/img/modelos/estudio/p3c.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="picker__marca">Bambu Lab</span><span class="picker__label">P3C</span><span class="picker__desde">$1,100/día</span></label>
                     <label class="picker__item"><input type="radio" name="maquina" value="Snapmaker U1"><span class="picker__media"><img src="../assets/img/modelos/estudio/snapmaker-u1.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="picker__marca">Snapmaker</span><span class="picker__label">U1</span><span class="picker__desde">$1,200/día</span></label>
                     <label class="picker__item"><input type="radio" name="maquina" value="X1 Carbon"><span class="picker__media"><img src="../assets/img/modelos/estudio/x1-carbon.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="picker__marca">Bambu Lab</span><span class="picker__label">X1 Carbon</span><span class="picker__desde">$1,200/día</span></label>
                     <label class="picker__item"><input type="radio" name="maquina" value="H2S"><span class="picker__media"><img src="../assets/img/modelos/estudio/h2s.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="picker__marca">Bambu Lab</span><span class="picker__label">H2S</span><span class="picker__desde">$1,600/día</span></label>
+                    <label class="picker__item"><input type="radio" name="maquina" value="H3C"><span class="picker__media"><img src="../assets/img/modelos/estudio/h3c.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="picker__marca">Bambu Lab</span><span class="picker__label">H3C</span><span class="picker__desde">$2,400/día</span></label>
                     <label class="picker__item"><input type="radio" name="maquina" value="Orange Storm"><span class="picker__media"><img src="../assets/img/modelos/estudio/elegoo-orangestorm-giga.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span><span class="picker__marca">Elegoo</span><span class="picker__label">Orange Storm</span><span class="picker__desde">$4,000/día</span></label>
                   </div>
                   <span class="renta-error" data-error-maquina hidden>Escoge una impresora.</span>
@@ -775,6 +809,6 @@
 
 <script src="../assets/js/main.js?v=7782446c" defer></script>
 <script src="../assets/js/turnstile.js?v=93587fad" defer></script>
-<script src="../assets/js/renta.js?v=1aea4b5c" defer></script>
+<script src="../assets/js/renta.js?v=c9f99f56" defer></script>
 </body>
 </html>
