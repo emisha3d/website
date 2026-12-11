@@ -24,6 +24,7 @@
   <url><loc>https://www.emisha.com.mx/blog/p1s-no-reconoce-el-ams-placa-mc/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/blog/p2s-extrusor-saturado-limpieza-en-frio/</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/blog/p2s-no-extruye-sensor-de-filamento-y-cortador/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.emisha.com.mx/blog/p3c-vs-h3c/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/blog/pasta-termica-o-metal-liquido/</loc><lastmod>2026-09-09</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/blog/pla-o-petg/</loc><lastmod>2026-07-28</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/blog/que-bambu-lab-comprar/</loc><lastmod>2026-08-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1213,6 +1214,7 @@
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/bambu-lab-p3c-h3c-no-toma-la-herramienta/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/bambu-lab-p3c-h3c-tira-la-almohadilla-de-limpieza/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/bambu-lab-p3c-no-carga-filamento/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.emisha.com.mx/reparacion/fallas/bambu-lab-x1-carbon-ams-no-jala-el-filamento/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/cambio-de-hotend-bambu-lab-a1/</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/creality-k1-capas-desplazadas/</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/creality-k1-no-extruye/</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -1221,6 +1223,7 @@
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/error-0300-8009-cama-caliente-bambu-lab/</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/error-0300-800c-perdida-de-pasos-bambu-lab/</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/error-0300-8016-boquilla-obstruida-bambu-lab/</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.emisha.com.mx/reparacion/fallas/error-0700-8003-bambu-lab/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/error-0700-8010-ams-bambu-lab/</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/error-2521-nivelacion-creality-k1/</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.emisha.com.mx/reparacion/fallas/error-2564-creality-k1-no-calienta/</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Error 0700-8003 en Bambu Lab: no se pudo sacar el filamento del extrusor</title>
+<meta name="description" content="Error 0700-8003 de Bambu Lab: «No se pudo sacar el filamento del extrusor», por extrusor obstruido o filamento roto adentro. Causas, qué revisar tú y reparación en CDMX: diagnóstico $300.">
+<link rel="canonical" href="https://www.emisha.com.mx/reparacion/fallas/error-0700-8003-bambu-lab/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Emisha">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="¿Tu Bambu Lab marca el error 0700-8003? — Emisha">
+<meta property="og:description" content="Error 0700-8003 de Bambu Lab: «No se pudo sacar el filamento del extrusor», por extrusor obstruido o filamento roto adentro. Causas, qué revisar tú y reparación en CDMX: diagnóstico $300.">
+<meta property="og:url" content="https://www.emisha.com.mx/reparacion/fallas/error-0700-8003-bambu-lab/">
+<meta property="og:image" content="https://www.emisha.com.mx/assets/img/fallas/pantalla-error-0700-8003.webp">
+
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/emisha-logo-512.png">
+<link rel="stylesheet" href="../../../assets/css/styles.css?v=73b09740">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.emisha.com.mx/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Agendar reparación",
+          "item": "https://www.emisha.com.mx/reparacion/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fallas comunes",
+          "item": "https://www.emisha.com.mx/reparacion/fallas/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Error 0700-8003",
+          "item": "https://www.emisha.com.mx/reparacion/fallas/error-0700-8003-bambu-lab/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.emisha.com.mx/reparacion/fallas/error-0700-8003-bambu-lab/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Le pasa solo a la X1 Carbon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No: el aviso es el mismo en la P1S, la P2S y otras Bambu Lab con AMS. La X1 Carbon es el caso que más hemos visto en el taller."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo seguir imprimiendo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si el filamento quedó atorado en el extrusor, no conviene: el siguiente cambio de color va a fallar igual y puede moler más filamento adentro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta la reparación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El diagnóstico cuesta $300 MXN. La mano de obra de la reparación es $700 MXN, o $400 MXN si el diagnóstico ya se hizo aquí. Las refacciones van aparte y nunca se cambian sin que tú lo autorices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "No estoy en la Ciudad de México, ¿me la pueden reparar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Recibimos impresoras de todo México por paquetería: en envío al taller cotizas la guía y te decimos cómo empacarla."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname||/(^|\.)(emisha\.com\.mx|workers\.dev|mercadopago\.com(\.mx)?|mpago\.la)$/.test(r))r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../../" aria-label="Emisha — inicio">
+      <img src="../../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:34px;width:auto">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-productos">Productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-productos">
+          <a href="../../../liquid-ultra/">Liquid Ultra</a>
+          <a href="../../../filamentos/">Filamentos</a>
+          <a href="../../../hotends/">Hotends</a>
+          <a href="../../../placas/">Placas</a>
+          <a href="../../../bambulab/">Bambu Lab</a>
+          <a href="../../../refacciones/">Refacciones pieza por pieza</a>
+        </div>
+      </div>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn is-current" aria-expanded="false" aria-haspopup="true" aria-controls="nav-servicios">Servicios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-servicios">
+          <a href="../../../servicios/">Servicios y reparación</a>
+          <a href="../../../reparacion/mantenimiento-preventivo/">Mantenimiento preventivo</a>
+          <a href="../../../impresion-3d-cdmx/">Impresión 3D en CDMX</a>
+          <a href="../../../renta/">Renta de impresoras</a>
+          <a href="../../../cotizador/">Cotizar pieza</a>
+          <a href="../../../servicios/cotizador-laser/">Cotizar corte láser</a>
+        </div>
+      </div>
+      <a href="../../../reparacion/" aria-current="page">Agendar reparación</a>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-herramientas">Herramientas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-herramientas">
+          <a href="../../../cortador/">Cortador</a>
+          <a href="../../../calculadora/">Calculadora</a>
+          <a href="../../../me-alcanza-un-kilo/">¿Me alcanza un kilo?</a>
+          <a href="../../../reparacion/codigos/">Códigos de error</a>
+          <a href="../../../reparacion/mantenimiento-preventivo/que-le-toca/">¿Qué mantenimiento le toca?</a>
+          <a href="../../../que-impresora-comprar/">¿Qué impresora comprar?</a>
+          <a href="../../../regalos-personalizados/">Regalos personalizados</a>
+        </div>
+      </div>
+      <a href="../../../blog/">Blog</a>
+      <a href="../../../contacto/">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <div style="max-width:760px">
+        <span class="eyebrow eyebrow--accent">Fallas comunes · Taller en Benito Juárez</span>
+        <h1>¿Tu Bambu Lab marca el error 0700-8003?</h1>
+        <p class="lede">Al descargar o cambiar de color, la impresora se detiene con «No se pudo sacar el filamento del extrusor. Esto podría deberse a un extrusor obstruido o a un filamento roto dentro del extrusor» (0700-8003). Así llegó una X1 Carbon al taller: el extrusor estaba atascado con filamento y el tubo que lo alimenta estaba a punto de romperse.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent btn--lg" href="../../../reparacion/">Agendar mi cita</a>
+          <a class="btn btn--ghost btn--lg" href="https://wa.me/525575639255?text=Hola%2C%20mi%20Bambu%20Lab:%20error%200700-8003." target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="causas">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Qué lo causa</span>
+        <h2>Lo que casi siempre hay detrás</h2>
+      </div>
+      <figure class="foto" style="max-width:760px">
+        <img src="../../../assets/img/fallas/pantalla-error-0700-8003.webp" width="1200" height="900"
+             loading="lazy" decoding="async" alt="El aviso 0700-8003 en la pantalla de una X1 Carbon que llegó al taller.">
+        <figcaption>El aviso 0700-8003 en la pantalla de una X1 Carbon que llegó al taller.</figcaption>
+      </figure>
+      <div class="grid grid--2">
+        <div class="card">
+          <h3>Filamento roto dentro del extrusor</h3>
+          <p class="muted">Un pedazo se queda entre los engranes o en la entrada del cabezal. El AMS jala, pero ese tramo ya no sale.</p>
+        </div>
+        <div class="card">
+          <h3>Extrusor sucio o atascado</h3>
+          <p class="muted">Polvo de filamento y restos derretidos en los engranes hacen que muerdan y no suelten. Fue lo que encontramos en la X1 Carbon.</p>
+        </div>
+        <div class="card">
+          <h3>Tubo PTFE gastado</h3>
+          <p class="muted">Con miles de cambios de color el tubo se raspa por dentro y se abre en la punta; el filamento se frena justo al regresar.</p>
+        </div>
+        <div class="card">
+          <h3>El cortador</h3>
+          <p class="muted">Si el cortador no corta limpio, o le falta un tornillo, la punta queda aplastada y no cabe de regreso por el tubo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="revisa">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Antes de traerla</span>
+        <h2>Lo que puedes revisar tú</h2>
+        <p>Muchas veces se resuelve aquí. Si no, ya tienes la mitad del diagnóstico hecho.</p>
+      </div>
+      <div class="card" style="max-width:760px">
+        <ol class="steps">
+            <li><strong>Corta y jala a mano</strong><p>Calienta la boquilla, corta el filamento arriba del cabezal y jala con cuidado el tramo que quedó. Si sale con la punta deformada, ahí estaba el problema.</p></li>
+            <li><strong>Revisa la punta del tubo</strong><p>Suelta el tubo del cabezal y mira la punta: si está abierta, aplastada o raspada, córtala derecha o cámbiala.</p></li>
+            <li><strong>Prueba el cortador</strong><p>Con la impresora apagada, la palanca del cortador debe regresar sola. Si se siente floja, revisa sus tornillos.</p></li>
+            <li><strong>Descarga desde la pantalla</strong><p>Ya libre el camino, usa descargar desde la pantalla en lugar de jalar el filamento a mano.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="taller">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Si no sale</span>
+        <h2>Lo que hacemos en el taller</h2>
+        <p>Abrimos el extrusor, sacamos el filamento atorado y limpiamos los engranes, revisamos el cortador y cambiamos el tubo si ya está gastado. Lo probamos cargando y descargando con el AMS antes de entregarla. Te mandamos la cotización con fotos antes de cambiar piezas. La reparación tiene garantía de 90 días.</p>
+      </div>
+      <div class="grid grid--2" style="margin-bottom:24px">
+        <figure class="foto" style="margin:0">
+          <img src="../../../assets/img/fallas/extrusor-atasco-x1c.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="Extrusor de una X1 Carbon con un pedazo de filamento atorado.">
+          <figcaption>Extrusor de una X1 Carbon con un pedazo de filamento atorado.</figcaption>
+        </figure>
+        <figure class="foto" style="margin:0">
+          <img src="../../../assets/img/fallas/tubo-ptfe-gastado-x1c.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="El tubo que alimentaba el cabezal, abierto en la punta: se cambió.">
+          <figcaption>El tubo que alimentaba el cabezal, abierto en la punta: se cambió.</figcaption>
+        </figure>
+      </div>
+      <div class="grid grid--2">
+        <div class="card">
+          <h3>Diagnóstico — $300 MXN</h3>
+          <p class="muted">Te decimos qué tiene, qué hay que cambiar y cuánto sale. Se cobra
+            siempre, salga la reparación o no.</p>
+        </div>
+        <div class="card">
+          <h3>Mano de obra — $700 MXN</h3>
+          <p class="muted">La reparación completa; <strong>$400 MXN</strong> si el
+            diagnóstico ya se hizo aquí. Refacciones aparte, siempre con tu autorización.</p>
+        </div>
+        <div class="card">
+          <h3>Desde otro estado</h3>
+          <p class="muted">Mándala por paquetería: en <a href="../../../reparacion/envio/">envío al
+            taller</a> cotizas la guía y te decimos cómo empacarla.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="faq">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">Preguntas frecuentes</span>
+        <h2>Lo que nos preguntan</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>¿Le pasa solo a la X1 Carbon?</summary>
+          <div class="faq__body"><p>No: el aviso es el mismo en la P1S, la P2S y otras Bambu Lab con AMS. La X1 Carbon es el caso que más hemos visto en el taller.</p></div>
+        </details>
+        <details>
+          <summary>¿Puedo seguir imprimiendo?</summary>
+          <div class="faq__body"><p>Si el filamento quedó atorado en el extrusor, no conviene: el siguiente cambio de color va a fallar igual y puede moler más filamento adentro.</p></div>
+        </details>
+        <details>
+          <summary>¿Cuánto cuesta la reparación?</summary>
+          <div class="faq__body"><p>El diagnóstico cuesta <strong>$300 MXN</strong>. La mano de obra de la reparación es <strong>$700 MXN</strong>, o <strong>$400 MXN</strong> si el diagnóstico ya se hizo aquí. Las refacciones van aparte y nunca se cambian sin que tú lo autorices.</p></div>
+        </details>
+        <details>
+          <summary>No estoy en la Ciudad de México, ¿me la pueden reparar?</summary>
+          <div class="faq__body"><p>Sí. Recibimos impresoras de todo México por paquetería: en <a href="../../../reparacion/envio/">envío al taller</a> cotizas la guía y te decimos cómo empacarla.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight section--alt">
+    <div class="wrap grid grid--2">
+      <div class="card">
+        <h3>Relacionado</h3>
+        <ul>
+          <li><a href="../../../reparacion/bambu-lab-x1-carbon/">Reparación de Bambu Lab X1 Carbon</a></li>
+          <li><a href="../../../blog/extrusor-atascado-bambu-lab/">Guía: extrusor atascado en Bambu Lab</a></li>
+          <li><a href="../../../reparacion/fallas/error-0300-8016-boquilla-obstruida-bambu-lab/">Error 0300-8016: boquilla obstruida</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Otras fallas comunes</h3>
+        <ul>
+          <li><a href="../../../reparacion/fallas/bambu-lab-a1-no-calienta/">Tu Bambu Lab A1 no calienta</a></li>
+          <li><a href="../../../reparacion/fallas/bambu-lab-p1s-no-extruye/">Tu Bambu Lab P1S no extruye</a></li>
+          <li><a href="../../../reparacion/fallas/error-ams-bambu-lab/">Tu AMS no carga el filamento o marca error</a></li>
+          <li><a href="../../../reparacion/fallas/cambio-de-hotend-bambu-lab-a1/">Cambio de hotend en Bambu Lab A1 y A1 mini</a></li>
+          <li><a href="../../../reparacion/fallas/bambu-lab-no-enciende/">Tu Bambu Lab no enciende</a></li>
+          <li><a href="../../../reparacion/fallas/bambu-lab-hace-ruido/">Tu Bambu Lab hace un ruido nuevo</a></li>
+          <li><a href="../../../reparacion/fallas/error-0300-8008-bambu-lab/">Tu Bambu Lab marca el error 0300-8008</a></li>
+          <li><a href="../../../reparacion/fallas/error-0300-4002-nivelacion-de-cama-bambu-lab/">Tu Bambu Lab cancela por falla de nivelación de la cama</a></li>
+          <li><a href="../../../reparacion/fallas/error-0300-8016-boquilla-obstruida-bambu-lab/">Tu Bambu Lab dice que la boquilla está obstruida</a></li>
+          <li><a href="../../../reparacion/fallas/error-0700-8010-ams-bambu-lab/">Tu AMS marca el error 0700-8010</a></li>
+          <li><a href="../../../reparacion/fallas/error-0300-800c-perdida-de-pasos-bambu-lab/">Tu Bambu Lab marca pérdida de pasos (0300-800C)</a></li>
+          <li><a href="../../../reparacion/fallas/error-0300-8009-cama-caliente-bambu-lab/">Tu Bambu Lab marca el error 0300-8009 de la cama caliente</a></li>
+          <li><a href="../../../reparacion/fallas/bambu-lab-x1-carbon-ams-no-jala-el-filamento/">El AMS de tu X1 Carbon gira pero no jala el filamento</a></li>
+          <li><a href="../../../reparacion/fallas/bambu-lab-p3c-h3c-no-toma-la-herramienta/">Tu P3C o H3C no toma o no suelta la herramienta</a></li>
+          <li><a href="../../../reparacion/fallas/bambu-lab-p3c-no-carga-filamento/">Tu P3C no carga el filamento</a></li>
+          <li><a href="../../../reparacion/fallas/bambu-lab-h3c-p3c-herramienta-no-extruye/">Una herramienta de tu H3C o P3C no extruye</a></li>
+          <li><a href="../../../reparacion/fallas/bambu-lab-p3c-h3c-tira-la-almohadilla-de-limpieza/">Tu P3C o H3C tira la almohadilla de limpieza</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="eyebrow eyebrow--accent">Taller en CDMX</span>
+        <h2>¿No se arregló? Tráela al taller</h2>
+        <p>Elige el día y la hora para dejarla. Recepción de lunes a viernes de 12:00 a 18:00,
+          en Av. División del Norte 1354, Piso 1, Letrán del Valle, Benito Juárez, CP 03650.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent btn--lg" href="../../../reparacion/">Agendar mi cita</a>
+          <a class="btn btn--ghost btn--lg" href="https://wa.me/525575639255?text=Hola%2C%20mi%20Bambu%20Lab:%20error%200700-8003." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:32px;width:auto">
+        <p>Compuesto térmico de metal líquido y filamento para impresión 3D. Inventario en
+          Ciudad de México, envío a todo el país.</p>
+      </div>
+      <div>
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../../../liquid-ultra/">Liquid Ultra</a></li>
+          <li><a href="../../../filamentos/">Filamentos 1.75 mm</a></li>
+          <li><a href="../../../hotends/">Hotends y boquillas</a></li>
+          <li><a href="../../../placas/">Placas de impresión</a></li>
+          <li><a href="../../../bambulab/">Refacciones Bambu Lab</a></li>
+          <li><a href="../../../#tienda">Tienda</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reparación</h4>
+        <ul>
+          <li><a href="../../../reparacion/bambu-lab-a1/">Reparación Bambu Lab A1</a></li>
+          <li><a href="../../../reparacion/bambu-lab-a1-mini/">Reparación Bambu Lab A1 mini</a></li>
+          <li><a href="../../../reparacion/bambu-lab-a2l/">Reparación Bambu Lab A2L</a></li>
+          <li><a href="../../../reparacion/bambu-lab-p1p/">Reparación Bambu Lab P1P</a></li>
+          <li><a href="../../../reparacion/bambu-lab-p1s/">Reparación Bambu Lab P1S</a></li>
+          <li><a href="../../../reparacion/bambu-lab-p2s/">Reparación Bambu Lab P2S</a></li>
+          <li><a href="../../../reparacion/bambu-lab-x1-carbon/">Reparación Bambu Lab X1 Carbon</a></li>
+          <li><a href="../../../reparacion/bambu-lab-x1e/">Reparación Bambu Lab X1E</a></li>
+          <li><a href="../../../reparacion/bambu-lab-x2d/">Reparación Bambu Lab X2D</a></li>
+          <li><a href="../../../reparacion/bambu-lab-h2d/">Reparación Bambu Lab H2D</a></li>
+          <li><a href="../../../reparacion/bambu-lab-h2d-pro/">Reparación Bambu Lab H2D Pro</a></li>
+          <li><a href="../../../reparacion/bambu-lab-h2s/">Reparación Bambu Lab H2S</a></li>
+          <li><a href="../../../reparacion/bambu-lab-h2c/">Reparación Bambu Lab H2C</a></li>
+          <li><a href="../../../reparacion/bambu-lab-h3c/">Reparación Bambu Lab H3C</a></li>
+          <li><a href="../../../reparacion/bambu-lab-p3c/">Reparación Bambu Lab P3C</a></li>
+          <li><a href="../../../reparacion/ams/">Reparación AMS</a></li>
+          <li><a href="../../../reparacion/creality-k1/">Reparación Creality K1</a></li>
+          <li><a href="../../../reparacion/creality-k2/">Reparación Creality K2 Plus</a></li>
+          <li><a href="../../../reparacion/creality-hi/">Reparación Creality Hi</a></li>
+          <li><a href="../../../reparacion/creality-ender-3-v3/">Reparación Creality Ender-3 V3</a></li>
+          <li><a href="../../../reparacion/creality-cfs/">Reparación Creality CFS</a></li>
+          <li><a href="../../../reparacion/anycubic-kobra-s1/">Reparación Anycubic Kobra S1</a></li>
+          <li><a href="../../../reparacion/anycubic-kobra-3/">Reparación Anycubic Kobra 3</a></li>
+          <li><a href="../../../reparacion/anycubic-kobra-x/">Reparación Anycubic Kobra X</a></li>
+          <li><a href="../../../reparacion/anycubic-ace-pro/">Reparación Anycubic ACE Pro</a></li>
+          <li><a href="../../../reparacion/fallas/">Fallas comunes</a></li>
+          <li><a href="../../../reparacion/">Agendar reparación</a></li>
+          <li><a href="../../../servicios/">Todos los servicios</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/525575639255" target="_blank" rel="noopener">WhatsApp +52 55 7563 9255</a></li>
+          <li><a href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Tienda MercadoLibre</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Emisha Design And Consulting S.A. de C.V. · RFC EDC140515CJ7</span>
+      <span class="footer-legal"><a href="../../../terminos/">Términos y condiciones</a> · <a href="../../../privacidad/">Aviso de privacidad</a> · <a href="../../../devoluciones/">Devoluciones</a></span>
+      <span>Ciudad de México, México</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/js/main.js?v=7782446c" defer></script>
+</body>
+</html>
