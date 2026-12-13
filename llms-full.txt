@@ -541,8 +541,8 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Carcasa trasera de la pantalla para serie X1 — $579 MXN · Compatible: serie X1 · SKU DIS004
 - Carcasa trasera de pantalla con bisagra para P2S — $289 MXN · Compatible: P2S · SKU FAC154
 - Carcasa trasera del cabezal compatible con a2l — $309 MXN · SKU FAZ054
-- Carril lineal del eje X para A1 — $2,339 MXN · Compatible: A1 · SKU FAC040
-- Carril lineal del eje X para A1 — $2,369 MXN · Compatible: A1 · SKU FAC040-N
+- Carril lineal del eje X para A1 (versión actual) — $2,369 MXN · Compatible: A1 · SKU FAC040-N
+- Carril lineal del eje X para A1 (versión anterior) — $2,339 MXN · Compatible: A1 · SKU FAC040
 - Carril lineal del eje Y para A1 — $1,919 MXN · Compatible: A1 · SKU FAC042
 - Carro del cabezal de impresión para serie X2D — $1,089 MXN · Compatible: X2D · SKU FAE057
 - Cinturón X y y para series P2S — $509 MXN · Compatible: P2S · SKU FAC169
@@ -849,8 +849,6 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Placa AP para P1S — $1,309 MXN · Compatible: P1S · SKU FAC008
 - Placa base de 32 bit para Ender-6 — $3,539 MXN · SKU 4002020006
 - Placa base Ender-3 V2 Neo — $1,779 MXN · SKU 4002020054
-- Placa base para A1 mini — $729 MXN · Compatible: A1 mini · SKU FAS012-V2
-- Placa base para A1 mini — $1,999 MXN · Compatible: A1 mini · SKU SAA016-N
 - Placa base para AMS 2 Pro — $1,959 MXN · Compatible: AMS 2 Pro · SKU DLB022
 - Placa base para AMS Lite — $1,599 MXN · Compatible: AMS lite · SKU SAA020
 - Placa base para Ender-3 Max — $2,399 MXN · SKU 4002020019
@@ -882,8 +880,9 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Placa del cabezal de herramientas TH compatible con P1P y P1S — $1,299 MXN · Compatible: P1P, P1S · SKU FAE003
 - Placa del cabezal de herramientas versión 2 para serie A1 — $1,589 MXN · Compatible: serie A1 · SKU FAE009-V2
 - Placa fría super track compatible con H2 — $3,739 MXN · Compatible: serie H2 · SKU FAP040-V1
-- Placa madre para A1 — $3,439 MXN · Compatible: A1 · SKU DLB006
-- Placa madre para A1 — $2,429 MXN · Compatible: A1 · SKU DLB006-V2
+- Placa madre para A1 (V2, versión actual) — $2,429 MXN · Compatible: A1 · SKU DLB006-V2
+- Placa madre para A1 (versión anterior) — $3,439 MXN · Compatible: A1 · SKU DLB006
+- Placa madre para A1 mini — $1,999 MXN · Compatible: A1 mini · SKU SAA016-N
 - Placa MC compatible con H2D, H2S y láser H2D y H2S — $3,389 MXN · Compatible: H2D, H2S · SKU DLB029
 - Placa MC compatible con serie X1 — $2,109 MXN · Compatible: serie X1 · SKU FAC006
 - Placa MC para P2S — $2,029 MXN · Compatible: P2S · SKU DLB052
@@ -964,11 +963,12 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Tapa de filtro para serie X1E — $369 MXN · Compatible: X1E · SKU FAS018
 - Tapa frontal de carbono para serie X1E — $1,169 MXN · Compatible: X1E · SKU FAS015
 - Tapa frontal para serie P1S — $439 MXN · Compatible: P1S · SKU FAS006
+- Tapa inferior para A1 mini (versión actual) — $729 MXN · Compatible: A1 mini · SKU FAS012-V2
 - Tapa inferior para serie A1 mini — $379 MXN · Compatible: serie A1 · SKU FAS012
 - Tapa superior AMS HT — $1,749 MXN · Compatible: AMS HT · SKU SAA049
-- Tapa superior para AMS — $2,009 MXN · Compatible: AMS · SKU SAA002-N
-- Tapa superior para AMS — $1,309 MXN · Compatible: AMS · SKU SPP058
+- Tapa superior para AMS (solo la tapa) — $1,309 MXN · Compatible: AMS · SKU SPP058
 - Tapa superior para AMS 2 Pro — $1,449 MXN · Compatible: AMS 2 Pro · SKU SAA030
+- Tapa superior para AMS con bisagras y tornillos — $2,009 MXN · Compatible: AMS · SKU SAA002-N
 - Tarjeta ac de bajo voltage para serie a2l — $729 MXN · SKU DLB080
 - Tarjeta ac para serie X2D — alto — $1,019 MXN · Compatible: X2D · SKU DLB072
 - Tarjeta ac para serie X2D — bajo — $1,019 MXN · Compatible: X2D · SKU DLB073
