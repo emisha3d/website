@@ -4,7 +4,7 @@
     <title>Emisha — filamento, refacciones y placas para impresión 3D</title>
     <link>https://www.emisha.com.mx/tienda/</link>
     <description>Catálogo de Emisha: filamento propio 1.75 mm, hotends, boquillas, placas de impresión y refacciones Bambu Lab. Inventario en Ciudad de México, envío a todo México.</description>
-    <lastBuildDate>2026-12-11</lastBuildDate>
+    <lastBuildDate>2026-12-13</lastBuildDate>
     <item>
       <g:id>EMI-PL-NEO-257</g:id>
       <title><![CDATA[Placa Emisha Neo Ultra Sticky 257 × 257 mm]]></title>
@@ -1431,6 +1431,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PLA-LITE-CYAN</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA Lite cyan 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA Lite cyan 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-cyan-1-75-mm-1-kg-pla-lite-cyan/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-LITE-CYAN.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>439.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-LITE-CYAN</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PLA-LITE-SPL-AMA</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA Lite refill amarillo 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA Lite refill amarillo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -1511,20 +1525,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-LITE-SPL-NAR</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-LITE-SPL-VER</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA Lite refill verde 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA Lite refill verde 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-refill-verde-1-75-mm-1-kg-spl-ver/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-LITE-SPL-VER.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>369.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-LITE-SPL-VER</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -5847,7 +5847,7 @@
       <link>https://www.emisha.com.mx/refacciones/boquilla-de-acero-inoxidable-0-2-mm-compatible-fah018/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAH018.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>619.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAH018</g:mpn>
@@ -7793,7 +7793,7 @@
       <link>https://www.emisha.com.mx/refacciones/conjunto-de-eje-de-soporte-activo-ams-compatible-sa001-s2/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SA001-S2.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>339.00 MXN</g:price>
+      <g:price>289.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SA001-S2</g:mpn>
@@ -12967,20 +12967,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>DLB067</g:id>
-      <title><![CDATA[Sensor de filamento de la extrusor para serie X2D — izquierdo]]></title>
-      <description><![CDATA[Sensor de filamento de la extrusor para serie X2D — izquierdo. la X2D. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/sensor-de-filamento-de-la-extrusor-para-serie-x2d-dlb067/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB067.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>489.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>DLB067</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>DLB068</g:id>
       <title><![CDATA[Sensor de filamento de la extrusor para serie X2D — derecho]]></title>
       <description><![CDATA[Sensor de filamento de la extrusor para serie X2D — derecho. la X2D. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14927,20 +14913,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PLA-LITE-CYAN</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA Lite cyan 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA Lite cyan 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-cyan-1-75-mm-1-kg-pla-lite-cyan/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-LITE-CYAN.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>439.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-LITE-CYAN</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-PLA-LITE-GRIS</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA Lite gris 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA Lite gris 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -15021,6 +14993,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-LITE-SPL-ROJ</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-LITE-SPL-VER</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA Lite refill verde 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA Lite refill verde 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-refill-verde-1-75-mm-1-kg-spl-ver/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-LITE-SPL-VER.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>369.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-LITE-SPL-VER</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
