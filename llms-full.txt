@@ -31,7 +31,7 @@ lo contrario. Las existencias cambian a diario: se confirman al tomar el pedido.
 - Dirección: Av. División del Norte 1354, Piso 1, Letrán del Valle,
   Benito Juárez, Ciudad de México, CP 03650. Hay valet parking.
 - Google Maps: https://maps.app.goo.gl/fZnFa1JurYKchB5F9
-- Horario del taller: lunes a viernes de 9:00 a 18:00. Sábados y domingos
+- Horario del taller: lunes a viernes de 11:00 a 18:00. Sábados y domingos
   por WhatsApp.
 - Recepción de impresoras para reparación: lunes a viernes de 12:00 a 18:00,
   agendada en línea en https://www.emisha.com.mx/reparacion/
@@ -71,7 +71,7 @@ Página: https://www.emisha.com.mx/impresion-3d-cdmx/ y https://www.emisha.com.m
 - Para cotizar hacen falta: el archivo (STL, STEP o 3MF), material y color,
   cantidad, y el acabado o las tolerancias que necesite la pieza. El cotizador
   en línea lee STL, 3MF, 3DM y STEP.
-- Entrega: se recoge en el taller de lunes a viernes de 9:00 a 18:00, o se
+- Entrega: se recoge en el taller de lunes a viernes de 11:00 a 18:00, o se
   manda por paquetería a cualquier parte de México.
 - Preguntas frecuentes, una página por tema:
   https://www.emisha.com.mx/impresion-3d-cdmx/imprimir-stl/ (dónde imprimir un STL),
@@ -1567,7 +1567,7 @@ convertirlos, separar las capas y acomodar las piezas en la hoja. Ver 2.4.
 - Otros canales de venta: MercadoLibre y Amazon (con la cobertura, el
   rastreo y los tiempos de entrega de cada plataforma).
 - Recolección en el taller: Av. División del Norte 1354, Piso 1, Letrán del
-  Valle, Benito Juárez, CDMX 03650, de lunes a viernes de 9:00 a 18:00.
+  Valle, Benito Juárez, CDMX 03650, de lunes a viernes de 11:00 a 18:00.
 - Mayoreo y distribución: WhatsApp +52 55 7563 9255 o 3dprint@emisha.com.mx,
   con líneas, colores y cantidades aproximadas.
 - Página de contacto: https://www.emisha.com.mx/contacto/

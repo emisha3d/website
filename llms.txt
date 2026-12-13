@@ -17,7 +17,7 @@ compatibilidades en texto plano: https://www.emisha.com.mx/llms-full.txt
 
 Datos que se citan seguido:
 
-- Horario del taller: lunes a viernes de 9:00 a 18:00. Sábados y domingos cerrado.
+- Horario del taller: lunes a viernes de 11:00 a 18:00. Sábados y domingos cerrado.
 - Recepción de impresoras para reparación: lunes a viernes de 12:00 a 18:00, agendada en línea.
 - Reparación Bambu Lab (y otras marcas no listadas): diagnóstico $300 MXN; mano de obra $700 MXN, o $400 MXN si el diagnóstico ya se hizo en Emisha.
 - Reparación Creality y Anycubic: diagnóstico $400 MXN que se abona; $1,000 MXN en total sin refacciones ($400 de diagnóstico + $600 de reparación). El CFS o el ACE que llega con su impresora va en el mismo precio.
