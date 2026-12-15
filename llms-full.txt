@@ -4,7 +4,7 @@
 > JavaScript, para que un asistente con IA pueda leer y citar todo el catálogo.
 > Emisha es un taller de impresión 3D en la Ciudad de México: imprimimos piezas
 > bajo pedido en PLA y PETG, diseñamos objetos de marca y reconocimientos,
-> reparamos impresoras Bambu Lab, Creality y Anycubic, rentamos impresoras 3D,
+> reparamos impresoras Bambu Lab, Creality, Anycubic y Elegoo, rentamos impresoras 3D,
 > y fabricamos consumibles propios (filamento de 1.75 mm, placas de impresión,
 > hotends y el compuesto térmico de metal líquido Liquid Ultra). Enviamos a
 > todo México.
@@ -102,12 +102,12 @@ Bambu Lab (y otros modelos o marcas que no están en las listas de abajo):
   https://www.emisha.com.mx/reparacion/bambu-lab-<modelo>/ (por ejemplo
   https://www.emisha.com.mx/reparacion/bambu-lab-h2s/) y https://www.emisha.com.mx/reparacion/ams/
 
-Creality y Anycubic:
+Creality, Anycubic y Elegoo:
 - Diagnóstico: $400 MXN, que se abona a la reparación.
 - Reparación sin refacciones: $1,000 MXN en total ($400 de diagnóstico +
   $600 de reparación).
-- El CFS (Creality) o el ACE (Anycubic) que llega junto con su impresora va en
-  el mismo precio.
+- El CFS (Creality), el ACE (Anycubic) o el Canvas (Elegoo) que llega junto
+  con su impresora va en el mismo precio.
 - Creality: K1, K1C, K1 Max, K2 Plus, K2 Pro, Hi, Ender-3 V3 (V3, V3 KE y
   V3 SE) y el CFS por separado. Páginas: https://www.emisha.com.mx/reparacion/creality-k1/,
   https://www.emisha.com.mx/reparacion/creality-k2/, https://www.emisha.com.mx/reparacion/creality-hi/,
@@ -116,6 +116,9 @@ Creality y Anycubic:
   Kobra X y el ACE Pro (y ACE 2 Pro) por separado. Páginas:
   https://www.emisha.com.mx/reparacion/anycubic-kobra-s1/, https://www.emisha.com.mx/reparacion/anycubic-kobra-3/,
   https://www.emisha.com.mx/reparacion/anycubic-kobra-x/ y https://www.emisha.com.mx/reparacion/anycubic-ace-pro/
+- Elegoo (solo gama alta): Centauri Carbon, Centauri Carbon 2 y el Canvas por
+  separado. Páginas: https://www.emisha.com.mx/reparacion/elegoo-centauri-carbon/ y
+  https://www.emisha.com.mx/reparacion/elegoo-canvas/
 
 Otros modelos o marcas: se agendan en el mismo calendario con la opción «Otro
 modelo o marca» y llevan los precios de Bambu Lab de arriba.
@@ -140,6 +143,8 @@ Página: https://www.emisha.com.mx/reparacion/mantenimiento-preventivo/
   $1,000 MXN por impresora, con el CFS incluido.
 - Anycubic (Kobra S1, Kobra S1 Max, Kobra 3, Kobra 3 V2, Kobra 3 Max,
   Kobra X): $1,000 MXN por impresora, con el ACE incluido.
+- Elegoo (Centauri Carbon y Centauri Carbon 2): $1,000 MXN por impresora,
+  con el Canvas incluido.
 - Precio fijo con IVA incluido; ya trae la revisión completa, sin diagnóstico
   aparte. Garantía de 90 días naturales sobre lo que se ajustó.
 - Incluye: limpieza general, limpieza y lubricación de ejes y tornillos del
