@@ -98,7 +98,7 @@ Bambu Lab (y otros modelos o marcas que no están en las listas de abajo):
 - Mano de obra con diagnóstico previo hecho en Emisha: $400 MXN.
   (Diagnóstico $300 + reparación $400 = los mismos $700 MXN en total.)
 - Modelos: A1, A1 mini, A2L, P1P, P1S, P2S, X1 Carbon, X1E, X2D, H2D,
-  H2D Pro, H2S, H2C, H3C y el AMS por separado. Una página por modelo en
+  H2D Pro, H2S, H2C y H3C, con su AMS. Una página por modelo en
   https://www.emisha.com.mx/reparacion/bambu-lab-<modelo>/ (por ejemplo
   https://www.emisha.com.mx/reparacion/bambu-lab-h2s/) y https://www.emisha.com.mx/reparacion/ams/
 
@@ -109,15 +109,15 @@ Creality, Anycubic y Elegoo:
 - El CFS (Creality), el ACE (Anycubic) o el Canvas (Elegoo) que llega junto
   con su impresora va en el mismo precio.
 - Creality: K1, K1C, K1 Max, K2 Plus, K2 Pro, Hi, Ender-3 V3 (V3, V3 KE y
-  V3 SE) y el CFS por separado. Páginas: https://www.emisha.com.mx/reparacion/creality-k1/,
+  V3 SE), con su CFS. Páginas: https://www.emisha.com.mx/reparacion/creality-k1/,
   https://www.emisha.com.mx/reparacion/creality-k2/, https://www.emisha.com.mx/reparacion/creality-hi/,
   https://www.emisha.com.mx/reparacion/creality-ender-3-v3/ y https://www.emisha.com.mx/reparacion/creality-cfs/
 - Anycubic: Kobra S1, Kobra S1 Max, Kobra 3, Kobra 3 V2, Kobra 3 Max,
-  Kobra X y el ACE Pro (y ACE 2 Pro) por separado. Páginas:
+  Kobra X, con su ACE Pro (o ACE 2 Pro). Páginas:
   https://www.emisha.com.mx/reparacion/anycubic-kobra-s1/, https://www.emisha.com.mx/reparacion/anycubic-kobra-3/,
   https://www.emisha.com.mx/reparacion/anycubic-kobra-x/ y https://www.emisha.com.mx/reparacion/anycubic-ace-pro/
-- Elegoo (solo gama alta): Centauri Carbon, Centauri Carbon 2 y el Canvas por
-  separado. Páginas: https://www.emisha.com.mx/reparacion/elegoo-centauri-carbon/ y
+- Elegoo (solo gama alta): Centauri Carbon y Centauri Carbon 2, con su
+  Canvas. Páginas: https://www.emisha.com.mx/reparacion/elegoo-centauri-carbon/ y
   https://www.emisha.com.mx/reparacion/elegoo-canvas/
 
 Otros modelos o marcas: se agendan en el mismo calendario con la opción «Otro
@@ -161,8 +161,9 @@ Cómo funciona en el taller:
   electrónica, firmware o calibración.
 - Cita: en línea, lunes a viernes de 12:00 a 18:00. La recepción toma unos
   10 minutos. Agendar no tiene costo.
-- Qué traer: la impresora con su cable de corriente; el AMS (o el CFS / ACE)
-  con su cable y su tubo si la falla lo involucra; el filamento con el que
+- Qué traer: la impresora con su cable de corriente; el AMS (o el CFS / ACE /
+  Canvas) con su cable y su tubo si lo usas, aunque la falla parezca ser solo
+  de uno de los dos; el filamento con el que
   falla, si el problema pasa solo con uno en particular. No hace falta la caja.
 - Desde otro estado: se manda por paquetería (https://www.emisha.com.mx/reparacion/envio/),
   con el envío de ida y vuelta por cuenta del cliente.
