@@ -9,11 +9,11 @@
 > hotends y el compuesto térmico de metal líquido Liquid Ultra). Enviamos a
 > todo México.
 
-Generado: 2026-12-13
+Generado: 2026-12-15
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
-- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-13
+- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-15
 - Productos propios Emisha: site/assets/data/propios-3d.json (2026-09-09)
 
 Los precios están en pesos mexicanos (MXN) e incluyen IVA salvo que se indique
@@ -431,14 +431,14 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-1011 piezas con existencia confirmada, listas para salir de la Ciudad de
+1007 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
 comprar, porque boquillas y hotends NO son iguales entre las series A1, P1,
 X1 y H2. Emisha no es distribuidor autorizado de Bambu Lab.
 
-### 4.1 Refacciones y piezas de repuesto (652 piezas)
+### 4.1 Refacciones y piezas de repuesto (649 piezas)
 
 Rango de precio: $49 MXN a $80,989 MXN.
 
@@ -451,7 +451,6 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Acoplador eje Z para A1 mini — $289 MXN · Compatible: A1 mini · SKU FAC029
 - Activated Carbon Filter for AirPure — $409 MXN · SKU ANC-1A80
 - Adaptador de tarjeta SD Sermoon D1/Ender 6 — $159 MXN · SKU 2101030028
-- Adaptador de tubo PTFE 4 en 1 — $559 MXN · SKU SA014
 - Adaptador de tubo PTFE 4 en 1 compatible con X2D/P2S/X1/P1/a2l — $289 MXN · Compatible: serie P1, P2S, X1, X2D · SKU FAZ013-N
 - AirPure 2.0 Anycubic — $1,239 MXN · SKU ANC-1N5O
 - Alimentador para AMS HT — $729 MXN · Compatible: AMS HT · SKU SAA054
@@ -546,7 +545,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Carril lineal del eje Y para A1 — $1,919 MXN · Compatible: A1 · SKU FAC042
 - Carro del cabezal de impresión para serie X2D — $1,089 MXN · Compatible: X2D · SKU FAE057
 - Cinturón X y y para series P2S — $509 MXN · Compatible: P2S · SKU FAC169
-- Cinturón Y para A1 — $289 MXN · Compatible: A1 · SKU FAB007
+- Cinturón Y para A1 — $469 MXN · Compatible: A1 · SKU FAB007
 - Cinturón Y para A1 mini — $289 MXN · Compatible: A1 mini · SKU FAB004
 - Cinturón Z para A1 — $219 MXN · Compatible: A1 · SKU FAB008
 - Coleccion de kit de componentes de raton inalambrico Bambu Lab — $509 MXN · SKU MH002
@@ -639,7 +638,6 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Cuchilla de punta fina compatible con H2D — $1,319 MXN · Compatible: H2D · SKU SCA003
 - Cámara de boquilla compatible con H2D y láser H2D — $1,659 MXN · Compatible: H2D · SKU CAM008
 - Cámara de vigilancia para X1C — $2,269 MXN · Compatible: X1C · SKU CAM001
-- Cámara de vigilancia y tira LED compatibles con P1P y P1S — $1,449 MXN · Compatible: P1P, P1S · SKU CAM002+FAZ004
 - Cámara de visualizacion en vivo compatible con a2l — $1,619 MXN · SKU CAM013
 - Cámara del cabezal de herramientas (1080p, 30 fps) compatible con H2D, H2S y láser H2D y H2S — $1,019 MXN · Compatible: H2D, H2S · SKU FAC092
 - Cámara para A1 mini — $1,019 MXN · Compatible: A1 mini · SKU CAM003
@@ -926,7 +924,6 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - SAA062 — $649 MXN · SKU SAA062
 - Screen Protector M7 Pro Anycubic — $259 MXN · SKU ANC-1RFH
 - Sensor de calibración de compensacion de boquilla compatible con H2D y láser H2D — $729 MXN · Compatible: H2D · SKU FAC128
-- Sensor de cama caliente Bambu Lab para A1 — $299 MXN · Compatible: A1 · SKU FAC046
 - Sensor de efecto hall compatible con H2D — $289 MXN · Compatible: H2D · SKU DLB033
 - Sensor de filamento compatible con A1 mini y A1 — $289 MXN · Compatible: A1 mini, A1 · SKU FAE010
 - Sensor de filamento compatible con P2S — $509 MXN · Compatible: P2S · SKU DLB055
@@ -1310,7 +1307,7 @@ Rango de precio: $479 MXN a $6,839 MXN.
 
 Rango de precio: $249 MXN a $10,709 MXN.
 
-- Accesorio AMS permite utilizar 4 filamentos en una sola impresión, compatible con Bambu Lab X1, X1 carbón y serie P1 — $8,249 MXN · Compatible: serie P1, X1, X1C, AMS · SKU BAMBULAB-AMS
+- Accesorio AMS permite utilizar 4 filamentos en una sola impresión, compatible con Bambu Lab X1, X1 carbón y serie P1 — $7,769 MXN · Compatible: serie P1, X1, X1C, AMS · SKU BAMBULAB-AMS
 - AMS hub compatible con P1P,P1S,X1C — $1,379 MXN · Compatible: P1P, P1S, X1C, AMS · SKU SA002-N
 - AMS Lite hub compartible con serie A1 — $1,359 MXN · Compatible: serie A1, AMS lite · SKU BAMBULAB-AMS-HUB
 - Bobina RFID AMS HT — $309 MXN · Compatible: AMS HT · SKU SAA059
@@ -1323,13 +1320,13 @@ Rango de precio: $249 MXN a $10,709 MXN.
 - Portacarrete giratorio versión verde para AMS Lite — $439 MXN · Compatible: AMS lite · SKU SAA010
 - Sello de goma para AMS — $499 MXN · Compatible: AMS · SKU SAA021
 - Sistema automático de materiales AMS Lite compatible con serie A1 — $10,709 MXN · Compatible: serie A1, AMS lite · SKU SA005
-- Sistema de alimentación automática de filamento con detección inteligente, compatible con múltiples materiales y colores — $10,629 MXN · SKU BAMBULAB-AMS-2-PRO
+- Sistema de alimentación automática de filamento con detección inteligente, compatible con múltiples materiales y colores — $9,989 MXN · SKU BAMBULAB-AMS-2-PRO
 - Versión especializada de AMS para materiales de alta temperatura como PC, PA y CF — $5,379 MXN · Compatible: AMS · SKU BAMBULAB-AMS-HT
 - Wash & Cure 3 Anycubic — $3,259 MXN · SKU ANC-11HT
 - Wash & Cure 3 Plus Anycubic — $5,849 MXN · SKU ANC-11IA
 - Wash & Cure Max Anycubic — $10,539 MXN · SKU ANC-XI6
 
-### 4.6 Filamento Bambu Lab y accesorios de filamento (115 piezas)
+### 4.6 Filamento Bambu Lab y accesorios de filamento (114 piezas)
 
 Rango de precio: $199 MXN a $4,739 MXN.
 
@@ -1396,7 +1393,6 @@ Rango de precio: $199 MXN a $4,739 MXN.
 - Filamento Bambu Lab PLA girasol amarillo 1.75 mm 1 kg — $509 MXN · SKU BAMBULAB-PLA-GIRASOL-AMAR
 - Filamento Bambu Lab PLA gris 1.75 mm 1 kg — $509 MXN · SKU BAMBULAB-PLA-GRIS
 - Filamento Bambu Lab PLA Lite azul 1.75 mm 1 kg — $439 MXN · SKU BAMBULAB-PLA-LITE-AZUL
-- Filamento Bambu Lab PLA Lite cyan 1.75 mm 1 kg — $439 MXN · SKU BAMBULAB-PLA-LITE-CYAN
 - Filamento Bambu Lab PLA Lite Refill amarillo 1.75 mm 1 kg — $369 MXN · SKU BAMBULAB-PLA-LITE-SPL-AMA
 - Filamento Bambu Lab PLA Lite Refill beige mate 1.75 mm 1 kg — $369 MXN · SKU BAMBULAB-PLA-LITE-SPL-B-M
 - Filamento Bambu Lab PLA Lite Refill cyan 1.75 mm 1 kg — $369 MXN · SKU BAMBULAB-PLA-LITE-SPL-CYA
@@ -1579,7 +1575,7 @@ puedan consultarlo y CITARLO. Se permite reproducir y citar su contenido con
 atribución a Emisha y un enlace a https://www.emisha.com.mx.
 
 Al citar precios o existencias, conviene decir que son del catálogo del
-2026-12-13 y que se confirman al tomar el pedido. Emisha no se hace responsable
+2026-12-15 y que se confirman al tomar el pedido. Emisha no se hace responsable
 de decisiones tomadas sobre datos desactualizados que se hayan copiado de una
 versión anterior de este archivo.
 

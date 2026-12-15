@@ -4,7 +4,7 @@
     <title>Emisha — filamento, refacciones y placas para impresión 3D</title>
     <link>https://www.emisha.com.mx/tienda/</link>
     <description>Catálogo de Emisha: filamento propio 1.75 mm, hotends, boquillas, placas de impresión y refacciones Bambu Lab. Inventario en Ciudad de México, envío a todo México.</description>
-    <lastBuildDate>2026-12-13</lastBuildDate>
+    <lastBuildDate>2026-12-15</lastBuildDate>
     <item>
       <g:id>EMI-PL-NEO-257</g:id>
       <title><![CDATA[Placa Emisha Neo Ultra Sticky 257 × 257 mm]]></title>
@@ -709,7 +709,7 @@
       <link>https://www.emisha.com.mx/refacciones/accesorio-ams-permite-utilizar-4-filamentos-en-una-sola-ams/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-AMS.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>8249.00 MXN</g:price>
+      <g:price>7769.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-AMS</g:mpn>
@@ -723,7 +723,7 @@
       <link>https://www.emisha.com.mx/refacciones/sistema-de-alimentacion-automatica-de-filamento-ams-2-pro/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-AMS-2-PRO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>10629.00 MXN</g:price>
+      <g:price>9989.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-AMS-2-PRO</g:mpn>
@@ -1427,20 +1427,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-LITE-AZUL</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-LITE-CYAN</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA Lite cyan 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA Lite cyan 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-cyan-1-75-mm-1-kg-pla-lite-cyan/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-LITE-CYAN.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>439.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-LITE-CYAN</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -2551,20 +2537,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>CAM002+FAZ004</g:id>
-      <title><![CDATA[Cámara de vigilancia y tira LED compatibles con P1P y P1S]]></title>
-      <description><![CDATA[Cámara de vigilancia y tira LED compatibles con P1P y P1S. toda la serie P1. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/camara-de-vigilancia-y-tira-led-compatibles-con-p1p-cam002-faz004/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/CAM002+FAZ004.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1449.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>CAM002+FAZ004</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>CAM003</g:id>
       <title><![CDATA[Cámara para A1 mini]]></title>
       <description><![CDATA[Cámara para A1 mini. la A1 mini. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -3145,7 +3117,7 @@
       <link>https://www.emisha.com.mx/refacciones/cinturon-y-para-a1-fab007/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAB007.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>289.00 MXN</g:price>
+      <g:price>469.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAB007</g:mpn>
@@ -3779,20 +3751,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC045</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>FAC046</g:id>
-      <title><![CDATA[Sensor de cama caliente Bambu Lab para A1]]></title>
-      <description><![CDATA[Sensor de cama caliente Bambu Lab para A1. la A1. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/sensor-de-cama-caliente-bambu-lab-para-a1-fac046/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC046.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>299.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>FAC046</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -7909,20 +7867,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SA011</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>SA014</g:id>
-      <title><![CDATA[Adaptador de tubo PTFE 4 en 1]]></title>
-      <description><![CDATA[Adaptador de tubo PTFE 4 en 1. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/adaptador-de-tubo-ptfe-4-en-1-sa014/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SA014.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>559.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>SA014</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -14723,7 +14667,7 @@
       <link>https://www.emisha.com.mx/refacciones/accesorio-ams-permite-utilizar-hasta-4-filamentos-lite/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-AMS-LITE.webp</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>6129.00 MXN</g:price>
+      <g:price>5769.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-AMS-LITE</g:mpn>
@@ -14909,6 +14853,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-LITE-BEIG-MA</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-LITE-CYAN</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA Lite cyan 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA Lite cyan 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-lite-cyan-1-75-mm-1-kg-pla-lite-cyan/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-LITE-CYAN.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>439.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-LITE-CYAN</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -15109,6 +15067,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>CAM002+FAZ004</g:id>
+      <title><![CDATA[Cámara de vigilancia y tira LED compatibles con P1P y P1S]]></title>
+      <description><![CDATA[Cámara de vigilancia y tira LED compatibles con P1P y P1S. toda la serie P1. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/camara-de-vigilancia-y-tira-led-compatibles-con-p1p-cam002-faz004/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/CAM002+FAZ004.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>1449.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>CAM002+FAZ004</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>DLB007</g:id>
       <title><![CDATA[Placa de CA para A1]]></title>
       <description><![CDATA[Placa de CA para A1. la A1. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -15161,6 +15133,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC041-N</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>FAC046</g:id>
+      <title><![CDATA[Sensor de cama caliente Bambu Lab para A1]]></title>
+      <description><![CDATA[Sensor de cama caliente Bambu Lab para A1. la A1. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/sensor-de-cama-caliente-bambu-lab-para-a1-fac046/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC046.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>309.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>FAC046</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -15259,6 +15245,20 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAZ051</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>SA014</g:id>
+      <title><![CDATA[Adaptador de tubo PTFE 4 en 1]]></title>
+      <description><![CDATA[Adaptador de tubo PTFE 4 en 1. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/adaptador-de-tubo-ptfe-4-en-1-sa014/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SA014.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>559.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>SA014</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
