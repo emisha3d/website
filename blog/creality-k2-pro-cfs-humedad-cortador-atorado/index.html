@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creality K2 Pro con CFS: el filamento se atora en los cambios de color (humedad y cortador) | Blog Emisha</title>
+<meta name="description" content="Caso real del taller: una Creality K2 Pro con CFS atoraba el filamento al entrar y salir, sobre todo en los cambios de color. Encontramos humedad dentro del CFS, tubos gastados y la cuchilla del cortador chocando con la entrada del extrusor. Qué revisamos y cómo quedó.">
+<link rel="canonical" href="https://www.emisha.com.mx/blog/creality-k2-pro-cfs-humedad-cortador-atorado/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Emisha">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Creality K2 Pro con CFS: el filamento se atora en los cambios de color (humedad y cortador)">
+<meta property="og:description" content="Caso real del taller: una Creality K2 Pro con CFS atoraba el filamento al entrar y salir, sobre todo en los cambios de color. Encontramos humedad dentro del CFS, tubos gastados y la cuchilla del cortador chocando con la entrada del extrusor. Qué revisamos y cómo quedó.">
+<meta property="og:url" content="https://www.emisha.com.mx/blog/creality-k2-pro-cfs-humedad-cortador-atorado/">
+<meta property="og:image" content="https://www.emisha.com.mx/assets/img/blog/creality-k2-pro-cfs-humedad-cortador-atorado/k2-pro-con-cfs.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/emisha-logo-512.png">
+<link rel="stylesheet" href="../../assets/css/styles.css?v=3c9bdf71">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.emisha.com.mx/blog/creality-k2-pro-cfs-humedad-cortador-atorado/#post",
+      "url": "https://www.emisha.com.mx/blog/creality-k2-pro-cfs-humedad-cortador-atorado/",
+      "headline": "Creality K2 Pro con CFS: el filamento se atora en los cambios de color (humedad y cortador)",
+      "description": "Caso real del taller: una Creality K2 Pro con CFS atoraba el filamento al entrar y salir, sobre todo en los cambios de color. Encontramos humedad dentro del CFS, tubos gastados y la cuchilla del cortador chocando con la entrada del extrusor. Qué revisamos y cómo quedó.",
+      "image": "https://www.emisha.com.mx/assets/img/blog/creality-k2-pro-cfs-humedad-cortador-atorado/k2-pro-con-cfs.webp",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "inLanguage": "es-MX",
+      "articleSection": "Caso del taller",
+      "keywords": "Creality K2 Pro filamento se atora, CFS no carga filamento, CFS cambio de color falla, cortador K2 Pro no corta, humedad en el CFS, reparación Creality K2 CDMX",
+      "author": {
+        "@id": "https://www.emisha.com.mx/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.emisha.com.mx/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.emisha.com.mx/blog/creality-k2-pro-cfs-humedad-cortador-atorado/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.emisha.com.mx/blog/creality-k2-pro-cfs-humedad-cortador-atorado/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.emisha.com.mx/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.emisha.com.mx/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Creality K2 Pro con CFS: el filamento se atora en los cambios de color (humedad y cortador)",
+          "item": "https://www.emisha.com.mx/blog/creality-k2-pro-cfs-humedad-cortador-atorado/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname||/(^|\.)(emisha\.com\.mx|workers\.dev|mercadopago\.com(\.mx)?|mpago\.la)$/.test(r))r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../" aria-label="Emisha — inicio">
+      <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:34px;width:auto">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-productos">Productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-productos">
+          <a href="../../liquid-ultra/">Liquid Ultra</a>
+          <a href="../../filamentos/">Filamentos</a>
+          <a href="../../hotends/">Hotends</a>
+          <a href="../../placas/">Placas</a>
+          <a href="../../bambulab/">Bambu Lab</a>
+          <a href="../../refacciones/">Refacciones pieza por pieza</a>
+        </div>
+      </div>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-servicios">Servicios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-servicios">
+          <a href="../../servicios/">Servicios y reparación</a>
+          <a href="../../reparacion/mantenimiento-preventivo/">Mantenimiento preventivo</a>
+          <a href="../../impresion-3d-cdmx/">Impresión 3D en CDMX</a>
+          <a href="../../renta/">Renta de impresoras</a>
+          <a href="../../cotizador/">Cotizar pieza</a>
+          <a href="../../servicios/cotizador-laser/">Cotizar corte láser</a>
+        </div>
+      </div>
+      <a href="../../reparacion/">Agendar reparación</a>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-herramientas">Herramientas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-herramientas">
+          <a href="../../cortador/">Cortador</a>
+          <a href="../../calculadora/">Calculadora</a>
+          <a href="../../me-alcanza-un-kilo/">¿Me alcanza un kilo?</a>
+          <a href="../../reparacion/codigos/">Códigos de error</a>
+          <a href="../../reparacion/mantenimiento-preventivo/que-le-toca/">¿Qué mantenimiento le toca?</a>
+          <a href="../../que-impresora-comprar/">¿Qué impresora comprar?</a>
+          <a href="../../regalos-personalizados/">Regalos personalizados</a>
+        </div>
+      </div>
+      <a href="../../blog/" aria-current="page">Blog</a>
+      <a href="../../contacto/">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section">
+    <div class="wrap">
+
+      <div class="post-header">
+        <span class="eyebrow eyebrow--accent">Caso del taller</span>
+        <h1>Creality K2 Pro con CFS: el filamento se atora en los cambios de color (humedad y cortador)</h1>
+        <p class="muted"><time datetime="2026-12-15">15 de diciembre de 2026</time> · Caso del taller</p>
+        <p class="lede">La K2 Pro llevaba un par de días fallando: el filamento se atoraba al entrar y al salir, y más en cada cambio de color. Con un sistema multicolor como el CFS, eso significa una impresión detenida cada pocos minutos. Al revisarla encontramos varias cosas a la vez, y ninguna era la boquilla.</p>
+      </div>
+
+      <div class="hero__figure">
+        <img src="../../assets/img/blog/creality-k2-pro-cfs-humedad-cortador-atorado/k2-pro-con-cfs.webp"
+             alt="Creality K2 Pro con su CFS después de la reparación, con la prueba de cuatro colores terminada"
+             width="1200" height="1600" fetchpriority="high">
+      </div>
+
+      <div class="prose">
+
+        <h2>El cortador no cortaba limpio</h2>
+        <p>En cada cambio de color, la impresora corta el filamento arriba del hotend para poder regresarlo al CFS. En esta K2 Pro la cuchilla no terminaba el corte: arrastraba el filamento y le dejaba una cola de material en la punta. Esa cola es justo lo que se atora cuando el filamento intenta salir o volver a entrar.</p><p>Al abrir el cabezal vimos por qué. La boquilla de entrada del filamento en el extrusor estaba un poco más alta de lo debido y quedaba en el camino de la cuchilla. Con el extrusor desmontado, la cuchilla se movía libre; con el extrusor puesto, chocaba.</p><p>Ajustamos la altura de esa pieza y volvimos a probar: el cortador ya hacía el corte completo con el extrusor instalado.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/creality-k2-pro-cfs-humedad-cortador-atorado/boquilla-estorba-a-la-cuchilla.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="La entrada del filamento en el extrusor quedaba en el camino de la cuchilla.">
+          <figcaption>La entrada del filamento en el extrusor quedaba en el camino de la cuchilla.</figcaption>
+        </figure>
+        <figure class="foto">
+          <img src="../../assets/img/blog/creality-k2-pro-cfs-humedad-cortador-atorado/ajuste-de-altura-de-la-boquilla.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="Ajuste de altura de la entrada del extrusor.">
+          <figcaption>Ajuste de altura de la entrada del extrusor.</figcaption>
+        </figure>
+        <h2>Humedad dentro del CFS</h2>
+        <p>Al abrir el CFS había gotas de agua dentro de los compartimentos. La humedad ya había dejado óxido en un balero de los rodillos y óxido superficial en el rodillo de un sensor de filamento, que además estaba ligeramente gastado.</p><p>Revisamos la tarjeta del CFS, los motores y los sensores. Había humedad alrededor, pero por suerte ningún conector ni tarjeta estaba dañado. Lo secamos y limpiamos todo antes de volver a armarlo. Cuando la humedad se queda más tiempo, termina en corrosión de terminales, como en <a href="../../blog/humedad-en-el-ams-corrosion-en-la-placa/">este AMS que nos llegó sin encender</a>.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/creality-k2-pro-cfs-humedad-cortador-atorado/gotas-de-humedad-en-el-cfs.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="Gotas de humedad dentro de un compartimento del CFS.">
+          <figcaption>Gotas de humedad dentro de un compartimento del CFS.</figcaption>
+        </figure>
+        <figure class="foto">
+          <img src="../../assets/img/blog/creality-k2-pro-cfs-humedad-cortador-atorado/balero-con-oxido-cfs.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="Balero de un rodillo con óxido por la humedad.">
+          <figcaption>Balero de un rodillo con óxido por la humedad.</figcaption>
+        </figure>
+        <figure class="foto">
+          <img src="../../assets/img/blog/creality-k2-pro-cfs-humedad-cortador-atorado/tarjeta-del-cfs.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="Tarjeta del CFS: había humedad cerca, pero los conectores y la tarjeta estaban bien.">
+          <figcaption>Tarjeta del CFS: había humedad cerca, pero los conectores y la tarjeta estaban bien.</figcaption>
+        </figure>
+        <h2>Los tubos del filamento</h2>
+        <p>Todos los tubos por donde viaja el filamento del CFS a la impresora tenían desgaste, igual que las gomas que los guían, y uno tenía el extremo dañado. Un tubo con la punta mordida o deformada frena el filamento justo en la entrada, que es otro punto donde se atora en los cambios de color. También encontramos un tubo y unos cables desconectados en la parte de atrás, que volvimos a conectar.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/creality-k2-pro-cfs-humedad-cortador-atorado/tubo-gastado-cfs.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="Tubo de filamento con desgaste en la entrada y en la goma guía.">
+          <figcaption>Tubo de filamento con desgaste en la entrada y en la goma guía.</figcaption>
+        </figure>
+        <h2>Las sujeciones del eje Z</h2>
+        <p>En la revisión general encontramos torcidas las sujeciones de los baleros que guían los tornillos del eje Z, en la base de la cama. No tenía que ver con el atasco, pero una sujeción torcida acaba en una cama que no sube y baja pareja. Las enderezamos.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/creality-k2-pro-cfs-humedad-cortador-atorado/sujecion-eje-z-torcida.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="Sujeción del balero del eje Z torcida.">
+          <figcaption>Sujeción del balero del eje Z torcida.</figcaption>
+        </figure>
+        <figure class="foto">
+          <img src="../../assets/img/blog/creality-k2-pro-cfs-humedad-cortador-atorado/sujecion-eje-z-enderezada.webp" width="1200" height="900"
+               loading="lazy" decoding="async" alt="La misma sujeción ya enderezada.">
+          <figcaption>La misma sujeción ya enderezada.</figcaption>
+        </figure>
+        <h2>Las pruebas</h2>
+        <p>Primero una impresión con dos cambios de color, para ver el cortador y la descarga en acción. Después una impresión completa a cuatro colores con el CFS. Las dos terminaron sin un solo atasco.</p>
+        <h2>Qué puedes revisar tú</h2>
+        <ol><li><strong>Mira la punta del filamento</strong> cuando se atore. Si trae una cola o un hilo, el corte no está siendo limpio.</li><li><strong>Abre el CFS y busca gotas o empañamiento.</strong> Si hay, cambia o regenera el desecante y no lo dejes en un lugar húmedo.</li><li><strong>Revisa las puntas de los tubos.</strong> Si están aplastadas o abiertas, el filamento se va a trabar ahí.</li><li><strong>Fíjate si falla con un color en particular.</strong> Si siempre es la misma ranura, el problema suele estar en ese camino y no en la impresora.</li></ol><p>Si después de esto el filamento sigue atorándose en los cambios de color, lo más probable es que sea el cortador o el extrusor. Ahí conviene revisarlo con el cabezal abierto.</p>
+
+        <h2>Sigue leyendo</h2>
+        <ul>
+          <li><a href="../../reparacion/creality-k2/">Reparación de Creality K2</a></li>
+          <li><a href="../../reparacion/creality-cfs/">Reparación del CFS</a></li>
+          <li><a href="../../reparacion/fallas/error-cfs-creality/">Errores del CFS de Creality</a></li>
+          <li><a href="../../blog/filamento-humedo/">Filamento húmedo</a></li>
+          <li><a href="../../reparacion/">Agendar reparación</a></li>
+        </ul>
+
+        <div class="note note--info"><div><strong>Únete a la comunidad.</strong> Tenemos grupos de Facebook para dueños de impresoras 3D en México: <a href="https://www.facebook.com/groups/28981332344849094/" target="_blank" rel="noopener">Usuarios de Bambu Lab CDMX y Edomex</a> y <a href="https://www.facebook.com/groups/1154773323697649/" target="_blank" rel="noopener">Usuarios de Creality México</a>. Ahí se comparten dudas, fallas y configuraciones. Son grupos de usuarios, no oficiales de las marcas.</div></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="eyebrow eyebrow--accent">Taller Emisha · CDMX</span>
+        <h2>¿Tu impresora tiene algo parecido?</h2>
+        <p>Diagnóstico en el taller con fotos de lo que encontramos y la cotización antes de
+          cambiar cualquier pieza. Recibimos impresoras de todo México por paquetería.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent btn--lg" href="../../reparacion/">Agendar reparación</a>
+          <a class="btn btn--ghost btn--lg" href="https://wa.me/525575639255?text=Hola%2C%20mi%20Creality%20K2%20Pro%20con%20CFS%20tiene%20una%20falla%2C%20%C2%BFme%20pueden%20ayudar%3F" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:32px;width:auto">
+        <p>Impresión 3D, reparación de impresoras, filamento y refacciones.
+          Taller en Ciudad de México, envío a todo el país.</p>
+      </div>
+      <div>
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../../liquid-ultra/">Liquid Ultra</a></li>
+          <li><a href="../../liquid-ultra/#mundial">Edición Mundial</a></li>
+          <li><a href="../../filamentos/">Filamentos 1.75 mm</a></li>
+          <li><a href="../../hotends/">Hotends y boquillas</a></li>
+          <li><a href="../../placas/">Placas de impresión</a></li>
+          <li><a href="../../bambulab/">Refacciones Bambu Lab</a></li>
+          <li><a href="../../servicios/">Servicios y reparación</a></li>
+          <li><a href="../../impresion-3d-cdmx/">Impresión 3D en CDMX</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Herramientas</h4>
+        <ul>
+          <li><a href="../../cotizador/">Cotizador 3D</a></li>
+          <li><a href="../../servicios/cotizador-laser/">Cotizador láser</a></li>
+          <li><a href="../../cortador/">Cortador de piezas</a></li>
+          <li><a href="../../calculadora/">Calculadora de costos</a></li>
+          <li><a href="../../blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/525575639255" target="_blank" rel="noopener">WhatsApp +52 55 7563 9255</a></li>
+          <li><a href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Tienda MercadoLibre</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Emisha Design And Consulting S.A. de C.V. · RFC EDC140515CJ7</span>
+      <span class="footer-legal"><a href="../../terminos/">Términos y condiciones</a> · <a href="../../privacidad/">Aviso de privacidad</a> · <a href="../../devoluciones/">Devoluciones</a></span>
+      <span>Ciudad de México, México</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=7782446c" defer></script>
+</body>
+</html>

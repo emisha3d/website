@@ -13,7 +13,7 @@ Generado: 2026-12-15
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
-- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-15
+- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-16
 - Productos propios Emisha: site/assets/data/propios-3d.json (2026-09-09)
 
 Los precios están en pesos mexicanos (MXN) e incluyen IVA salvo que se indique
@@ -1468,7 +1468,7 @@ Rango de precio: $159 MXN a $1,769 MXN.
 - Filtro de aire de carbón activado para X1E — $1,129 MXN · Compatible: X1E · SKU FAC036
 - Filtro de aire para P2S — $529 MXN · Compatible: P2S · SKU FAC158
 - Filtro de bomba de aire compatible con serie H2 — $159 MXN · Compatible: serie H2 · SKU FAC131
-- Filtro de carbón activo para P1S y X1C — $299 MXN · Compatible: P1S, X1C · SKU AFL001
+- Filtro de carbón activo para P1S y X1C — $469 MXN · Compatible: P1S, X1C · SKU AFL001
 - Grasa lubricante Bambu Lab — $309 MXN · SKU FAZ030
 - High Clear Resin Anycubic — $1,069 MXN · SKU ANC-1C0P
 - Limpiador de boquilla compatible con a2l — $319 MXN · SKU FAZ071
@@ -1542,18 +1542,22 @@ convertirlos, separar las capas y acomodar las piezas en la hoja. Ver 2.4.
 - 0.2, 0.4, 0.6 u 0.8 mm: qué boquilla usar — https://www.emisha.com.mx/blog/que-boquilla-usar/
 - Cómo aplicar metal líquido en una PS5 sin arruinarla — https://www.emisha.com.mx/blog/metal-liquido-ps5/
 - Cómo usar el cortador — https://www.emisha.com.mx/blog/como-usar-el-cortador/
+- Mantenimiento mayor de una Bambu Lab A1: polvo, seis boquillas y el clip del hotend fisurado — https://www.emisha.com.mx/blog/a1-mantenimiento-mayor-clip-del-hotend-fisurado/
 - Bambu Lab A1 prende pero no da imagen: la placa de CA quemada — https://www.emisha.com.mx/blog/a1-prende-pero-no-da-imagen-placa-de-ca/
 - Tu A1 raspa la cama en la primera capa: lo que encontramos en el taller — https://www.emisha.com.mx/blog/a1-raspa-la-cama-en-la-primera-capa/
 - El AMS le hace muescas al filamento: rebabas en los engranes e imanes gastados en una P1S — https://www.emisha.com.mx/blog/ams-muescas-en-el-filamento-p1s/
 - El AMS gira pero no jala el filamento: un engrane gastado en una X1 Carbon — https://www.emisha.com.mx/blog/ams-no-jala-el-filamento-engrane-desgastado/
 - Antes de llevar tu impresora al taller: tres casos que no eran falla — https://www.emisha.com.mx/blog/antes-de-llevar-tu-impresora-al-taller/
 - Bola de filamento en el hotend: cómo se forma y qué hacer — https://www.emisha.com.mx/blog/bola-de-filamento-en-el-hotend/
+- Creality K2 Pro con CFS: el filamento se atora en los cambios de color (humedad y cortador) — https://www.emisha.com.mx/blog/creality-k2-pro-cfs-humedad-cortador-atorado/
+- Creality SparkX i7 con un blob de filamento en el cabezal: cable del termistor y calefactor dañados — https://www.emisha.com.mx/blog/creality-sparkx-i7-blob-de-filamento-termistor/
 - Elegoo Saturn 16K: se rompió la FEP, se regó la resina y después de abrirla ya no pasa la autocomprobación — https://www.emisha.com.mx/blog/elegoo-saturn-16k-resina-derramada-fep-rota/
 - Humedad en el AMS: así se ve una placa corroída por dentro — https://www.emisha.com.mx/blog/humedad-en-el-ams-corrosion-en-la-placa/
 - Anycubic Kobra 3 con el eje X que rechina y arrastra: baleros y lubricación — https://www.emisha.com.mx/blog/kobra-3-eje-x-rechina-baleros/
 - Anycubic Kobra X con error 11851 al descargar filamento: hotend tapado y filamento atorado — https://www.emisha.com.mx/blog/kobra-x-error-11851-hotend-tapado/
 - «El extrusor no extruye, pero no está tapado»: el sensor de filamento en dos A1 y una P1S — https://www.emisha.com.mx/blog/no-extruye-pero-no-esta-tapado-sensor-de-filamento/
 - Mi P1S no reconoce el AMS: cuando la falla está en la impresora — https://www.emisha.com.mx/blog/p1s-no-reconoce-el-ams-placa-mc/
+- P1S que imprime bien al principio y a cierta altura se tapa: capas sueltas y huecos — https://www.emisha.com.mx/blog/p1s-se-tapa-a-media-impresion-capas-sueltas/
 - P2S con el extrusor saturado: limpieza en frío y restos del filamento anterior — https://www.emisha.com.mx/blog/p2s-extrusor-saturado-limpieza-en-frio/
 - Tu Bambu Lab P2S no extruye: lo que encontramos dentro del cabezal — https://www.emisha.com.mx/blog/p2s-no-extruye-sensor-de-filamento-y-cortador/
 - Bambu Lab X2D no detecta la boquilla derecha: el cable del sensor Eddy roto — https://www.emisha.com.mx/blog/x2d-no-detecta-la-boquilla-sensor-eddy/
