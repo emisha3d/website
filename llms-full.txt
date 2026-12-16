@@ -1552,6 +1552,7 @@ convertirlos, separar las capas y acomodar las piezas en la hoja. Ver 2.4.
 - Creality K2 Pro con CFS: el filamento se atora en los cambios de color (humedad y cortador) — https://www.emisha.com.mx/blog/creality-k2-pro-cfs-humedad-cortador-atorado/
 - Creality SparkX i7 con un blob de filamento en el cabezal: cable del termistor y calefactor dañados — https://www.emisha.com.mx/blog/creality-sparkx-i7-blob-de-filamento-termistor/
 - Elegoo Saturn 16K: se rompió la FEP, se regó la resina y después de abrirla ya no pasa la autocomprobación — https://www.emisha.com.mx/blog/elegoo-saturn-16k-resina-derramada-fep-rota/
+- Flashforge Adventurer 5M Pro con el extrusor atascado: filamento triturado dentro del engrane — https://www.emisha.com.mx/blog/flashforge-adventurer-5m-pro-extrusor-atascado-filamento-triturado/
 - Humedad en el AMS: así se ve una placa corroída por dentro — https://www.emisha.com.mx/blog/humedad-en-el-ams-corrosion-en-la-placa/
 - Anycubic Kobra 3 con el eje X que rechina y arrastra: baleros y lubricación — https://www.emisha.com.mx/blog/kobra-3-eje-x-rechina-baleros/
 - Anycubic Kobra X con error 11851 al descargar filamento: hotend tapado y filamento atorado — https://www.emisha.com.mx/blog/kobra-x-error-11851-hotend-tapado/
