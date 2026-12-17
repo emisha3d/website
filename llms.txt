@@ -20,7 +20,8 @@ Datos que se citan seguido:
 - Horario del taller: lunes a viernes de 11:00 a 18:00. Sábados y domingos cerrado.
 - Recepción de impresoras para reparación: lunes a viernes de 12:00 a 18:00, agendada en línea.
 - Reparación Bambu Lab (y otras marcas no listadas): diagnóstico $300 MXN; mano de obra $700 MXN, o $400 MXN si el diagnóstico ya se hizo en Emisha.
-- Reparación Creality y Anycubic: diagnóstico $400 MXN que se abona; $1,000 MXN en total sin refacciones ($400 de diagnóstico + $600 de reparación). El CFS o el ACE que llega con su impresora va en el mismo precio.
+- Reparación Creality, Anycubic y Elegoo (Centauri Carbon, Canvas): diagnóstico $400 MXN que se abona; $1,000 MXN en total sin refacciones ($400 de diagnóstico + $600 de reparación). El CFS, el ACE o el Canvas que llega con su impresora va en el mismo precio.
+- Tiempo de entrega de la reparación: Flexible 7 a 10 días hábiles sin cargo extra; Normal 3 a 5 días hábiles +$200 MXN; Urgente 2 días hábiles +$500 MXN, por impresora y solo si se repara. Cuenta desde que el cliente autoriza y la refacción está en el taller.
 - Elegoo OrangeStorm Giga: solo a domicilio en CDMX, visita $4,000 MXN con diagnóstico y hasta 2 horas de trabajo; hora adicional $1,100 MXN; se aparta con un anticipo de $2,000 MXN que se descuenta de la visita.
 - Mantenimiento preventivo: Bambu Lab $700 MXN por impresora (AMS $300 más); Creality $1,000 MXN con el CFS incluido; Anycubic $1,000 MXN con el ACE incluido. Sin diagnóstico aparte y con garantía de 90 días.
 - Precios de reparación y mantenimiento con IVA incluido. Las refacciones se cotizan aparte y se autorizan antes de instalarlas.

@@ -123,6 +123,14 @@ Creality, Anycubic y Elegoo:
 Otros modelos o marcas: se agendan en el mismo calendario con la opción «Otro
 modelo o marca» y llevan los precios de Bambu Lab de arriba.
 
+Tiempo de entrega de la reparación (lo elige el cliente al agendar, por impresora;
+el cargo solo se cobra si se repara):
+- Flexible: 7 a 10 días hábiles, sin cargo extra.
+- Normal: 3 a 5 días hábiles, +$200 MXN.
+- Urgente: 2 días hábiles, +$500 MXN (un lugar por día).
+- El tiempo cuenta desde que el cliente autoriza la cotización y la refacción
+  está en el taller.
+
 Elegoo OrangeStorm Giga — SOLO a domicilio:
 Página y solicitud: https://www.emisha.com.mx/reparacion/elegoo-orangestorm-giga/
 - Es la única impresora que se atiende a domicilio (no cabe en una cita de
