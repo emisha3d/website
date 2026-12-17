@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo va tu impresora en el taller: los 6 pasos de una reparación | Emisha</title>
+<meta name="description" content="El camino de tu impresora en el taller de Emisha, paso a paso: la recibimos, diagnóstico, cotización, reparación, lista y entregada o enviada. Qué hacemos en cada paso, cuánto tarda y qué correo te llega.">
+<link rel="canonical" href="https://www.emisha.com.mx/reparacion/como-funciona/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emisha">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Así va tu impresora en el taller — Emisha">
+<meta property="og:description" content="Los 6 pasos de una reparación en Emisha, dibujados: qué hacemos en cada uno, cuánto tarda y qué correo te llega.">
+<meta property="og:url" content="https://www.emisha.com.mx/reparacion/como-funciona/">
+<meta property="og:image" content="https://www.emisha.com.mx/assets/img/blog/p1s-no-reconoce-el-ams-placa-mc/benchy-4-colores.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/emisha-logo-512.png">
+<link rel="preload" href="../../assets/fonts/mano/patrick-hand-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/styles.css?v=3c9bdf71">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "@id": "https://www.emisha.com.mx/reparacion/como-funciona/#pasos",
+      "name": "Cómo es una reparación de impresora 3D en el taller de Emisha",
+      "description": "Los 6 pasos por los que pasa tu impresora en el taller de Emisha, en Benito Juárez, CDMX.",
+      "inLanguage": "es-MX",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "La recibimos", "text": "Revisamos que llegue completa, le tomamos fotos y anotamos su número de serie. Queda en fila para el diagnóstico." },
+        { "@type": "HowToStep", "position": 2, "name": "Diagnóstico", "text": "Reproducimos la falla y medimos hasta encontrar la causa. De 12 a 36 horas hábiles desde que la recibimos." },
+        { "@type": "HowToStep", "position": 3, "name": "Cotización enviada", "text": "Te mandamos lo que encontramos, con fotos y el costo exacto. No tocamos nada hasta que autorices. Si no autorizas, solo pagas el diagnóstico." },
+        { "@type": "HowToStep", "position": 4, "name": "Reparación", "text": "Cambiamos las piezas, ajustamos y calibramos. El tiempo depende de la entrega que escogiste y cuenta desde que autorizas y la refacción está en el taller." },
+        { "@type": "HowToStep", "position": 5, "name": "Lista", "text": "Te avisamos con fotos de cómo quedó y el total a pagar. Nos dices qué día pasas." },
+        { "@type": "HowToStep", "position": 6, "name": "Entregada o enviada", "text": "La recoges en el taller o te la regresamos por paquetería. La reparación lleva 90 días de garantía." }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.emisha.com.mx/" },
+        { "@type": "ListItem", "position": 2, "name": "Agendar reparación", "item": "https://www.emisha.com.mx/reparacion/" },
+        { "@type": "ListItem", "position": 3, "name": "Cómo va tu impresora", "item": "https://www.emisha.com.mx/reparacion/como-funciona/" }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  @font-face {
+    font-family: 'Patrick Hand';
+    src: url(/assets/fonts/mano/patrick-hand-latin.woff2) format('woff2');
+    font-weight: 400; font-style: normal; font-display: swap;
+  }
+  .cf { --papel: #fffdf7; --lapiz: #2b2b33; --naranja: #f08a24; --azul: #2f7de1; --verde: #2fa46a; --amarillo: #f5c400; --rojo: #e5484d; }
+  .mano { font-family: 'Patrick Hand', 'Comic Sans MS', 'Chalkboard SE', cursive; font-weight: 400; letter-spacing: .01em; }
+
+  .cf-hero { background: var(--papel); border-bottom: 1px solid var(--border-soft);
+    background-image: radial-gradient(rgba(47,125,225,.10) 1.2px, transparent 1.3px); background-size: 22px 22px; }
+  .cf-hero h1 { font-family: 'Patrick Hand', cursive; font-weight: 400; font-size: clamp(2.3rem, 5.6vw, 3.6rem); line-height: 1.05; margin-bottom: 14px; }
+  .cf-hero h1 .subraya { background: linear-gradient(transparent 62%, rgba(245,196,0,.55) 62%, rgba(245,196,0,.55) 90%, transparent 90%); padding: 0 4px; }
+  .cf-hero .lede { max-width: 60ch; }
+
+  /* ------- el mapa de arriba ------- */
+  .mapa { position: relative; margin-top: 34px; }
+  .mapa__camino { position: absolute; inset: 22px 4% auto 4%; width: 92%; height: 70px; pointer-events: none; }
+  .mapa ol { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; position: relative; }
+  .mapa li a { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; color: var(--ink); text-decoration: none; }
+  .mapa .bola { width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50% 46% 52% 48%;
+    border: 3px solid var(--lapiz); background: #fff; font-family: 'Patrick Hand', cursive; font-size: 1.7rem; line-height: 1;
+    box-shadow: 3px 3px 0 var(--c, var(--naranja)); transition: transform .15s; }
+  .mapa li:nth-child(odd) .bola { transform: rotate(-4deg); }
+  .mapa li:nth-child(even) .bola { transform: rotate(5deg); }
+  .mapa li a:hover .bola { transform: scale(1.08) rotate(0); }
+  .mapa .etq { font-family: 'Patrick Hand', cursive; font-size: 1.18rem; line-height: 1.1; }
+  .mapa li.aqui .bola { background: var(--amarillo); }
+  @media (max-width: 720px) {
+    .mapa ol { grid-template-columns: repeat(3, 1fr); row-gap: 20px; }
+    .mapa__camino { display: none; }
+  }
+
+  /* ------- los pasos ------- */
+  .pasos { display: grid; gap: 0; }
+  .paso { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(22px, 4vw, 56px); align-items: center; scroll-margin-top: 90px; }
+  .paso:nth-child(4n+3) { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+  .paso:nth-child(4n+3) .dibujo { order: 2; }
+  .dibujo { position: relative; background: var(--papel); border: 1px solid #ece6d6; border-radius: 6px; padding: 14px;
+    box-shadow: 0 1px 0 #e9e2cf, 0 10px 24px -14px rgba(40,30,10,.35); transform: rotate(-1.4deg); }
+  .paso:nth-child(4n+3) .dibujo { transform: rotate(1.3deg); }
+  .dibujo::before { content: ""; position: absolute; top: -12px; left: 50%; width: 92px; height: 24px; margin-left: -46px;
+    background: rgba(245,196,0,.45); transform: rotate(-3deg); border-radius: 2px; }
+  .dibujo svg { display: block; width: 100%; height: auto; }
+  .paso__num { display: inline-grid; place-items: center; width: 46px; height: 46px; border-radius: 48% 52% 50% 46%; border: 3px solid var(--lapiz);
+    font-family: 'Patrick Hand', cursive; font-size: 1.5rem; background: #fff; box-shadow: 3px 3px 0 var(--c, var(--naranja)); margin-right: 12px; vertical-align: middle; }
+  .paso h2 { font-family: 'Patrick Hand', cursive; font-weight: 400; font-size: clamp(1.9rem, 3.6vw, 2.5rem); line-height: 1.1; margin: 0 0 12px; display: flex; align-items: center; }
+  .correo { display: inline-flex; align-items: center; max-width: 100%; line-height: 1.35; border-radius: 14px; gap: 8px; font-size: .86rem; color: var(--muted); background: var(--tile); border-radius: 999px; padding: 5px 12px; margin-bottom: 14px; }
+  .correo b { color: var(--ink); font-weight: 600; }
+  .correo svg { width: 16px; height: 16px; flex: none; }
+  .paso ul { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 8px; }
+  .paso ul li { position: relative; padding-left: 26px; }
+  .paso ul li::before { content: ""; position: absolute; left: 3px; top: .55em; width: 11px; height: 11px; border-radius: 50% 40% 55% 45%;
+    background: var(--c, var(--naranja)); opacity: .85; }
+  .tarda { display: flex; gap: 10px; align-items: flex-start; border: 2px dashed #d9d2bf; border-radius: 12px; padding: 10px 14px; font-size: .95rem; background: #fff; }
+  .tarda .mano { font-size: 1.15rem; color: var(--lapiz); white-space: nowrap; }
+  .aqui-tag { display: none; margin-left: 12px; font-family: 'Patrick Hand', cursive; font-size: 1.05rem; background: var(--amarillo); color: var(--ink);
+    border-radius: 999px; padding: 2px 12px; transform: rotate(-3deg); }
+  .paso.aqui .aqui-tag { display: inline-block; }
+  .flecha { display: block; width: 120px; height: 70px; margin: 6px auto; }
+  .flecha.der { transform: scaleX(-1); }
+  @media (max-width: 820px) {
+    .paso, .paso:nth-child(4n+3) { grid-template-columns: minmax(0, 1fr); }
+    .paso:nth-child(4n+3) .dibujo { order: 0; }
+    .dibujo { max-width: 460px; }
+  }
+
+  /* ------- caso real ------- */
+  .caso { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(22px, 4vw, 48px); align-items: center;
+    background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: clamp(18px, 3vw, 32px); }
+  .caso .polaroid { background: #fff; padding: 12px 12px 44px; box-shadow: 0 12px 28px -14px rgba(0,0,0,.4); transform: rotate(-2.2deg); position: relative; border: 1px solid #eee; }
+  .caso .polaroid img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+  .caso .polaroid span { position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; font-family: 'Patrick Hand', cursive; font-size: 1.25rem; }
+  .caso h2 { font-family: 'Patrick Hand', cursive; font-weight: 400; font-size: clamp(1.9rem, 3.6vw, 2.4rem); line-height: 1.1; margin-bottom: 12px; }
+  .caso ol { padding-left: 1.2em; margin: 0 0 18px; display: grid; gap: 6px; }
+  @media (max-width: 820px) { .caso { grid-template-columns: minmax(0, 1fr); } .caso .polaroid { max-width: 420px; } }
+</style>
+<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname||/(^|\.)(emisha\.com\.mx|workers\.dev|mercadopago\.com(\.mx)?|mpago\.la)$/.test(r))r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../" aria-label="Emisha — inicio">
+      <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:34px;width:auto">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-productos">Productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-productos">
+          <a href="../../liquid-ultra/">Liquid Ultra</a>
+          <a href="../../filamentos/">Filamentos</a>
+          <a href="../../hotends/">Hotends</a>
+          <a href="../../placas/">Placas</a>
+          <a href="../../bambulab/">Bambu Lab</a>
+          <a href="../../refacciones/">Refacciones pieza por pieza</a>
+        </div>
+      </div>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn is-current" aria-expanded="false" aria-haspopup="true" aria-controls="nav-servicios">Servicios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-servicios">
+          <a href="../../servicios/">Servicios y reparación</a>
+          <a href="../../reparacion/mantenimiento-preventivo/">Mantenimiento preventivo</a>
+          <a href="../../impresion-3d-cdmx/">Impresión 3D en CDMX</a>
+          <a href="../../renta/">Renta de impresoras</a>
+          <a href="../../cotizador/">Cotizar pieza</a>
+          <a href="../../servicios/cotizador-laser/">Cotizar corte láser</a>
+        </div>
+      </div>
+      <a href="../../reparacion/" aria-current="page">Agendar reparación</a>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-herramientas">Herramientas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-herramientas">
+          <a href="../../cortador/">Cortador</a>
+          <a href="../../calculadora/">Calculadora</a>
+          <a href="../../me-alcanza-un-kilo/">¿Me alcanza un kilo?</a>
+          <a href="../../reparacion/codigos/">Códigos de error</a>
+          <a href="../../reparacion/mantenimiento-preventivo/que-le-toca/">¿Qué mantenimiento le toca?</a>
+          <a href="../../que-impresora-comprar/">¿Qué impresora comprar?</a>
+          <a href="../../regalos-personalizados/">Regalos personalizados</a>
+        </div>
+      </div>
+      <a href="../../blog/">Blog</a>
+      <a href="../../contacto/">Contacto</a>
+    </nav>
+  </div>
+</header>
+<!-- Crayón: un filtro que tiembla el trazo y rellenos rayados, como coloreado a mano. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="tiembla" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="r"/>
+      <feDisplacementMap in="SourceGraphic" in2="r" scale="3.2"/>
+    </filter>
+    <pattern id="c-nar" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="7" height="7" fill="#f08a24" opacity=".28"/><line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#f08a24" stroke-width="2.6" opacity=".8"/></pattern>
+    <pattern id="c-azu" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="7" height="7" fill="#2f7de1" opacity=".2"/><line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#2f7de1" stroke-width="2.4" opacity=".7"/></pattern>
+    <pattern id="c-ver" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="7" height="7" fill="#2fa46a" opacity=".22"/><line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#2fa46a" stroke-width="2.6" opacity=".8"/></pattern>
+    <pattern id="c-ama" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="7" height="7" fill="#f5c400" opacity=".3"/><line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#f5c400" stroke-width="2.8" opacity=".9"/></pattern>
+    <pattern id="c-roj" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="7" height="7" fill="#e5484d" opacity=".22"/><line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#e5484d" stroke-width="2.6" opacity=".8"/></pattern>
+    <pattern id="c-gri" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="7" height="7" fill="#8a8f99" opacity=".16"/><line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#8a8f99" stroke-width="2.2" opacity=".55"/></pattern>
+    <pattern id="c-cie" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="7" height="7" fill="#9cc8ff" opacity=".2"/><line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#9cc8ff" stroke-width="2" opacity=".55"/></pattern>
+    <path id="estrella" d="M10 0 L12.9 6.9 L20 7.6 L14.6 12.3 L16.2 19.5 L10 15.7 L3.8 19.5 L5.4 12.3 L0 7.6 L7.1 6.9 Z"/>
+    <path id="corazon" d="M0 5 C0 -1 8 -1 8 5 C8 -1 16 -1 16 5 C16 11 8 15 8 19 C8 15 0 11 0 5Z"/>
+  </defs>
+</svg>
+
+<main id="main" class="cf">
+
+  <!-- =============================================================== HERO -->
+  <section class="section cf-hero">
+    <div class="wrap">
+      <span class="eyebrow eyebrow--accent">Reparación en el taller</span>
+      <h1>Así va tu impresora <span class="subraya">en el taller</span></h1>
+      <p class="lede">Son 6 pasos. En cada uno te llega un correo, así que si hoy no te ha llegado nada nuevo,
+        tu impresora sigue en el paso de antes, esperando su turno. Aquí está lo que hacemos en cada paso
+        y cuánto tarda.</p>
+
+      <nav class="mapa" aria-label="Los 6 pasos">
+        <svg class="mapa__camino" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M20 10 C 120 70, 180 -20, 290 30 S 470 70, 560 25 S 760 -10, 840 35 S 960 40, 985 12" fill="none" stroke="#d6c9a8" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14" filter="url(#tiembla)"/>
+        </svg>
+        <ol>
+          <li data-paso="1"><a href="#paso-1"><span class="bola" style="--c:var(--naranja)">1</span><span class="etq">La recibimos</span></a></li>
+          <li data-paso="2"><a href="#paso-2"><span class="bola" style="--c:var(--azul)">2</span><span class="etq">Diagnóstico</span></a></li>
+          <li data-paso="3"><a href="#paso-3"><span class="bola" style="--c:var(--amarillo)">3</span><span class="etq">Cotización enviada</span></a></li>
+          <li data-paso="4"><a href="#paso-4"><span class="bola" style="--c:var(--rojo)">4</span><span class="etq">Reparación</span></a></li>
+          <li data-paso="5"><a href="#paso-5"><span class="bola" style="--c:var(--verde)">5</span><span class="etq">Lista</span></a></li>
+          <li data-paso="6"><a href="#paso-6"><span class="bola" style="--c:var(--naranja)">6</span><span class="etq">Entregada o enviada</span></a></li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ============================================================= PASOS -->
+  <section class="section">
+    <div class="wrap" style="max-width:1040px">
+      <div class="pasos">
+
+        <!-- 1 · La recibimos -->
+        <article class="paso" id="paso-1" data-paso="1" style="--c:var(--naranja)">
+          <div class="dibujo">
+            <svg viewBox="0 0 240 180" role="img" aria-label="Dibujo: una persona llega al taller cargando su impresora">
+              <g filter="url(#tiembla)" stroke="#2b2b33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <circle cx="30" cy="30" r="13" fill="url(#c-ama)"/>
+                <path d="M30 8v-5M30 52v5M8 30H3M52 30h5M14 14l-4-4M46 46l4 4M46 14l4-4M14 46l-4 4" stroke="#f5c400"/>
+                <path d="M142 66 L190 30 L238 66" fill="url(#c-roj)"/>
+                <rect x="150" y="64" width="80" height="96" fill="url(#c-ama)"/>
+                <rect x="157" y="74" width="66" height="22" fill="#fff"/>
+                <rect x="181" y="114" width="26" height="46" fill="url(#c-nar)"/>
+                <circle cx="201" cy="138" r="1.6" fill="#2b2b33"/>
+                <circle cx="60" cy="64" r="12" fill="#fff"/>
+                <path d="M55 62v1M65 62v1M54 68 Q60 73 66 68"/>
+                <path d="M60 76 V120 M60 120 L47 157 M60 120 L73 157"/>
+                <path d="M60 86 L78 98 M60 92 L78 116"/>
+                <rect x="76" y="84" width="54" height="48" rx="3" fill="url(#c-gri)"/>
+                <rect x="84" y="92" width="38" height="28" fill="#fff"/>
+                <path d="M96 98 h14 v7 h-14z" fill="url(#c-roj)"/>
+                <circle cx="103" cy="78" r="7" fill="url(#c-nar)"/>
+                <path d="M136 40 l4 -9 M144 46 l9 -5 M138 54 l9 2" stroke="#f08a24"/>
+                <path d="M6 162 Q120 154 236 163"/>
+              </g>
+              <text x="190" y="91" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="16" fill="#2b2b33">TALLER</text>
+            </svg>
+          </div>
+          <div>
+            <h2><span class="paso__num">1</span>La recibimos <span class="aqui-tag">Tu impresora está aquí</span></h2>
+            <span class="correo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Te llega: <b>«Recibimos tu impresora»</b></span></span>
+            <ul>
+              <li>Revisamos que llegue completa, le tomamos fotos y anotamos su número de serie.</li>
+              <li>Si la traes tú, firmas la hoja de recepción y te queda tu comprobante.</li>
+              <li>Luego se forma en la fila del diagnóstico. Es normal que pasen unas horas sin correos: cada impresora espera su turno.</li>
+            </ul>
+            <div class="tarda"><span class="mano">Tú:</span><span>nada por ahora. Refacciones y cualquier costo extra, nunca sin tu autorización.</span></div>
+          </div>
+        </article>
+
+        <svg class="flecha" viewBox="0 0 120 70" aria-hidden="true"><g filter="url(#tiembla)" fill="none" stroke="#c9bb95" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="3 9"><path d="M30 4 C 10 40, 90 30, 80 64"/></g><path d="M70 56 L80 66 L88 54" fill="none" stroke="#c9bb95" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+        <!-- 2 · Diagnóstico -->
+        <article class="paso" id="paso-2" data-paso="2" style="--c:var(--azul)">
+          <div class="dibujo">
+            <svg viewBox="0 0 240 180" role="img" aria-label="Dibujo: una lupa gigante revisa la impresora sobre la mesa de trabajo">
+              <g filter="url(#tiembla)" stroke="#2b2b33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <path d="M14 140 H226 M30 140 V172 M210 140 V172"/>
+                <rect x="34" y="66" width="84" height="74" rx="3" fill="url(#c-gri)"/>
+                <rect x="44" y="76" width="64" height="48" fill="#fff"/>
+                <path d="M44 88 H108"/>
+                <rect x="68" y="82" width="16" height="11" fill="url(#c-roj)"/>
+                <path d="M76 93 v5"/>
+                <circle cx="76" cy="58" r="8" fill="url(#c-azu)"/>
+                <path d="M172 104 L210 140" stroke-width="10" stroke="#9a5b2a"/>
+                <circle cx="152" cy="84" r="31" fill="url(#c-cie)" stroke-width="5"/>
+                <path d="M137 84 Q152 70 167 84 Q152 98 137 84Z" fill="#fff"/>
+                <circle cx="152" cy="84" r="5" fill="#2b2b33"/>
+                <path d="M134 66 Q140 60 148 59" stroke="#fff" stroke-width="4"/>
+                <path d="M200 30 c0 -10 14 -10 14 0 c0 7 -7 7 -7 13 M207 51 v1" stroke="#2f7de1"/>
+                <path d="M16 34 c0 -8 11 -8 11 0 c0 6 -5 6 -5 10 M22 51 v1" stroke="#f08a24"/>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <h2><span class="paso__num">2</span>Diagnóstico <span class="aqui-tag">Tu impresora está aquí</span></h2>
+            <span class="correo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Te llega: <b>«Ya estamos revisando tu impresora»</b></span></span>
+            <ul>
+              <li>La subimos a la mesa de trabajo y hacemos que la falla vuelva a pasar.</li>
+              <li>Medimos y probamos pieza por pieza hasta encontrar la causa, no solo el síntoma.</li>
+              <li>Si es algo que se arregla ahí mismo, la dejamos reparada de una vez.</li>
+            </ul>
+            <div class="tarda"><span class="mano">Tarda:</span><span>de 12 a 36 horas hábiles desde que la recibimos. Contamos de lunes a viernes.</span></div>
+          </div>
+        </article>
+
+        <svg class="flecha der" viewBox="0 0 120 70" aria-hidden="true"><g filter="url(#tiembla)" fill="none" stroke="#c9bb95" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="3 9"><path d="M30 4 C 10 40, 90 30, 80 64"/></g><path d="M70 56 L80 66 L88 54" fill="none" stroke="#c9bb95" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+        <!-- 3 · Cotización enviada -->
+        <article class="paso" id="paso-3" data-paso="3" style="--c:var(--amarillo)">
+          <div class="dibujo">
+            <svg viewBox="0 0 240 180" role="img" aria-label="Dibujo: un sobre con la cotización y un celular con los botones de sí y no">
+              <g filter="url(#tiembla)" stroke="#2b2b33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <rect x="32" y="28" width="78" height="66" fill="#fff"/>
+                <path d="M44 42 H96 M44 52 H84"/>
+                <rect x="18" y="74" width="106" height="66" fill="url(#c-ama)"/>
+                <path d="M18 74 L71 112 L124 74"/>
+                <path d="M128 96 C 138 70, 150 70, 156 82" stroke="#c9bb95" stroke-dasharray="3 8"/>
+                <rect x="156" y="28" width="64" height="124" rx="11" fill="url(#c-azu)"/>
+                <rect x="164" y="42" width="48" height="90" rx="3" fill="#fff"/>
+                <path d="M171 52 H205 M171 61 H196 M171 70 H201"/>
+                <circle cx="177" cy="110" r="11" fill="url(#c-ver)"/>
+                <path d="M171 110 l4 5 l8 -10" stroke="#1d7a4b"/>
+                <circle cx="200" cy="110" r="11" fill="url(#c-roj)"/>
+                <path d="M195 105 l10 10 M205 105 l-10 10" stroke="#b42318"/>
+                <path d="M182 144 h12"/>
+              </g>
+              <text x="71" y="76" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="22" fill="#2fa46a">$</text>
+            </svg>
+          </div>
+          <div>
+            <h2><span class="paso__num">3</span>Cotización enviada <span class="aqui-tag">Tu impresora está aquí</span></h2>
+            <span class="correo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Te llega: <b>«Tu cotización»</b></span></span>
+            <ul>
+              <li>Te mandamos lo que encontramos, con fotos, y el costo exacto: mano de obra y refacciones, renglón por renglón.</li>
+              <li>Respondes con un botón: <b>Autorizar</b> o <b>No autorizar</b>. No tocamos nada hasta que respondas.</li>
+              <li>Si no autorizas, solo pagas el diagnóstico y te la regresamos tal como llegó.</li>
+              <li>Si hay que pedir una refacción, te decimos cuánto tarda antes de que autorices.</li>
+            </ul>
+            <div class="tarda"><span class="mano">Tú:</span><span>revisas y respondes. Mientras más rápido, más rápido sigue.</span></div>
+          </div>
+        </article>
+
+        <svg class="flecha" viewBox="0 0 120 70" aria-hidden="true"><g filter="url(#tiembla)" fill="none" stroke="#c9bb95" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="3 9"><path d="M30 4 C 10 40, 90 30, 80 64"/></g><path d="M70 56 L80 66 L88 54" fill="none" stroke="#c9bb95" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+        <!-- 4 · Reparación -->
+        <article class="paso" id="paso-4" data-paso="4" style="--c:var(--rojo)">
+          <div class="dibujo">
+            <svg viewBox="0 0 240 180" role="img" aria-label="Dibujo: la impresora abierta con llave, desarmador y engranes">
+              <g filter="url(#tiembla)" stroke="#2b2b33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <path d="M10 160 H150"/>
+                <rect x="24" y="70" width="88" height="88" rx="3" fill="url(#c-gri)"/>
+                <rect x="34" y="80" width="68" height="56" fill="#fff"/>
+                <path d="M34 94 H102"/>
+                <rect x="58" y="88" width="18" height="12" fill="url(#c-roj)"/>
+                <path d="M112 70 L142 80 L142 166 L112 158" fill="url(#c-cie)"/>
+                <path d="M178 40 L222 104" stroke-width="10" stroke="#8a8f99"/>
+                <path d="M170 30 a11 11 0 1 0 16 12 l-6 -2 l-2 -6z" fill="#fff"/>
+                <path d="M226 46 L184 106" stroke-width="4"/>
+                <rect x="216" y="30" width="14" height="26" rx="5" transform="rotate(36 223 43)" fill="url(#c-nar)"/>
+                <circle cx="196" cy="140" r="16" stroke-width="8" stroke-dasharray="5 5" stroke="#2b2b33"/>
+                <circle cx="196" cy="140" r="12" fill="url(#c-ama)"/>
+                <circle cx="196" cy="140" r="4" fill="#fff"/>
+                <circle cx="160" cy="130" r="9" stroke-width="6" stroke-dasharray="4 4"/>
+                <circle cx="160" cy="130" r="6" fill="url(#c-azu)"/>
+                <path d="M120 40 l-6 -10 M132 36 l2 -12 M108 50 l-10 -4" stroke="#f08a24"/>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <h2><span class="paso__num">4</span>Reparación <span class="aqui-tag">Tu impresora está aquí</span></h2>
+            <span class="correo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Te llega: <b>«Manos a la obra»</b>, con el total autorizado</span></span>
+            <ul>
+              <li>Cambiamos las piezas que autorizaste, ajustamos y calibramos.</li>
+              <li>Si la refacción hay que pedirla, la reparación arranca en cuanto llega al taller.</li>
+            </ul>
+            <div class="tarda"><span class="mano">Tarda:</span><span>según la entrega que escogiste al agendar. <b>Flexible</b> 7 a 10 días hábiles, <b>Normal</b> 3 a 5, <b>Urgente</b> 48 horas hábiles. Cuenta desde que autorizas y la refacción está en el taller.</span></div>
+          </div>
+        </article>
+
+        <svg class="flecha der" viewBox="0 0 120 70" aria-hidden="true"><g filter="url(#tiembla)" fill="none" stroke="#c9bb95" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="3 9"><path d="M30 4 C 10 40, 90 30, 80 64"/></g><path d="M70 56 L80 66 L88 54" fill="none" stroke="#c9bb95" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+        <!-- 5 · Lista -->
+        <article class="paso" id="paso-5" data-paso="5" style="--c:var(--verde)">
+          <div class="dibujo">
+            <svg viewBox="0 0 240 180" role="img" aria-label="Dibujo: la impresora feliz con un barquito impreso y estrellas alrededor">
+              <g filter="url(#tiembla)" stroke-linecap="round" fill="none">
+                <path d="M46 84 A74 58 0 0 1 194 84" stroke="#e5484d" stroke-width="7" opacity=".75"/>
+                <path d="M56 86 A64 48 0 0 1 184 86" stroke="#f5c400" stroke-width="7" opacity=".85"/>
+                <path d="M66 88 A54 38 0 0 1 174 88" stroke="#2f7de1" stroke-width="7" opacity=".7"/>
+              </g>
+              <g filter="url(#tiembla)" stroke="#2b2b33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <rect x="70" y="62" width="100" height="98" rx="4" fill="url(#c-ver)"/>
+                <rect x="82" y="72" width="76" height="56" fill="#fff"/>
+                <path d="M100 112 L140 112 L133 122 L107 122 Z" fill="url(#c-nar)"/>
+                <rect x="112" y="99" width="16" height="13" fill="url(#c-nar)"/>
+                <rect x="120" y="92" width="5" height="7"/>
+                <path d="M88 124 H152"/>
+                <circle cx="104" cy="140" r="2" fill="#2b2b33"/><circle cx="136" cy="140" r="2" fill="#2b2b33"/>
+                <path d="M110 144 Q120 152 130 144"/>
+                <path d="M60 162 H180"/>
+              </g>
+              <g filter="url(#tiembla)" stroke="#2b2b33" stroke-width="2.4" stroke-linejoin="round">
+                <use href="#estrella" transform="translate(22 28)" fill="url(#c-ama)"/>
+                <use href="#estrella" transform="translate(198 22) scale(.9)" fill="url(#c-ama)"/>
+                <use href="#estrella" transform="translate(200 118) scale(.75)" fill="url(#c-ama)"/>
+                <use href="#estrella" transform="translate(22 120) scale(.7)" fill="url(#c-ama)"/>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <h2><span class="paso__num">5</span>Lista <span class="aqui-tag">Tu impresora está aquí</span></h2>
+            <span class="correo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Te llega: <b>«Tu impresora ya está lista»</b></span></span>
+            <ul>
+              <li>Te mandamos fotos de cómo quedó y el total a pagar.</li>
+              <li>Con un botón nos dices qué día pasas, y te la dejamos lista en el mostrador para que no esperes.</li>
+            </ul>
+            <div class="tarda"><span class="mano">Tú:</span><span>escoges el día. No es obligatorio: si te queda de paso, cae cuando puedas dentro del horario.</span></div>
+          </div>
+        </article>
+
+        <svg class="flecha" viewBox="0 0 120 70" aria-hidden="true"><g filter="url(#tiembla)" fill="none" stroke="#c9bb95" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="3 9"><path d="M30 4 C 10 40, 90 30, 80 64"/></g><path d="M70 56 L80 66 L88 54" fill="none" stroke="#c9bb95" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+        <!-- 6 · Entregada o enviada -->
+        <article class="paso" id="paso-6" data-paso="6" style="--c:var(--naranja)">
+          <div class="dibujo">
+            <svg viewBox="0 0 240 180" role="img" aria-label="Dibujo: una persona abraza su impresora y un camión de paquetería se la lleva a otra">
+              <g filter="url(#tiembla)" stroke="#2b2b33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <circle cx="58" cy="62" r="12" fill="#fff"/>
+                <path d="M53 61 q2 -2 4 0 M59 61 q2 -2 4 0 M53 66 Q58 71 63 66"/>
+                <path d="M58 74 V86 M58 130 L46 160 M70 130 L76 160"/>
+                <rect x="32" y="84" width="54" height="48" rx="3" fill="url(#c-gri)"/>
+                <rect x="40" y="92" width="38" height="26" fill="#fff"/>
+                <path d="M30 98 C 22 112, 40 120, 46 112 M88 98 C 96 112, 78 120, 72 112"/>
+                <path d="M6 162 H234"/>
+                <rect x="126" y="92" width="62" height="46" fill="url(#c-nar)"/>
+                <path d="M188 106 H210 L226 122 V138 H188 Z" fill="url(#c-azu)"/>
+                <path d="M194 110 H208 L218 120 H194 Z" fill="#fff"/>
+                <circle cx="146" cy="142" r="9" fill="#2b2b33"/>
+                <circle cx="206" cy="142" r="9" fill="#2b2b33"/>
+                <rect x="144" y="104" width="24" height="20" fill="#fff"/>
+                <path d="M144 114 H168 M156 104 V124" stroke="#9a5b2a"/>
+                <path d="M100 104 H118 M106 118 H120 M98 130 H114" stroke="#c9bb95"/>
+              </g>
+              <g filter="url(#tiembla)" stroke="#2b2b33" stroke-width="2.2" stroke-linejoin="round">
+                <use href="#corazon" transform="translate(84 34)" fill="url(#c-roj)"/>
+                <use href="#corazon" transform="translate(20 30) scale(.75)" fill="url(#c-roj)"/>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <h2><span class="paso__num">6</span>Entregada o enviada <span class="aqui-tag">Tu impresora está aquí</span></h2>
+            <ul>
+              <li><b>En el taller:</b> lunes a viernes de 11:00 a 18:00, en Av. División del Norte 1354, Piso 1, Letrán del Valle, Benito Juárez. Trae tu comprobante de recepción o una identificación. Hay valet parking.</li>
+              <li><b>Por paquetería:</b> si nos la mandaste, te la regresamos con guía. El envío de regreso se cotiza al final.</li>
+              <li>Si autorizaste la reparación, la mano de obra y las refacciones que pusimos llevan <b>90 días de garantía</b> sobre la falla reparada.</li>
+            </ul>
+            <div class="tarda"><span class="mano">Y luego:</span><span>¡a imprimir! Si vuelve la misma falla en esos 90 días, escríbenos.</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================= CASO REAL -->
+  <section class="section section--alt" id="ejemplo">
+    <div class="wrap" style="max-width:1040px">
+      <div class="caso">
+        <a class="polaroid" href="../../blog/p1s-no-reconoce-el-ams-placa-mc/">
+          <img src="../../assets/img/blog/p1s-no-reconoce-el-ams-placa-mc/benchy-4-colores.webp"
+               alt="Barquito impreso a cuatro colores por una Bambu Lab P1S después de su reparación en el taller de Emisha"
+               width="867" height="1156" loading="lazy">
+          <span>¡Así salió!</span>
+        </a>
+        <div>
+          <span class="eyebrow">Un caso real, de principio a fin</span>
+          <h2>Mira una impresora que ya pasó por los 6 pasos</h2>
+          <p class="muted" style="margin-bottom:12px">Una Bambu Lab P1S llegó porque ya no reconocía su AMS. Así le fue:</p>
+          <ol>
+            <li>Medimos el cable, el voltaje y las señales.</li>
+            <li>Probamos el AMS en otra impresora y cambiamos una cosa a la vez.</li>
+            <li>Encontramos al culpable: la placa MC de la impresora.</li>
+            <li>Salió imprimiendo un barquito a cuatro colores.</li>
+          </ol>
+          <div class="hero__cta" style="margin-top:0">
+            <a class="btn btn--accent" href="../../blog/p1s-no-reconoce-el-ams-placa-mc/">Ver el caso completo</a>
+            <a class="btn btn--ghost" href="../../blog/">Más casos del taller</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================== FAQ -->
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">Lo que más nos preguntan</span>
+        <h2>¿Cómo va mi impresora?</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>No me ha llegado ningún correo nuevo. ¿Está todo bien?</summary>
+          <div class="faq__body"><p>Sí. Cada paso manda su correo en cuanto empieza, así que sin correo nuevo tu impresora sigue en el paso de antes. Lo más común es que esté en la fila del diagnóstico, que tarda de 12 a 36 horas hábiles desde que la recibimos. Revisa también tu carpeta de spam.</p></div>
+        </details>
+        <details>
+          <summary>¿Dónde veo cómo va?</summary>
+          <div class="faq__body"><p>Cada correo trae el enlace a la página de tu orden: ahí ves el paso en que va, la cotización y las fotos.</p></div>
+        </details>
+        <details>
+          <summary>¿Me pueden cobrar algo sin avisarme?</summary>
+          <div class="faq__body"><p>No. Refacciones y cualquier costo extra, nunca sin tu autorización. Si no autorizas la cotización, solo pagas el diagnóstico.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================== CTA -->
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="eyebrow eyebrow--accent">¿Dudas con tu orden?</span>
+        <h2>Escríbenos con tu folio</h2>
+        <p>Lo encuentras en el asunto de cualquiera de nuestros correos. Te decimos en qué va.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent btn--lg" href="https://wa.me/525575639255?text=Hola%2C%20quiero%20saber%20c%C3%B3mo%20va%20mi%20impresora.%20Mi%20folio%20es%3A%20" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn--ghost btn--lg" href="../../reparacion/">Agendar otra reparación</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<script>
+  // ?paso=2 (desde los correos) marca «Tu impresora está aquí» en ese paso.
+  (function () {
+    var n = parseInt(new URLSearchParams(location.search).get('paso'), 10);
+    if (!(n >= 1 && n <= 6)) return;
+    document.querySelectorAll('[data-paso="' + n + '"]').forEach(function (el) { el.classList.add('aqui'); });
+    var p = document.getElementById('paso-' + n);
+    if (p && n > 1) setTimeout(function () { p.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 400);
+  })();
+</script>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:32px;width:auto">
+        <p>Impresión 3D, reparación de impresoras, filamento y refacciones.
+          Taller en Ciudad de México, envío a todo el país.</p>
+      </div>
+      <div>
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../../liquid-ultra/">Liquid Ultra</a></li>
+          <li><a href="../../filamentos/">Filamentos 1.75 mm</a></li>
+          <li><a href="../../hotends/">Hotends y boquillas</a></li>
+          <li><a href="../../placas/">Placas de impresión</a></li>
+          <li><a href="../../bambulab/">Refacciones Bambu Lab</a></li>
+          <li><a href="../../#tienda">Tienda</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reparación</h4>
+        <ul>
+          <li><a href="../../reparacion/bambu-lab-a1/">Reparación Bambu Lab A1</a></li>
+          <li><a href="../../reparacion/bambu-lab-a1-mini/">Reparación Bambu Lab A1 mini</a></li>
+          <li><a href="../../reparacion/bambu-lab-a2l/">Reparación Bambu Lab A2L</a></li>
+          <li><a href="../../reparacion/bambu-lab-p1p/">Reparación Bambu Lab P1P</a></li>
+          <li><a href="../../reparacion/bambu-lab-p1s/">Reparación Bambu Lab P1S</a></li>
+          <li><a href="../../reparacion/bambu-lab-p2s/">Reparación Bambu Lab P2S</a></li>
+          <li><a href="../../reparacion/bambu-lab-x1-carbon/">Reparación Bambu Lab X1 Carbon</a></li>
+          <li><a href="../../reparacion/bambu-lab-x1e/">Reparación Bambu Lab X1E</a></li>
+          <li><a href="../../reparacion/bambu-lab-x2d/">Reparación Bambu Lab X2D</a></li>
+          <li><a href="../../reparacion/bambu-lab-h2d/">Reparación Bambu Lab H2D</a></li>
+          <li><a href="../../reparacion/bambu-lab-h2d-pro/">Reparación Bambu Lab H2D Pro</a></li>
+          <li><a href="../../reparacion/bambu-lab-h2s/">Reparación Bambu Lab H2S</a></li>
+          <li><a href="../../reparacion/bambu-lab-h2c/">Reparación Bambu Lab H2C</a></li>
+          <li><a href="../../reparacion/bambu-lab-h3c/">Reparación Bambu Lab H3C</a></li>
+          <li><a href="../../reparacion/ams/">Reparación AMS</a></li>
+          <li><a href="../../reparacion/">Agendar reparación</a></li>
+          <li><a href="../../servicios/">Todos los servicios</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/525575639255" target="_blank" rel="noopener">WhatsApp +52 55 7563 9255</a></li>
+          <li><a href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Tienda MercadoLibre</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Emisha Design And Consulting S.A. de C.V. · RFC EDC140515CJ7</span>
+      <span class="footer-legal"><a href="../../terminos/">Términos y condiciones</a> · <a href="../../privacidad/">Aviso de privacidad</a> · <a href="../../devoluciones/">Devoluciones</a></span>
+      <span>Ciudad de México, México</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=7782446c" defer></script>
+</body>
+</html>
