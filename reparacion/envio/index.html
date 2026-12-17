@@ -128,6 +128,17 @@
 .cita-aviso--error{border-color:#e3b08a;background:#fdf3ea}
 .cita-aviso--ok{border-color:#c6ebd6;background:#e8f7ef}
 .cita-enviar{margin-top:24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+/* Condiciones + firma antes de pagar: al llegar la caja no se espera ninguna firma. */
+.envio-firma{margin-top:22px;border:1px solid var(--border);border-radius:var(--radius-lg);padding:18px 18px 14px;background:#fff}
+.envio-firma h3{font-size:1rem;margin:0 0 6px}
+.envio-firma > p{font-size:.9rem;margin:0 0 10px}
+.envio-cond{max-height:220px;overflow-y:auto;border:1px solid var(--border);border-radius:10px;padding:10px 12px 10px 30px;font-size:.82rem;line-height:1.45;margin:0 0 12px;background:var(--bg-soft,#fafafa)}
+.envio-cond li{margin-bottom:6px}
+.envio-acepta{display:flex;gap:8px;align-items:flex-start;font-size:.92rem;margin-bottom:10px;cursor:pointer}
+.envio-acepta input{margin-top:3px}
+.envio-pad canvas{display:block;width:100%;height:150px;border:1.5px dashed #98a2b3;border-radius:10px;background:#fff;touch-action:none;cursor:crosshair}
+.envio-pad__pie{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:4px;font-size:.8rem}
+.envio-pad__pie button{border:0;background:none;color:var(--brand,#2e6bd8);text-decoration:underline;font:inherit;cursor:pointer;padding:2px 0}
 .cita-enviar .muted{font-size:.85rem}
 .hp{position:absolute !important;left:-9999px !important;width:1px;height:1px;overflow:hidden}
 .cita-aside .card + .card{margin-top:16px}
@@ -467,6 +478,27 @@
                   <input id="e-referencia-detalle" name="referencia_detalle" maxlength="120" placeholder="¿Quién te recomendó? ¿Dónde nos viste?">
                 </div>
               </div>
+
+            <div class="envio-firma" data-envio-firma>
+              <h3>Condiciones del servicio y tu firma</h3>
+              <p class="muted">Firmas aquí y ya no hay que firmar nada cuando llegue tu caja: en cuanto la abrimos empezamos el diagnóstico. Te mandamos tu orden firmada por correo.</p>
+              <!-- Mismo texto que la hoja de recepción por paquetería (worker/reparaciones/orden.html). Si cambia uno, cambia el otro. -->
+              <ol class="envio-cond">
+                <li><b>Diagnóstico.</b> Cuesta $300 MXN y se cubre aunque el equipo resulte irreparable o decidas no autorizar la reparación.</li>
+                <li><b>Autorización.</b> Ninguna refacción ni trabajo adicional se realiza sin tu autorización previa por WhatsApp, correo o por escrito. Las refacciones se cotizan aparte y su tiempo de entrega depende del proveedor.</li>
+                <li><b>Respaldos y configuración.</b> El servicio puede requerir restablecer el equipo de fábrica, actualizar el firmware o recalibrarlo. Tú eres responsable de respaldar tus archivos y perfiles; Emisha no responde por la pérdida de datos, perfiles de impresión o configuraciones.</li>
+                <li><b>Garantía.</b> 90 días naturales desde la entrega (mínimo del art. 77 de la LFPC), sobre la falla reparada y las refacciones instaladas por Emisha. El tiempo que el equipo pase en el taller por garantía no cuenta en el plazo. Se pierde si el equipo fue abierto, modificado o intervenido por un tercero, o si presenta daño por golpe, humedad o variación eléctrica.</li>
+                <li><b>Fallas ocultas.</b> Un equipo puede presentar fallas adicionales no detectables a simple vista al recibirlo; de haberlas te avisamos antes de continuar. Emisha no se hace responsable por daños preexistentes ni por componentes que fallen por su desgaste previo durante la revisión.</li>
+                <li><b>Envío al taller.</b> El equipo viaja por paquetería por tu cuenta. Al abrir la caja documentamos con fotos cómo llegó cada impresora. Si trae daño del transporte, el reclamo es con la paquetería (con el seguro de la guía, si lo contrataste); Emisha no responde por daños ocurridos en el envío. <b>Regreso y resguardo.</b> Te avisamos por correo en cuanto el equipo está listo. Se regresa por paquetería a la dirección que nos indiques (la guía de regreso se cotiza y paga aparte) o lo recoges en el taller. Tienes 30 días naturales desde el aviso para pagarlo; después se cobra un resguardo de $30 MXN por día natural. A los 90 días naturales sin respuesta, Emisha lo pondrá a disposición de la autoridad correspondiente, sin perjuicio del resguardo acumulado.</li>
+                <li><b>Entrega.</b> Solo con el pago total cubierto. Si se regresa por paquetería, la guía de regreso con su rastreo es la constancia de entrega; si lo recoges en el taller, contra tu orden o identificación oficial.</li>
+                <li><b>Taller independiente.</b> Emisha no es centro de servicio autorizado del fabricante y el servicio puede afectar su garantía. Lo aceptas al firmar.</li>
+              </ol>
+              <label class="envio-acepta"><input type="checkbox" data-acepta-cond> <span>Leí las condiciones del servicio y las acepto.</span></label>
+              <div class="envio-pad">
+                <canvas data-pad aria-label="Firma con el dedo o el mouse"></canvas>
+                <div class="envio-pad__pie"><span class="muted">Firma con el dedo o el mouse.</span><button type="button" data-pad-borrar>Borrar firma</button></div>
+              </div>
+            </div>
             </div>
 
             <div class="cita-enviar">
@@ -682,6 +714,6 @@
 <script src="../../assets/js/main.js?v=7782446c" defer></script>
 <script src="../../assets/vendor/sentry-browser-11.12.0.min.js" defer></script>
 <script src="../../assets/js/sentry-web.js?v=28663bf7" defer></script>
-<script src="../../assets/js/reparacion-envio.js?v=2af7d5e2" defer></script>
+<script src="../../assets/js/reparacion-envio.js?v=4a4111d9" defer></script>
 </body>
 </html>

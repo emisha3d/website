@@ -676,7 +676,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Fuente de alimentación para serie X2D — $1,959 MXN · Compatible: X2D · SKU FAC220
 - Funda para impresora Ender 3/Ender 3 Pro/Ender 3 V2/Ender 5 Pro — $2,609 MXN · SKU 1002990026
 - Gomas anti-vibracion compatibles con P1P, P1S, X1C y X1E — $439 MXN · Compatible: P1P, P1S, X1C, X1E · SKU FAZ004-N
-- Gomas antivibracion compatible con H2D — $319 MXN · Compatible: H2D · SKU FAZ037
+- Gomas antivibracion compatible con H2D — $329 MXN · Compatible: H2D · SKU FAZ037
 - Guía de filamento para doble extrusor compatible con H2D — $289 MXN · Compatible: H2D · SKU FAE022
 - Herramienta de desbaste compatible con H2D — $299 MXN · Compatible: H2D · SKU SCA001
 - Hub de AMS para serie A1 — $729 MXN · Compatible: serie A1, AMS · SKU SA013
@@ -993,7 +993,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Tarjeta madre para AMS (V2) — $2,699 MXN · Compatible: AMS · SKU SAA024
 - Tarjeta MC compatible con P1P y P1S — $2,109 MXN · Compatible: P1P, P1S · SKU FAC007
 - Tarjeta MC para serie X2D — $2,829 MXN · Compatible: X2D · SKU DLB071
-- Tarjeta micro SD de 32 gb para A1, serie X1 y P1 — $469 MXN · Compatible: A1, serie P1, serie X1 · SKU FAZ015
+- Tarjeta micro SD de 32 gb para A1, serie X1 y P1 — $479 MXN · Compatible: A1, serie P1, serie X1 · SKU FAZ015
 - Tarjeta principal para Ender-3 Creality — $2,399 MXN · SKU 6001020007
 - Tarjeta principal para serie a2l — $2,689 MXN · SKU DLB078
 - Tarjeta TH para serie a2l — $1,019 MXN · SKU DLB074
@@ -1348,12 +1348,12 @@ Rango de precio: $199 MXN a $4,739 MXN.
 - Filamento Bambu Lab ABS naranja 1.75 mm 1 kg — $859 MXN · SKU BAMBULAB-ABS-NARANJA
 - Filamento Bambu Lab ABS plateado 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-ABS-PLATEADO
 - Filamento Bambu Lab ABS verde 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-ABS-VERDE
-- Filamento Bambu Lab PA6 CF negro 1.75 mm 0.5 kg — $1,219 MXN · SKU BAMBULAB-PA6-CF-NEGRO
-- Filamento Bambu Lab PA6 GF azul 1.75 mm 1 kg — $1,149 MXN · SKU BAMBULAB-PA6-GF-AZUL
-- Filamento Bambu Lab PA6 GF blanco 1.75 mm 1 kg — $1,159 MXN · SKU BAMBULAB-PA6-GF-BLANCO
-- Filamento Bambu Lab PA6 GF gris 1.75 mm 1 kg — $1,159 MXN · SKU BAMBULAB-PA6-GF-GRIS
-- Filamento Bambu Lab PA6 GF naranja 1.75 mm 1 kg — $1,159 MXN · SKU BAMBULAB-PA6-GF-NARANJA
-- Filamento Bambu Lab PAHT CF negro 1.75 mm 1 kg — $2,989 MXN · SKU BAMBULAB-PAHT-CF-NEGRO
+- Filamento Bambu Lab PA6 CF negro 1.75 mm 0.5 kg — $1,239 MXN · SKU BAMBULAB-PA6-CF-NEGRO
+- Filamento Bambu Lab PA6 GF azul 1.75 mm 1 kg — $1,169 MXN · SKU BAMBULAB-PA6-GF-AZUL
+- Filamento Bambu Lab PA6 GF blanco 1.75 mm 1 kg — $1,169 MXN · SKU BAMBULAB-PA6-GF-BLANCO
+- Filamento Bambu Lab PA6 GF gris 1.75 mm 1 kg — $1,169 MXN · SKU BAMBULAB-PA6-GF-GRIS
+- Filamento Bambu Lab PA6 GF naranja 1.75 mm 1 kg — $1,179 MXN · SKU BAMBULAB-PA6-GF-NARANJA
+- Filamento Bambu Lab PAHT CF negro 1.75 mm 1 kg — $3,029 MXN · SKU BAMBULAB-PAHT-CF-NEGRO
 - Filamento Bambu Lab PC blanco 1.75 mm 1 kg — $1,459 MXN · SKU BAMBULAB-PC-BLANCO
 - Filamento Bambu Lab PC negro 1.75 mm 1 kg — $1,459 MXN · SKU BAMBULAB-PC-NEGRO
 - Filamento Bambu Lab PC negro transparente 1.75 mm 1 kg — $1,459 MXN · SKU BAMBULAB-PC-NEGRO-TRANSPA
