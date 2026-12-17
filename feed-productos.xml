@@ -4,7 +4,7 @@
     <title>Emisha — filamento, refacciones y placas para impresión 3D</title>
     <link>https://www.emisha.com.mx/tienda/</link>
     <description>Catálogo de Emisha: filamento propio 1.75 mm, hotends, boquillas, placas de impresión y refacciones Bambu Lab. Inventario en Ciudad de México, envío a todo México.</description>
-    <lastBuildDate>2026-12-16</lastBuildDate>
+    <lastBuildDate>2026-12-17</lastBuildDate>
     <item>
       <g:id>EMI-PL-NEO-257</g:id>
       <title><![CDATA[Placa Emisha Neo Ultra Sticky 257 × 257 mm]]></title>
@@ -597,7 +597,7 @@
       <link>https://www.emisha.com.mx/refacciones/filtro-de-carbon-activo-para-p1s-y-x1c-afl001/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/AFL001.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>469.00 MXN</g:price>
+      <g:price>479.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>AFL001</g:mpn>
@@ -891,7 +891,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pc-blanco-1-75-mm-1-kg-pc-blanco/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PC-BLANCO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1459.00 MXN</g:price>
+      <g:price>1479.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PC-BLANCO</g:mpn>
@@ -905,7 +905,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pc-negro-1-75-mm-1-kg-pc-negro/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PC-NEGRO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1459.00 MXN</g:price>
+      <g:price>1479.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PC-NEGRO</g:mpn>
@@ -919,7 +919,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pc-negro-transparente-1-75-mm-1-kg-transpa/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PC-NEGRO-TRANSPA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1459.00 MXN</g:price>
+      <g:price>1479.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PC-NEGRO-TRANSPA</g:mpn>
@@ -933,7 +933,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pc-transparente-1-75-mm-1-kg-pc-transparente/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PC-TRANSPARENTE.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1459.00 MXN</g:price>
+      <g:price>1479.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PC-TRANSPARENTE</g:mpn>
@@ -947,7 +947,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-blanco-1-75-mm-1-kg-petg-blanco/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-BLANCO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-BLANCO</g:mpn>
@@ -961,7 +961,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-cf-gris-titanio-1-75-mm-1-kg-tit/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-CF-GRIS-TIT.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>979.00 MXN</g:price>
+      <g:price>989.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-CF-GRIS-TIT</g:mpn>
@@ -975,7 +975,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-cf-morado-violeta-1-75-mm-1-kg-v/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-CF-MORADO-V.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>979.00 MXN</g:price>
+      <g:price>989.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-CF-MORADO-V</g:mpn>
@@ -989,7 +989,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-cf-negro-1-75-mm-1-kg-petg-cf-negro/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-CF-NEGRO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>979.00 MXN</g:price>
+      <g:price>989.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-CF-NEGRO</g:mpn>
@@ -1003,7 +1003,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-cf-rojo-ladrillo-1-75-mm-1-kg-lad/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-CF-ROJO-LAD.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>979.00 MXN</g:price>
+      <g:price>989.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-CF-ROJO-LAD</g:mpn>
@@ -1017,7 +1017,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-cf-verde-marea-1-75-mm-1-kg-ma/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-CF-VERDE-MA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>979.00 MXN</g:price>
+      <g:price>989.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-CF-VERDE-MA</g:mpn>
@@ -1031,7 +1031,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-gris-1-75-mm-1-kg-petg-gris/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-GRIS.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-GRIS</g:mpn>
@@ -1045,7 +1045,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-negro-1-75-mm-1-kg-petg-negro/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-NEGRO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-NEGRO</g:mpn>
@@ -1059,7 +1059,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-azul-claro-1-75-transp-azcl/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-TRANSP-AZCL.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>589.00 MXN</g:price>
+      <g:price>599.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-TRANSP-AZCL</g:mpn>
@@ -1073,7 +1073,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-cafe-1-75-mm-1-kg-transp/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-TRANSP-CAFE.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>589.00 MXN</g:price>
+      <g:price>599.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-TRANSP-CAFE</g:mpn>
@@ -1087,7 +1087,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-gris-1-75-mm-1-kg-transp/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-TRANSP-GRIS.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>589.00 MXN</g:price>
+      <g:price>599.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-TRANSP-GRIS</g:mpn>
@@ -1101,7 +1101,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-morado-1-75-mm-1-transp-mora/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-TRANSP-MORA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>589.00 MXN</g:price>
+      <g:price>599.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-TRANSP-MORA</g:mpn>
@@ -1115,7 +1115,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-naranja-1-75-mm-1-transp-nara/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-TRANSP-NARA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-TRANSP-NARA</g:mpn>
@@ -1129,7 +1129,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-rosa-1-75-mm-1-kg-transp/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-TRANSP-ROSA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>589.00 MXN</g:price>
+      <g:price>599.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-TRANSP-ROSA</g:mpn>
@@ -1143,7 +1143,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-verde-azulado-transp-veaz/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-TRANSP-VEAZ.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-TRANSP-VEAZ</g:mpn>
@@ -1157,7 +1157,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-transparente-verde-oliva-1-75-transp-veol/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PETG-TRANSP-VEOL.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-TRANSP-VEOL</g:mpn>
@@ -1171,7 +1171,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-amarillo-1-75-mm-1-kg-pla-amarillo/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-AMARILLO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-AMARILLO</g:mpn>
@@ -1185,7 +1185,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-arandano-burbuja-1-75-mm-1-kg-bub/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-ARANDANO-BUB.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>639.00 MXN</g:price>
+      <g:price>649.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-ARANDANO-BUB</g:mpn>
@@ -1213,7 +1213,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-bambu-verde-1-75-mm-1-kg-pla-bambu-verde/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-BAMBU-VERDE.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-BAMBU-VERDE</g:mpn>
@@ -1227,7 +1227,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-beige-1-75-mm-1-kg-pla-beige/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-BEIGE.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-BEIGE</g:mpn>
@@ -1241,7 +1241,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-blanco-jade-1-75-mm-1-kg-pla-blanco-jade/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-BLANCO-JADE.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-BLANCO-JADE</g:mpn>
@@ -1255,7 +1255,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-bronce-1-75-mm-1-kg-pla-bronce/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-BRONCE.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-BRONCE</g:mpn>
@@ -1269,7 +1269,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-cafe-1-75-mm-1-kg-pla-cafe/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-CAFE.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CAFE</g:mpn>
@@ -1283,7 +1283,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-cf-azul-mezcla-1-75-mm-1-kg-mezc/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-CF-AZUL-MEZC.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>959.00 MXN</g:price>
+      <g:price>969.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CF-AZUL-MEZC</g:mpn>
@@ -1297,7 +1297,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-cf-azul-rey-1-75-mm-1-kg-pla-cf-azul-rey/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-CF-AZUL-REY.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>959.00 MXN</g:price>
+      <g:price>969.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CF-AZUL-REY</g:mpn>
@@ -1311,7 +1311,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-cf-gris-lava-1-75-mm-1-kg-pla-cf-gris-lava/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-CF-GRIS-LAVA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>959.00 MXN</g:price>
+      <g:price>969.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CF-GRIS-LAVA</g:mpn>
@@ -1325,7 +1325,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-cf-morado-iridio-1-75-mm-1-kg-ir/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-CF-MORADO-IR.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>969.00 MXN</g:price>
+      <g:price>979.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CF-MORADO-IR</g:mpn>
@@ -1339,7 +1339,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-cf-negro-1-75-mm-1-kg-pla-cf-negro/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-CF-NEGRO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>959.00 MXN</g:price>
+      <g:price>969.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CF-NEGRO</g:mpn>
@@ -1353,7 +1353,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-cf-rojo-burdeos-1-75-mm-1-kg-burd/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-CF-ROJO-BURD.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>959.00 MXN</g:price>
+      <g:price>969.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CF-ROJO-BURD</g:mpn>
@@ -1381,7 +1381,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-cyan-1-75-mm-1-kg-pla-cyan/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-CYAN.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CYAN</g:mpn>
@@ -1395,7 +1395,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-girasol-amarillo-1-75-mm-1-kg-amar/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-GIRASOL-AMAR.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-GIRASOL-AMAR</g:mpn>
@@ -1409,7 +1409,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-gris-1-75-mm-1-kg-pla-gris/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-GRIS.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-GRIS</g:mpn>
@@ -1675,7 +1675,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-metal-cafe-1-75-mm-1-kg-pla-metal-cafe/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-METAL-CAFE.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>919.00 MXN</g:price>
+      <g:price>929.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-METAL-CAFE</g:mpn>
@@ -1689,7 +1689,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-metal-gris-1-75-mm-1-kg-pla-metal-gris/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-METAL-GRIS.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>919.00 MXN</g:price>
+      <g:price>929.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-METAL-GRIS</g:mpn>
@@ -1703,7 +1703,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-metal-oro-iridio-1-75-mm-1-kg-ir/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-METAL-ORO-IR.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>919.00 MXN</g:price>
+      <g:price>929.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-METAL-ORO-IR</g:mpn>
@@ -1717,7 +1717,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-metal-verde-1-75-mm-1-kg-pla-metal-verde/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-METAL-VERDE.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>919.00 MXN</g:price>
+      <g:price>929.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-METAL-VERDE</g:mpn>
@@ -1731,7 +1731,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-morado-1-75-mm-1-kg-pla-morado/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MORADO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-MORADO</g:mpn>
@@ -1745,7 +1745,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-muerdago-verde-1-75-mm-1-kg-ver/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-MUERDAGO-VER.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-MUERDAGO-VER</g:mpn>
@@ -1759,7 +1759,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-naranja-1-75-mm-1-kg-pla-naranja/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-NARANJA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-NARANJA</g:mpn>
@@ -1787,7 +1787,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-nube-algodon-dulce-1-75-mm-1-kg-alg-dul/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-NUBE-ALG-DUL.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>639.00 MXN</g:price>
+      <g:price>649.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-NUBE-ALG-DUL</g:mpn>
@@ -1801,7 +1801,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-plateado-1-75-mm-1-kg-pla-plateado/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-PLATEADO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-PLATEADO</g:mpn>
@@ -1843,7 +1843,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-rosa-1-75-mm-1-kg-pla-rosa/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-ROSA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-ROSA</g:mpn>
@@ -1857,7 +1857,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-rosa-citrico-1-75-mm-1-kg-pla-rosa-citrico/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-ROSA-CITRICO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-ROSA-CITRICO</g:mpn>
@@ -1871,7 +1871,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-refill-amarillo-1-75-mm-1-kg-spl/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-SPL-AMARILLO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-SPL-AMARILLO</g:mpn>
@@ -1885,7 +1885,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-refill-azul-1-75-mm-1-kg-spl/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-SPL-AZUL.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-SPL-AZUL</g:mpn>
@@ -1899,7 +1899,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-refill-gris-1-75-mm-1-kg-spl/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-SPL-GRIS.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-SPL-GRIS</g:mpn>
@@ -1913,7 +1913,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-refill-naranja-1-75-mm-1-kg-spl/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-SPL-NARANJA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-SPL-NARANJA</g:mpn>
@@ -1927,7 +1927,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-refill-negro-1-75-mm-1-kg-spl/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-SPL-NEGRO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>469.00 MXN</g:price>
+      <g:price>479.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-SPL-NEGRO</g:mpn>
@@ -1941,7 +1941,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-refill-plata-1-75-mm-1-kg-spl/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-SPL-PLATA.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-SPL-PLATA</g:mpn>
@@ -1955,7 +1955,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-refill-rojo-1-75-mm-1-kg-spl/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-SPL-ROJO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-SPL-ROJO</g:mpn>
@@ -1969,7 +1969,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-ppa-cf-negro-1-75-mm-0-75-kg-ppa-cf-negro/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PPA-CF-NEGRO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2939.00 MXN</g:price>
+      <g:price>2979.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PPA-CF-NEGRO</g:mpn>
@@ -1983,7 +1983,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pps-cf-negro-1-75-mm-0-75-kg-pps-cf-negro/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PPS-CF-NEGRO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>4739.00 MXN</g:price>
+      <g:price>4799.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PPS-CF-NEGRO</g:mpn>
@@ -1997,7 +1997,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-sop-abs-blanco-1-75-mm-0-5-kg-sop-abs-blanco/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-SOP-ABS-BLANCO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>569.00 MXN</g:price>
+      <g:price>579.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-SOP-ABS-BLANCO</g:mpn>
@@ -2011,7 +2011,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-sop-pla-petg-natural-1-75-mm-0-5-kg-nat/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-SOP-PLA-PETG-NAT.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>909.00 MXN</g:price>
+      <g:price>919.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-SOP-PLA-PETG-NAT</g:mpn>
@@ -2025,7 +2025,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-tpu-para-ams-azul-1-75-mm-1-kg-tpu-ams-azul/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-TPU-AMS-AZUL.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1239.00 MXN</g:price>
+      <g:price>1249.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-TPU-AMS-AZUL</g:mpn>
@@ -2039,7 +2039,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-tpu-para-ams-blanco-1-75-mm-1-kg-tpu-ams-blanco/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-TPU-AMS-BLANCO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1239.00 MXN</g:price>
+      <g:price>1249.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-TPU-AMS-BLANCO</g:mpn>
@@ -2053,7 +2053,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-tpu-para-ams-negro-1-75-mm-1-kg-tpu-ams-negro/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-TPU-AMS-NEGRO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1239.00 MXN</g:price>
+      <g:price>1249.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-TPU-AMS-NEGRO</g:mpn>
@@ -2067,7 +2067,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-tpu-para-ams-rojo-1-75-mm-1-kg-tpu-ams-rojo/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-TPU-AMS-ROJO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1239.00 MXN</g:price>
+      <g:price>1259.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-TPU-AMS-ROJO</g:mpn>
@@ -2081,7 +2081,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-tpu-para-ams-verde-neon-1-75-mm-1-kg-ver/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-TPU-AMS-VER-NEON.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1239.00 MXN</g:price>
+      <g:price>1249.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-TPU-AMS-VER-NEON</g:mpn>
@@ -2767,7 +2767,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-del-cabezal-de-herramientas-th-compatible-dlb025/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB025.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2539.00 MXN</g:price>
+      <g:price>2579.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB025</g:mpn>
@@ -2809,7 +2809,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-mc-compatible-con-h2d-h2s-y-laser-h2d-y-h2s-dlb029/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB029.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3389.00 MXN</g:price>
+      <g:price>3429.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB029</g:mpn>
@@ -2823,7 +2823,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-de-ca-impresora-110-v-compatible-con-h2d-h2s-dlb030/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB030.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1459.00 MXN</g:price>
+      <g:price>1469.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB030</g:mpn>
@@ -2837,7 +2837,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-ac-para-serie-h2-dlb031/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB031.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2229.00 MXN</g:price>
+      <g:price>2249.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB031</g:mpn>
@@ -2949,7 +2949,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-ap-lv-para-p2s-dlb051/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB051.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>9199.00 MXN</g:price>
+      <g:price>9319.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB051</g:mpn>
@@ -3299,7 +3299,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-de-interfaz-del-sensor-de-la-cama-calefactable-fac009/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC009.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>479.00 MXN</g:price>
+      <g:price>489.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC009</g:mpn>
@@ -3929,7 +3929,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-caliente-compatible-con-a1-fac066/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC066.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3969.00 MXN</g:price>
+      <g:price>4019.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC066</g:mpn>
@@ -3943,7 +3943,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-caliente-v2-compatible-con-a1-fac066/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC066-V2.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3249.00 MXN</g:price>
+      <g:price>3289.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC066-V2</g:mpn>
@@ -3985,7 +3985,7 @@
       <link>https://www.emisha.com.mx/refacciones/sensor-de-remolino-de-boquilla-derecha-compatible-fac091/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC091.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>329.00 MXN</g:price>
+      <g:price>339.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC091</g:mpn>
@@ -4293,7 +4293,7 @@
       <link>https://www.emisha.com.mx/refacciones/unidad-calefactora-de-camara-para-serie-h2-fac119/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC119.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5219.00 MXN</g:price>
+      <g:price>5279.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC119</g:mpn>
@@ -4335,7 +4335,7 @@
       <link>https://www.emisha.com.mx/refacciones/conducto-de-purga-para-h2d-fac123/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC123.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>659.00 MXN</g:price>
+      <g:price>669.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC123</g:mpn>
@@ -4433,7 +4433,7 @@
       <link>https://www.emisha.com.mx/refacciones/filtro-de-bomba-de-aire-compatible-con-serie-h2-fac131/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC131.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>159.00 MXN</g:price>
+      <g:price>169.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC131</g:mpn>
@@ -4629,7 +4629,7 @@
       <link>https://www.emisha.com.mx/refacciones/tope-del-cortador-de-filamento-para-p2s-fac171/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAC171.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>489.00 MXN</g:price>
+      <g:price>499.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAC171</g:mpn>
@@ -4839,7 +4839,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-del-cabezal-de-herramientas-version-2-para-serie-fae009-v2/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAE009-V2.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1589.00 MXN</g:price>
+      <g:price>1609.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAE009-V2</g:mpn>
@@ -7793,7 +7793,7 @@
       <link>https://www.emisha.com.mx/refacciones/sistema-automatico-de-materiales-ams-lite-compatible-sa005/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SA005.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>10709.00 MXN</g:price>
+      <g:price>10839.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SA005</g:mpn>
@@ -7821,7 +7821,7 @@
       <link>https://www.emisha.com.mx/refacciones/buffer-de-filamento-compatible-con-h2d-sa009/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SA009.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1429.00 MXN</g:price>
+      <g:price>1449.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SA009</g:mpn>
@@ -7835,7 +7835,7 @@
       <link>https://www.emisha.com.mx/refacciones/buffer-de-filamento-para-bambu-lab-h2s-sa010/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SA010.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1229.00 MXN</g:price>
+      <g:price>1249.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SA010</g:mpn>
@@ -7877,7 +7877,7 @@
       <link>https://www.emisha.com.mx/refacciones/tapa-superior-para-ams-saa002-n/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SAA002-N.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2009.00 MXN</g:price>
+      <g:price>2039.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SAA002-N</g:mpn>
@@ -8115,7 +8115,7 @@
       <link>https://www.emisha.com.mx/refacciones/tarjeta-madre-para-ams-v2-saa024/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SAA024.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2699.00 MXN</g:price>
+      <g:price>2729.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SAA024</g:mpn>
@@ -8521,7 +8521,7 @@
       <link>https://www.emisha.com.mx/refacciones/cuchilla-de-punta-fina-compatible-con-h2d-sca003/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SCA003.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1319.00 MXN</g:price>
+      <g:price>1339.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SCA003</g:mpn>
@@ -8591,7 +8591,7 @@
       <link>https://www.emisha.com.mx/refacciones/indicador-de-estado-laser-10-w-compatible-con-h2d-sla014/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SLA014.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>599.00 MXN</g:price>
+      <g:price>609.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SLA014</g:mpn>
@@ -8605,7 +8605,7 @@
       <link>https://www.emisha.com.mx/refacciones/cubierta-frontal-para-p1p-spc011/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/SPC011.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>629.00 MXN</g:price>
+      <g:price>639.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SPC011</g:mpn>
@@ -8633,7 +8633,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-4-lentes-protectores-para-cr-laser-falcon-2-40-w-4007010147/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4007010147.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1069.00 MXN</g:price>
+      <g:price>1079.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4007010147</g:mpn>
@@ -8647,7 +8647,7 @@
       <link>https://www.emisha.com.mx/refacciones/boquilla-de-intercambio-rapido-unicorn-k2p-creality-4008030074/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4008030074.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>489.00 MXN</g:price>
+      <g:price>499.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4008030074</g:mpn>
@@ -8661,7 +8661,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-extrusor-para-creality-k2-plus-4001020083/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001020083.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1429.00 MXN</g:price>
+      <g:price>1439.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001020083</g:mpn>
@@ -8675,7 +8675,7 @@
       <link>https://www.emisha.com.mx/refacciones/cable-creality-485-para-cfs-100-cm-4004010270/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004010270.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>319.00 MXN</g:price>
+      <g:price>329.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004010270</g:mpn>
@@ -8703,7 +8703,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-cables-para-impresora-compatible-con-a2l-cab055/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/CAB055.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>739.00 MXN</g:price>
+      <g:price>749.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>CAB055</g:mpn>
@@ -8731,7 +8731,7 @@
       <link>https://www.emisha.com.mx/refacciones/boquilla-de-intercambio-rapido-unicorn-k2p-creality-hi-4008030090/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4008030090.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4008030090</g:mpn>
@@ -8745,7 +8745,7 @@
       <link>https://www.emisha.com.mx/refacciones/camara-de-visualizacion-en-vivo-compatible-con-a2l-cam013/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/CAM013.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1619.00 MXN</g:price>
+      <g:price>1639.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>CAM013</g:mpn>
@@ -8759,7 +8759,7 @@
       <link>https://www.emisha.com.mx/refacciones/boquilla-de-intercambio-rapido-unicorn-k2p-creality-hi-4008030091/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4008030091.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4008030091</g:mpn>
@@ -8773,7 +8773,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-adaptadora-para-modulo-de-corte-compatible-con-a2l-dlb075/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB075.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>369.00 MXN</g:price>
+      <g:price>379.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB075</g:mpn>
@@ -8787,7 +8787,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-de-conexion-de-4-6-pines-compatible-con-a2l-dlb076/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB076.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>389.00 MXN</g:price>
+      <g:price>399.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB076</g:mpn>
@@ -8801,7 +8801,7 @@
       <link>https://www.emisha.com.mx/refacciones/tubo-de-teflon-capricorn-para-impresoras-3d-fmd-creality-6004010005/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/6004010005.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>419.00 MXN</g:price>
+      <g:price>429.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>6004010005</g:mpn>
@@ -8829,7 +8829,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-principal-compatible-con-a2l-dlb077/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB077.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>4239.00 MXN</g:price>
+      <g:price>4299.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB077</g:mpn>
@@ -8843,7 +8843,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-para-ender-5-plus-creality-2001020215/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/2001020215.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>889.00 MXN</g:price>
+      <g:price>899.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>2001020215</g:mpn>
@@ -8857,7 +8857,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-de-alimentacion-ac-compatible-con-a2l-dlb079/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/DLB079.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1429.00 MXN</g:price>
+      <g:price>1449.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>DLB079</g:mpn>
@@ -8871,7 +8871,7 @@
       <link>https://www.emisha.com.mx/refacciones/correa-del-eje-x-compatible-con-a2l-fab013/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAB013.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>519.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAB013</g:mpn>
@@ -8913,7 +8913,7 @@
       <link>https://www.emisha.com.mx/refacciones/correa-del-eje-y-compatible-con-a2l-fab014/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAB014.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1009.00 MXN</g:price>
+      <g:price>1019.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAB014</g:mpn>
@@ -8927,7 +8927,7 @@
       <link>https://www.emisha.com.mx/refacciones/correa-del-eje-z-compatible-con-a2l-fab015/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAB015.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>359.00 MXN</g:price>
+      <g:price>369.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAB015</g:mpn>
@@ -8955,7 +8955,7 @@
       <link>https://www.emisha.com.mx/refacciones/cable-creality-485-para-cfs-45-cm-4004010269/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004010269.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>339.00 MXN</g:price>
+      <g:price>349.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004010269</g:mpn>
@@ -8983,7 +8983,7 @@
       <link>https://www.emisha.com.mx/refacciones/pellets-creality-pla-blanco-25-kg-pellet/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/PLA-PELLET-BLANCO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>13979.00 MXN</g:price>
+      <g:price>14159.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>PLA-PELLET-BLANCO</g:mpn>
@@ -8997,7 +8997,7 @@
       <link>https://www.emisha.com.mx/refacciones/unidad-de-sensor-de-filamento-compatible-con-a2l-fae059/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAE059.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>569.00 MXN</g:price>
+      <g:price>579.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAE059</g:mpn>
@@ -9039,7 +9039,7 @@
       <link>https://www.emisha.com.mx/refacciones/cubierta-frontal-de-la-unidad-extrusora-compatible-fae061/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAE061.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>399.00 MXN</g:price>
+      <g:price>409.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAE061</g:mpn>
@@ -9053,7 +9053,7 @@
       <link>https://www.emisha.com.mx/refacciones/ruedas-de-nivelacion-de-hotbed-compatible-con-series-cr-3006020036/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/3006020036.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>299.00 MXN</g:price>
+      <g:price>309.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3006020036</g:mpn>
@@ -9081,7 +9081,7 @@
       <link>https://www.emisha.com.mx/refacciones/ensamble-de-engranajes-del-extrusor-compatible-con-a2l-fae062/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAE062.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>679.00 MXN</g:price>
+      <g:price>689.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAE062</g:mpn>
@@ -9095,7 +9095,7 @@
       <link>https://www.emisha.com.mx/refacciones/palanca-de-corte-de-filamento-compatible-con-a2l-fae064/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAE064.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>309.00 MXN</g:price>
+      <g:price>319.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAE064</g:mpn>
@@ -9137,7 +9137,7 @@
       <link>https://www.emisha.com.mx/refacciones/extrusor-kit-compatible-con-creality-hi-4001020085/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001020085.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1219.00 MXN</g:price>
+      <g:price>1229.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001020085</g:mpn>
@@ -9165,7 +9165,7 @@
       <link>https://www.emisha.com.mx/refacciones/unidad-extrusora-compatible-con-a2l-fae068/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAE068.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3289.00 MXN</g:price>
+      <g:price>3339.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAE068</g:mpn>
@@ -9179,7 +9179,7 @@
       <link>https://www.emisha.com.mx/refacciones/tubo-de-teflon-ptfe-para-impresoras-3d-fmd-creality-4004200025/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004200025.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>339.00 MXN</g:price>
+      <g:price>349.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004200025</g:mpn>
@@ -9207,7 +9207,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-completo-de-hotend-para-impresora-3d-ender-5-6002030023/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/6002030023.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1219.00 MXN</g:price>
+      <g:price>1239.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>6002030023</g:mpn>
@@ -9235,7 +9235,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-de-vidrio-para-series-ender-3-y-ender-5-pro-6004010027/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/6004010027.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>759.00 MXN</g:price>
+      <g:price>769.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>6004010027</g:mpn>
@@ -9291,7 +9291,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-caliente-para-impresora-3d-ender-5-creality-2001020218/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/2001020218.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>849.00 MXN</g:price>
+      <g:price>859.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>2001020218</g:mpn>
@@ -9319,7 +9319,7 @@
       <link>https://www.emisha.com.mx/refacciones/adaptador-de-extrusor-de-sistema-bowden-a-directo-4001020054/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001020054.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2799.00 MXN</g:price>
+      <g:price>2829.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001020054</g:mpn>
@@ -9347,7 +9347,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-caliente-para-impresora-creality-hi-4001040065/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001040065.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5149.00 MXN</g:price>
+      <g:price>5209.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001040065</g:mpn>
@@ -9403,7 +9403,7 @@
       <link>https://www.emisha.com.mx/refacciones/tarjeta-principal-para-ender-3-creality-6001020007/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/6001020007.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2399.00 MXN</g:price>
+      <g:price>2429.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>6001020007</g:mpn>
@@ -9431,7 +9431,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-para-impresora-3d-ender-5-creality-6002030022/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/6002030022.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>849.00 MXN</g:price>
+      <g:price>859.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>6002030022</g:mpn>
@@ -9501,7 +9501,7 @@
       <link>https://www.emisha.com.mx/refacciones/pellets-creality-petg-con-fibra-de-vidrio-blanco-25-kg-gf-pellet/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/PETG-GF-PELLET-BLANCO.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>14919.00 MXN</g:price>
+      <g:price>15109.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>PETG-GF-PELLET-BLANCO</g:mpn>
@@ -9529,7 +9529,7 @@
       <link>https://www.emisha.com.mx/refacciones/banda-dentada-eje-x-para-impresora-ender-3-v3-se-2102012843/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/2102012843.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>119.00 MXN</g:price>
+      <g:price>129.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>2102012843</g:mpn>
@@ -9543,7 +9543,7 @@
       <link>https://www.emisha.com.mx/refacciones/ensamble-del-eje-x-compatible-con-a2l-faz058/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAZ058.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>4479.00 MXN</g:price>
+      <g:price>4539.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAZ058</g:mpn>
@@ -9571,7 +9571,7 @@
       <link>https://www.emisha.com.mx/refacciones/ventilador-axial-2510-24-v-para-impresora-3d-ender-3-v3-3205010374/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/3205010374.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>239.00 MXN</g:price>
+      <g:price>249.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3205010374</g:mpn>
@@ -9641,7 +9641,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-kit-de-de-intercambio-rapido-para-ender-3-v3-4001030135/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001030135.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1479.00 MXN</g:price>
+      <g:price>1499.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001030135</g:mpn>
@@ -9739,7 +9739,7 @@
       <link>https://www.emisha.com.mx/refacciones/ventilador-de-refrigeracion-4010-24-v-para-impresora-3d-3205010377/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/3205010377.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>349.00 MXN</g:price>
+      <g:price>359.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3205010377</g:mpn>
@@ -9753,7 +9753,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-para-impresora-3d-ender-3-v3-se-4001030127/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001030127.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>559.00 MXN</g:price>
+      <g:price>569.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001030127</g:mpn>
@@ -9781,7 +9781,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-kit-para-impresoras-ender-3-v3-ender-3-v3-plus-4001030134/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001030134.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1129.00 MXN</g:price>
+      <g:price>1149.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001030134</g:mpn>
@@ -9809,7 +9809,7 @@
       <link>https://www.emisha.com.mx/refacciones/tarjeta-de-control-para-impresora-3d-ender-3-v3-se-4002020066/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4002020066.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1649.00 MXN</g:price>
+      <g:price>1669.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4002020066</g:mpn>
@@ -9865,7 +9865,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-boquillas-de-intercambio-rapido-unicornio-4008030065/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4008030065.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1739.00 MXN</g:price>
+      <g:price>1759.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4008030065</g:mpn>
@@ -9893,7 +9893,7 @@
       <link>https://www.emisha.com.mx/refacciones/boquilla-unicornio-de-0-4mm-para-impresoras-k1-2024-4008030071/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4008030071.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>569.00 MXN</g:price>
+      <g:price>579.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4008030071</g:mpn>
@@ -9921,7 +9921,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-magnetica-para-ender-3-ender-3-v2-y-ender-3-pro-6004010010/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/6004010010.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>719.00 MXN</g:price>
+      <g:price>729.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>6004010010</g:mpn>
@@ -9949,7 +9949,7 @@
       <link>https://www.emisha.com.mx/refacciones/motor-a-pasos-para-impresora-3d-compatible-con-series-3005020018/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/3005020018.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>889.00 MXN</g:price>
+      <g:price>899.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3005020018</g:mpn>
@@ -9963,7 +9963,7 @@
       <link>https://www.emisha.com.mx/refacciones/adhesivo-para-cama-de-impresion-para-ender-3s-ender-3007070029/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/3007070029.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>439.00 MXN</g:price>
+      <g:price>449.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3007070029</g:mpn>
@@ -9991,7 +9991,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-nivelacion-automatica-compatible-con-series-4001010026/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001010026.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1549.00 MXN</g:price>
+      <g:price>1569.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001010026</g:mpn>
@@ -10005,7 +10005,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-nivelacion-automatica-de-cama-compatible-4001010027/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001010027.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1779.00 MXN</g:price>
+      <g:price>1799.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001010027</g:mpn>
@@ -10019,7 +10019,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-de-impresoras-ender-3-s1-cr-10-smart-pro-ender-3-4001020038/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001020038.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>4369.00 MXN</g:price>
+      <g:price>4419.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001020038</g:mpn>
@@ -10033,7 +10033,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-completo-de-hotend-para-ender-3-v2-4001030040/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001030040.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1389.00 MXN</g:price>
+      <g:price>1399.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001030040</g:mpn>
@@ -10047,7 +10047,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-hotend-ender-7-completo-4001030084/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001030084.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3929.00 MXN</g:price>
+      <g:price>3979.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001030084</g:mpn>
@@ -10061,7 +10061,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-compatible-con-series-ender-3-neo-4001030111/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001030111.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1149.00 MXN</g:price>
+      <g:price>1169.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001030111</g:mpn>
@@ -10075,7 +10075,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-caliente-para-ender-5-plus-4001040025/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001040025.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>989.00 MXN</g:price>
+      <g:price>999.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001040025</g:mpn>
@@ -10089,7 +10089,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-base-para-ender-3-v2-4002020012/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4002020012.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2099.00 MXN</g:price>
+      <g:price>2119.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4002020012</g:mpn>
@@ -10145,7 +10145,7 @@
       <link>https://www.emisha.com.mx/refacciones/sensor-de-temperatura-calefactor-hotend-24-v-40-w-4004060033/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004060033.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>339.00 MXN</g:price>
+      <g:price>349.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004060033</g:mpn>
@@ -10159,7 +10159,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-magnetica-de-impresion-para-impresora-ender-3-v3-4004090116/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004090116.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1069.00 MXN</g:price>
+      <g:price>1079.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004090116</g:mpn>
@@ -10173,7 +10173,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-magnetica-de-impresion-de-doble-cara-4004090124/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004090124.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1809.00 MXN</g:price>
+      <g:price>1829.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004090124</g:mpn>
@@ -10187,7 +10187,7 @@
       <link>https://www.emisha.com.mx/refacciones/motor-paso-a-paso-42-60-compatible-con-series-ender-6-7-4004100014/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004100014.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1889.00 MXN</g:price>
+      <g:price>1919.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004100014</g:mpn>
@@ -10201,7 +10201,7 @@
       <link>https://www.emisha.com.mx/refacciones/ventilador-de-capa-4010-24-v-compatible-con-series-4004110082/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004110082.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>279.00 MXN</g:price>
+      <g:price>289.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004110082</g:mpn>
@@ -10215,7 +10215,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-bloque-calefactor-de-alta-temperatura-para-ender-4006010040/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4006010040.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>929.00 MXN</g:price>
+      <g:price>939.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4006010040</g:mpn>
@@ -10229,7 +10229,7 @@
       <link>https://www.emisha.com.mx/refacciones/boquillas-de-laton-mk8-para-impresora-3d-ender-3-4007010038/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4007010038.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>289.00 MXN</g:price>
+      <g:price>299.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4007010038</g:mpn>
@@ -10243,7 +10243,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-accesorios-para-hotend-series-ender-3-4007010106/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4007010106.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>199.00 MXN</g:price>
+      <g:price>209.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4007010106</g:mpn>
@@ -10271,7 +10271,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-spider-de-alta-temperatura-compatible-con-series-4008030043/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4008030043.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2009.00 MXN</g:price>
+      <g:price>2029.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4008030043</g:mpn>
@@ -10285,7 +10285,7 @@
       <link>https://www.emisha.com.mx/refacciones/funda-para-impresora-ender-3-ender-3-pro-ender-3-1002990026/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/1002990026.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2609.00 MXN</g:price>
+      <g:price>2639.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>1002990026</g:mpn>
@@ -10313,7 +10313,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-posterior-hotend-ender-3-v2-ender-5-5-pro-2102010283/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/2102010283.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>369.00 MXN</g:price>
+      <g:price>379.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>2102010283</g:mpn>
@@ -10327,7 +10327,7 @@
       <link>https://www.emisha.com.mx/refacciones/tubo-calefactor-para-impresora-3d-ender-5-s1-3103010107/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/3103010107.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>289.00 MXN</g:price>
+      <g:price>299.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3103010107</g:mpn>
@@ -10341,7 +10341,7 @@
       <link>https://www.emisha.com.mx/refacciones/motor-paso-a-paso-de-doble-eje-42-48-compatible-3204120037/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/3204120037.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1389.00 MXN</g:price>
+      <g:price>1409.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3204120037</g:mpn>
@@ -10355,7 +10355,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-estandar-para-ender-3s1-4001020033/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001020033.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3459.00 MXN</g:price>
+      <g:price>3499.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001020033</g:mpn>
@@ -10369,7 +10369,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-caliente-para-series-ender-3-series-cr-20-y-cp-01-4001040019/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001040019.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1409.00 MXN</g:price>
+      <g:price>1419.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001040019</g:mpn>
@@ -10383,7 +10383,7 @@
       <link>https://www.emisha.com.mx/refacciones/pantalla-lcd-original-compatible-con-series-ender-3-4001050009/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001050009.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2159.00 MXN</g:price>
+      <g:price>2179.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001050009</g:mpn>
@@ -10397,7 +10397,7 @@
       <link>https://www.emisha.com.mx/refacciones/modulo-laser-24-v-para-ender-3-s1-4001100015/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001100015.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3229.00 MXN</g:price>
+      <g:price>3269.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001100015</g:mpn>
@@ -10411,7 +10411,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-base-ender-3-v2-neo-4002020054/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4002020054.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1779.00 MXN</g:price>
+      <g:price>1799.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4002020054</g:mpn>
@@ -10425,7 +10425,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-tipo-pei-para-series-cr-10-cr-x-y-ender-3-max-neo-4004090036/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004090036.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2299.00 MXN</g:price>
+      <g:price>2329.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004090036</g:mpn>
@@ -10439,7 +10439,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-tipo-pei-compatible-con-series-ender-3-y-ender-5-4004090039/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004090039.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1639.00 MXN</g:price>
+      <g:price>1659.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004090039</g:mpn>
@@ -10453,7 +10453,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-de-acero-para-impresora-3d-ender-3-v3-se-4004090110/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004090110.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1429.00 MXN</g:price>
+      <g:price>1449.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004090110</g:mpn>
@@ -10467,7 +10467,7 @@
       <link>https://www.emisha.com.mx/refacciones/cubierta-superior-para-ender-5-s1-4005010058/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4005010058.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>4729.00 MXN</g:price>
+      <g:price>4779.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4005010058</g:mpn>
@@ -10481,7 +10481,7 @@
       <link>https://www.emisha.com.mx/refacciones/cubierta-para-impresora-ender-5-max-4005010097/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4005010097.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>6109.00 MXN</g:price>
+      <g:price>6189.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4005010097</g:mpn>
@@ -10495,7 +10495,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-bloque-de-calefaccion-estandar-para-ender-3-s1-4006010039/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4006010039.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>839.00 MXN</g:price>
+      <g:price>849.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4006010039</g:mpn>
@@ -10509,7 +10509,7 @@
       <link>https://www.emisha.com.mx/refacciones/cubierta-superior-para-ender-6-4007010024/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4007010024.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3569.00 MXN</g:price>
+      <g:price>3609.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4007010024</g:mpn>
@@ -10523,7 +10523,7 @@
       <link>https://www.emisha.com.mx/refacciones/cama-de-vidrio-carborundo-235x235x1mm-para-impresora-3d-3007020013/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/3007020013.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>959.00 MXN</g:price>
+      <g:price>979.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3007020013</g:mpn>
@@ -10537,7 +10537,7 @@
       <link>https://www.emisha.com.mx/refacciones/motor-paso-a-paso-42-48-compatible-con-cr-30-y-ender-6-3204120018/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/3204120018.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1319.00 MXN</g:price>
+      <g:price>1339.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3204120018</g:mpn>
@@ -10551,7 +10551,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-para-impresora-ender-3-max-4001030013/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001030013.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1019.00 MXN</g:price>
+      <g:price>1029.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001030013</g:mpn>
@@ -10565,7 +10565,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-base-de-32-bit-para-ender-6-4002020006/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4002020006.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3539.00 MXN</g:price>
+      <g:price>3579.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4002020006</g:mpn>
@@ -10579,7 +10579,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-base-para-ender-3-max-4002020019/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4002020019.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2399.00 MXN</g:price>
+      <g:price>2429.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4002020019</g:mpn>
@@ -10593,7 +10593,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-base-para-ender-7-4002020042/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4002020042.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>3489.00 MXN</g:price>
+      <g:price>3529.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4002020042</g:mpn>
@@ -10607,7 +10607,7 @@
       <link>https://www.emisha.com.mx/refacciones/tarjeta-de-control-para-ender-3s1-4002020048/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4002020048.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2619.00 MXN</g:price>
+      <g:price>2649.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4002020048</g:mpn>
@@ -10621,7 +10621,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-riel-de-guias-lineales-para-impresoras-ender-3-4003010023/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4003010023.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1449.00 MXN</g:price>
+      <g:price>1459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4003010023</g:mpn>
@@ -10649,7 +10649,7 @@
       <link>https://www.emisha.com.mx/refacciones/tubo-de-garganta-de-aleacion-de-cobre-titanio-4004050019/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004050019.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>709.00 MXN</g:price>
+      <g:price>719.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004050019</g:mpn>
@@ -10677,7 +10677,7 @@
       <link>https://www.emisha.com.mx/refacciones/plataforma-de-vidrio-carborundo-para-ender-6-4004090030/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004090030.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1249.00 MXN</g:price>
+      <g:price>1269.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004090030</g:mpn>
@@ -10705,7 +10705,7 @@
       <link>https://www.emisha.com.mx/refacciones/caja-acrilica-para-ender-5-s1-4005010057/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4005010057.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5129.00 MXN</g:price>
+      <g:price>5189.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4005010057</g:mpn>
@@ -10733,7 +10733,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-extrusor-metalico-de-doble-engrane-compatible-4001020010/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001020010.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1579.00 MXN</g:price>
+      <g:price>1599.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001020010</g:mpn>
@@ -10761,7 +10761,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-para-cr-10-v2-2001020318/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/2001020318.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>839.00 MXN</g:price>
+      <g:price>849.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>2001020318</g:mpn>
@@ -10775,7 +10775,7 @@
       <link>https://www.emisha.com.mx/refacciones/tarjeta-de-control-para-cr-10max-4002020003/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4002020003.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>4069.00 MXN</g:price>
+      <g:price>4119.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4002020003</g:mpn>
@@ -10789,7 +10789,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-cama-compatible-con-impresoras-cr-m4-y-cr10-max-4004090101/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4004090101.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2499.00 MXN</g:price>
+      <g:price>2529.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004090101</g:mpn>
@@ -10817,7 +10817,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-para-impresora-sermoon-d3-4001030116/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001030116.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1029.00 MXN</g:price>
+      <g:price>1039.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001030116</g:mpn>
@@ -10859,7 +10859,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-boquilla-de-tornillo-para-impresora-sermoon-d3-2102012506/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/2102012506.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1349.00 MXN</g:price>
+      <g:price>1359.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>2102012506</g:mpn>
@@ -10873,7 +10873,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-boquillas-principal-para-impresora-sermoon-d3-pro-2102012507/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/2102012507.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>1349.00 MXN</g:price>
+      <g:price>1369.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>2102012507</g:mpn>
@@ -10887,7 +10887,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-kit-para-impresoras-sermoon-v1-v1-pro-4001030105/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4001030105.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>479.00 MXN</g:price>
+      <g:price>489.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001030105</g:mpn>
@@ -10901,7 +10901,7 @@
       <link>https://www.emisha.com.mx/refacciones/tarjeta-de-control-sermoon-d1-4002020025/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4002020025.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2979.00 MXN</g:price>
+      <g:price>3019.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4002020025</g:mpn>
@@ -10915,7 +10915,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-tarjeta-de-control-para-impresora-sermoon-d3-pro-2101020227/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/2101020227.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>2439.00 MXN</g:price>
+      <g:price>2469.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>2101020227</g:mpn>
@@ -10943,7 +10943,7 @@
       <link>https://www.emisha.com.mx/refacciones/boquilla-para-impresora-sermoon-d3-pro-3205050220/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/3205050220.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>319.00 MXN</g:price>
+      <g:price>329.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3205050220</g:mpn>
@@ -14597,7 +14597,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-abs-gf-azul-1-75-mm-1-kg-abs-gf-azul/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-ABS-GF-AZUL.webp</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>989.00 MXN</g:price>
+      <g:price>999.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-ABS-GF-AZUL</g:mpn>
@@ -14681,7 +14681,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-azul-1-75-mm-1-kg-petg-azul/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-AZUL</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>849.00 MXN</g:price>
+      <g:price>859.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-AZUL</g:mpn>
@@ -14695,7 +14695,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-cf-azul-industrial-1-75-mm-1-kg-ind/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-CF-AZUL-IND</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>979.00 MXN</g:price>
+      <g:price>989.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-CF-AZUL-IND</g:mpn>
@@ -14709,7 +14709,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-dorado-1-75-mm-1-kg-petg-dorado/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-DORADO</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>849.00 MXN</g:price>
+      <g:price>859.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-DORADO</g:mpn>
@@ -14723,7 +14723,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-naranja-1-75-mm-1-kg-petg-naranja/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-NARANJA</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-NARANJA</g:mpn>
@@ -14737,7 +14737,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-petg-verde-1-75-mm-1-kg-petg-verde/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PETG-VERDE</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>849.00 MXN</g:price>
+      <g:price>859.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PETG-VERDE</g:mpn>
@@ -14765,7 +14765,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-cf-verde-mate-1-75-mm-1-kg-mat/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-CF-VERDE-MAT</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>959.00 MXN</g:price>
+      <g:price>969.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CF-VERDE-MAT</g:mpn>
@@ -14779,7 +14779,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-cmyk-set-multicolor-1-75-pla-cmyk/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-CMYK.webp</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>1919.00 MXN</g:price>
+      <g:price>1949.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-CMYK</g:mpn>
@@ -15017,7 +15017,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-refill-blanco-jade-1-75-mm-1-kg-spl-j/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-PLA-SPL-BLANCO-J</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>449.00 MXN</g:price>
+      <g:price>459.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-SPL-BLANCO-J</g:mpn>
@@ -15031,7 +15031,7 @@
       <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-tpu-para-ams-gris-1-75-mm-1-kg-tpu-ams-gris/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/BAMBULAB-TPU-AMS-GRIS</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>1239.00 MXN</g:price>
+      <g:price>1249.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-TPU-AMS-GRIS</g:mpn>
@@ -15283,7 +15283,7 @@
       <link>https://www.emisha.com.mx/refacciones/motor-xy-compatible-con-p1p-y-p1s-spc008/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/SPC008</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>1449.00 MXN</g:price>
+      <g:price>1469.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>SPC008</g:mpn>
@@ -15297,7 +15297,7 @@
       <link>https://www.emisha.com.mx/refacciones/hotend-ceramica-y-boquilla-compatible-con-creality-hi-4001030150/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/4001030150</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>1129.00 MXN</g:price>
+      <g:price>1149.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001030150</g:mpn>
@@ -15325,7 +15325,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-herramienta-rotatoria-inalambrica-creality-4008060266/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/4008060266</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>1739.00 MXN</g:price>
+      <g:price>1759.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4008060266</g:mpn>
@@ -15353,7 +15353,7 @@
       <link>https://www.emisha.com.mx/refacciones/extrusor-kit-para-impresoras-ender-3-v3-plus-k1-k1-4001020075/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/4001020075</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>2049.00 MXN</g:price>
+      <g:price>2079.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4001020075</g:mpn>
@@ -15381,7 +15381,7 @@
       <link>https://www.emisha.com.mx/refacciones/placa-base-ender-3-neo-4002020057/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/4002020057.webp</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>1639.00 MXN</g:price>
+      <g:price>1659.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4002020057</g:mpn>
@@ -15395,7 +15395,7 @@
       <link>https://www.emisha.com.mx/refacciones/kit-de-cama-pei-para-impresora-sermoon-d3-pro-3205020146/</link>
       <g:image_link>https://catalogo.emisha.com.mx/img/3205020146</g:image_link>
       <g:availability>out_of_stock</g:availability>
-      <g:price>1539.00 MXN</g:price>
+      <g:price>1559.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3205020146</g:mpn>
