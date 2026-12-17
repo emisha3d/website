@@ -90,7 +90,7 @@ Precios en pesos mexicanos con IVA incluido. Ninguna refacción se consigue ni
 se instala sin autorización del cliente: se cotizan aparte y la cotización
 llega por correo. Si el cliente decide no reparar, paga solo el diagnóstico y
 se le devuelve la impresora con el diagnóstico por escrito. El diagnóstico
-tarda de 12 a 36 horas hábiles desde que se recibe el equipo.
+tarda de 1 a 2 días hábiles desde que se recibe el equipo.
 
 Bambu Lab (y otros modelos o marcas que no están en las listas de abajo):
 - Diagnóstico: $300 MXN.
