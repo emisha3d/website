@@ -537,17 +537,17 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Carcasa base para A1 mini — $579 MXN · Compatible: A1 mini · SKU FAS013
 - Carcasa central del cabezal de impresión para serie X2D — $219 MXN · Compatible: X2D · SKU FAE055
 - Carcasa de motor del eje X para A1 — $369 MXN · Compatible: A1 · SKU FAC043-N
-- Carcasa de motor X para A1 — $379 MXN · Compatible: A1 · SKU FAC043
+- Carcasa de motor X para A1 — $389 MXN · Compatible: A1 · SKU FAC043
 - Carcasa delantera compatible con P1P y P1S — $729 MXN · Compatible: P1P, P1S · SKU FAZ003
 - Carcasa superior del gabinete compatible con serie H2 y láser H2 — $3,769 MXN · Compatible: serie H2 · SKU FAS047
-- Carcasa top frame para Bambu Lab H2S — $5,839 MXN · Compatible: H2S · SKU FAS068
+- Carcasa top frame para Bambu Lab H2S — $5,909 MXN · Compatible: H2S · SKU FAS068
 - Carcasa trasera de la pantalla con bisagra para serie X2D — $579 MXN · Compatible: X2D · SKU FAC211
 - Carcasa trasera de la pantalla para serie X1 — $579 MXN · Compatible: serie X1 · SKU DIS004
 - Carcasa trasera de pantalla con bisagra para P2S — $289 MXN · Compatible: P2S · SKU FAC154
 - Carcasa trasera del cabezal compatible con a2l — $309 MXN · SKU FAZ054
 - Carril lineal del eje X para A1 (versión actual) — $2,399 MXN · Compatible: A1 · SKU FAC040-N
 - Carril lineal del eje X para A1 (versión anterior) — $2,369 MXN · Compatible: A1 · SKU FAC040
-- Carril lineal del eje Y para A1 — $1,919 MXN · Compatible: A1 · SKU FAC042
+- Carril lineal del eje Y para A1 — $1,939 MXN · Compatible: A1 · SKU FAC042
 - Carro del cabezal de impresión para serie X2D — $1,089 MXN · Compatible: X2D · SKU FAE057
 - Cinturón X y y para series P2S — $509 MXN · Compatible: P2S · SKU FAC169
 - Cinturón Y para A1 — $469 MXN · Compatible: A1 · SKU FAB007
@@ -703,7 +703,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Kit de componentes del modelo de motor Bambu Lab — $439 MXN · SKU MH005
 - Kit de componentes para pista de canicas Bambu Lab — $439 MXN · SKU MH003
 - Kit de componentes para reloj Bambu Lab — $369 MXN · SKU MH011
-- Kit de conversion para habilitar compatibilidad con módulo láser en impresoras H2D y H2D combo 1 — $21,149 MXN · Compatible: H2D · SKU BAMBULAB-LASER-UPGRADE-KT
+- Kit de conversion para habilitar compatibilidad con módulo láser en impresoras H2D y H2D combo 1 — $21,409 MXN · Compatible: H2D · SKU BAMBULAB-LASER-UPGRADE-KT
 - Kit de hardware cyberbrick para principiantes — $1,449 MXN · SKU B-ZK004
 - Kit de hardware cyberbrick para time-lapse - ZK005 — $659 MXN · SKU B-ZK005
 - Kit de hardware cyberbrick ultimate — $2,539 MXN · SKU B-ZK003
@@ -779,9 +779,9 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Motor Z compatible con H2D — $869 MXN · Compatible: H2D · SKU FAM017
 - Motor Z compatible con P1P, P1S, X1, X1C y X1E — $869 MXN · Compatible: P1P, P1S, X1, X1C, X1E · SKU FAM003
 - Motor Z para A1 mini — $729 MXN · Compatible: A1 mini · SKU FAM007
-- Módulo láser 10 W compatible con H2D combo2 para grabado en madera, acrilico y mas — $11,749 MXN · Compatible: H2D · SKU BAMBULAB-LASER-MODULE-10W
+- Módulo láser 10 W compatible con H2D combo2 para grabado en madera, acrilico y mas — $11,899 MXN · Compatible: H2D · SKU BAMBULAB-LASER-MODULE-10W
 - Módulo láser 24 V para Ender-3 S1 — $3,229 MXN · SKU 4001100015
-- Módulo láser 40 W compatible con H2D combo2 alta potencia para corte y grabado de materiales densos — $35,809 MXN · Compatible: H2D · SKU BAMBULAB-LASER-MODULE-40W
+- Módulo láser 40 W compatible con H2D combo2 alta potencia para corte y grabado de materiales densos — $36,249 MXN · Compatible: H2D · SKU BAMBULAB-LASER-MODULE-40W
 - NFEP Film 6 pcs Photon P1 (Dual color / Dual material release film) — $2,189 MXN · Compatible: serie P1 · SKU ANC-1TG0
 - NFEP Film Mono M5 (5pcs) Anycubic — $1,959 MXN · SKU ANC-1C5J
 - Organizador de tubos para H2D y láser H2D — $289 MXN · Compatible: H2D · SKU FAC138
@@ -926,7 +926,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Rodamientos de pista del eje Y para A1 mini — $349 MXN · Compatible: A1 mini · SKU FAC027
 - Rueda de nivelación de hotbed compatible con series CR y series Ender-3 — $119 MXN · SKU 4004010098
 - Ruedas de nivelación de hotbed compatible con series CR y series Ender — $299 MXN · SKU 3006020036
-- SAA062 — $649 MXN · SKU SAA062
+- SAA062 — $659 MXN · SKU SAA062
 - Screen Protector M7 Pro Anycubic — $259 MXN · SKU ANC-1RFH
 - Sensor de calibración de compensacion de boquilla compatible con H2D y láser H2D — $729 MXN · Compatible: H2D · SKU FAC128
 - Sensor de efecto hall compatible con H2D — $289 MXN · Compatible: H2D · SKU DLB033
@@ -937,7 +937,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Sensor de filamento del extrusor para H2S — $439 MXN · Compatible: H2S · SKU FAC142
 - Sensor de filamentos para impresoras Creality — $649 MXN · SKU 4001090008
 - Sensor de placa de cama caliente compatible con P1P, P1S, X1, X1C y X1E — $289 MXN · Compatible: P1P, P1S, X1, X1C, X1E · SKU FAC005
-- Sensor de puerta compatible con serie X1 — $329 MXN · Compatible: serie X1 · SKU FAC053
+- Sensor de puerta compatible con serie X1 — $339 MXN · Compatible: serie X1 · SKU FAC053
 - Sensor de puerta para serie P2S — $289 MXN · Compatible: P2S · SKU FAC161
 - Sensor de remolino de boquilla (derecha) compatible con H2D y láser H2D — $329 MXN · Compatible: H2D · SKU FAC091
 - Sensor de remolino de boquilla (izquierda) compatible con H2D y láser H2D — $439 MXN · Compatible: H2D · SKU FAC129
@@ -1016,11 +1016,11 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Tubo calefactor para impresora 3D Ender 5 S1 — $289 MXN · SKU 3103010107
 - Tubo de acero inoxidable para impresora 3D Ender 3 Max — $129 MXN · SKU 4004050002
 - Tubo de garganta de aleación de cobre+titanio para CR-10 Smart Pro/Ender-3S1 pr — $709 MXN · SKU 4004050019
-- Tubo de PTFE (alimentación filamento AMS y externo) compatible con H2D — $259 MXN · Compatible: H2D, AMS · SKU FAT010
+- Tubo de PTFE (alimentación filamento AMS y externo) compatible con H2D — $269 MXN · Compatible: H2D, AMS · SKU FAT010
 - Tubo de PTFE (cabezal) compatible con H2D — $289 MXN · Compatible: H2D · SKU FAT009
 - Tubo de PTFE 185 mm*2 + 225 mm*2 (interno) compatible con AMS 2 Pro — $219 MXN · Compatible: AMS 2 Pro · SKU FAT008
 - Tubo de PTFE 195 mm*4 + 230 mm*4 (interno) compatible con AMS 1 — $219 MXN · Compatible: AMS · SKU FAT002-8
-- Tubo de PTFE 263 mm*1 compatible con AMS HT — $259 MXN · Compatible: AMS HT · SKU FAT011
+- Tubo de PTFE 263 mm*1 compatible con AMS HT — $269 MXN · Compatible: AMS HT · SKU FAT011
 - Tubo de PTFE 370 mm*1 + 550 mm*2 (AMS - AMS hub - coupler - cabezal) compatible con P1/X1 — $219 MXN · Compatible: serie P1, X1, AMS · SKU FAT001
 - Tubo de PTFE 530 mm*2 +30 mm*2 (spool- coupler - cabezal) compatible con P1P — $289 MXN · Compatible: P1P · SKU FAT004
 - Tubo de PTFE 580 mm*2 + 700 mm*2 (AMS - impresora) compatible con A1 mini — $289 MXN · Compatible: A1 mini, AMS · SKU FAT006
