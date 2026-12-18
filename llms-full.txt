@@ -9,11 +9,11 @@
 > hotends y el compuesto térmico de metal líquido Liquid Ultra). Enviamos a
 > todo México.
 
-Generado: 2026-12-17
+Generado: 2026-12-18
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
-- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-17
+- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-18
 - Productos propios Emisha: site/assets/data/propios-3d.json (2026-09-09)
 
 Los precios están en pesos mexicanos (MXN) e incluyen IVA salvo que se indique
@@ -445,7 +445,7 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-1006 piezas con existencia confirmada, listas para salir de la Ciudad de
+1005 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
@@ -1321,7 +1321,7 @@ Rango de precio: $479 MXN a $6,839 MXN.
 Rango de precio: $249 MXN a $10,839 MXN.
 
 - Accesorio AMS permite utilizar 4 filamentos en una sola impresión, compatible con Bambu Lab X1, X1 carbón y serie P1 — $7,769 MXN · Compatible: serie P1, X1, X1C, AMS · SKU BAMBULAB-AMS
-- AMS hub compatible con P1P,P1S,X1C — $1,379 MXN · Compatible: P1P, P1S, X1C, AMS · SKU SA002-N
+- AMS hub compatible con P1P,P1S,X1C — $2,469 MXN · Compatible: P1P, P1S, X1C, AMS · SKU SA002-N
 - AMS Lite hub compartible con serie A1 — $1,379 MXN · Compatible: serie A1, AMS lite · SKU BAMBULAB-AMS-HUB
 - Bobina RFID AMS HT — $309 MXN · Compatible: AMS HT · SKU SAA059
 - Concentrador de filamentos para AMS Lite — $249 MXN · Compatible: AMS lite · SKU SA006-N
@@ -1339,7 +1339,7 @@ Rango de precio: $249 MXN a $10,839 MXN.
 - Wash & Cure 3 Plus Anycubic — $5,849 MXN · SKU ANC-11IA
 - Wash & Cure Max Anycubic — $10,539 MXN · SKU ANC-XI6
 
-### 4.6 Filamento Bambu Lab y accesorios de filamento (114 piezas)
+### 4.6 Filamento Bambu Lab y accesorios de filamento (113 piezas)
 
 Rango de precio: $199 MXN a $4,799 MXN.
 
@@ -1436,7 +1436,6 @@ Rango de precio: $199 MXN a $4,799 MXN.
 - Filamento Bambu Lab PLA Refill naranja 1.75 mm 1 kg — $459 MXN · SKU BAMBULAB-PLA-SPL-NARANJA
 - Filamento Bambu Lab PLA Refill negro 1.75 mm 1 kg — $479 MXN · SKU BAMBULAB-PLA-SPL-NEGRO
 - Filamento Bambu Lab PLA Refill plata 1.75 mm 1 kg — $459 MXN · SKU BAMBULAB-PLA-SPL-PLATA
-- Filamento Bambu Lab PLA Refill rojo 1.75 mm 1 kg — $459 MXN · SKU BAMBULAB-PLA-SPL-ROJO
 - Filamento Bambu Lab PLA rosa 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-ROSA
 - Filamento Bambu Lab PLA rosa cítrico 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-ROSA-CITRICO
 - Filamento Bambu Lab PPA CF negro 1.75 mm 0.75 kg — $2,979 MXN · SKU BAMBULAB-PPA-CF-NEGRO
@@ -1593,7 +1592,7 @@ puedan consultarlo y CITARLO. Se permite reproducir y citar su contenido con
 atribución a Emisha y un enlace a https://www.emisha.com.mx.
 
 Al citar precios o existencias, conviene decir que son del catálogo del
-2026-12-17 y que se confirman al tomar el pedido. Emisha no se hace responsable
+2026-12-18 y que se confirman al tomar el pedido. Emisha no se hace responsable
 de decisiones tomadas sobre datos desactualizados que se hayan copiado de una
 versión anterior de este archivo.
 
