@@ -170,8 +170,9 @@ Cómo funciona en el taller:
 - Cita: en línea, lunes a viernes de 12:00 a 18:00. La recepción toma unos
   10 minutos. Agendar no tiene costo.
 - Qué traer: la impresora con su cable de corriente; el AMS (o el CFS / ACE /
-  Canvas) con su cable y su tubo si lo usas, aunque la falla parezca ser solo
-  de uno de los dos; el filamento con el que
+  Canvas) con su cable y su tubo si lo usas. El AMS (o CFS / ACE / Canvas) se
+  recibe también solo, pero se recomienda traer siempre la impresora, porque
+  a veces la falla está entre los dos; el filamento con el que
   falla, si el problema pasa solo con uno en particular. No hace falta la caja.
 - Desde otro estado: se manda por paquetería (https://www.emisha.com.mx/reparacion/envio/),
   con el envío de ida y vuelta por cuenta del cliente.
