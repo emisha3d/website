@@ -9,11 +9,11 @@
 > hotends y el compuesto térmico de metal líquido Liquid Ultra). Enviamos a
 > todo México.
 
-Generado: 2026-12-18
+Generado: 2026-12-20
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
-- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-18
+- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-21
 - Productos propios Emisha: site/assets/data/propios-3d.json (2026-09-09)
 
 Los precios están en pesos mexicanos (MXN) e incluyen IVA salvo que se indique
@@ -446,7 +446,7 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-1005 piezas con existencia confirmada, listas para salir de la Ciudad de
+1004 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
@@ -527,7 +527,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Cable FPC para placa TH compatible con serie P1 — $369 MXN · Compatible: serie P1 · SKU CAB009
 - Cable LED logo compatible con X1, X1C, P1P, P1S y X1E — $369 MXN · Compatible: P1P, P1S, X1, X1C, X1E · SKU CAB013
 - Cable MC a AP compatible con serie P1 — $369 MXN · Compatible: serie P1 · SKU CAB011
-- Cable para AMS Lite de 4 pines — $369 MXN · Compatible: AMS lite · SKU CAB018
+- Cable para AMS Lite de 4 pines — $499 MXN · Compatible: AMS lite · SKU CAB018
 - Cable para cama caliente para A1 mini — $289 MXN · Compatible: A1 mini · SKU CAB017
 - Cable tipo c para serie X2D — $439 MXN · Compatible: X2D · SKU CAB050
 - Cable USB-C compatible con H2D — $579 MXN · Compatible: H2D · SKU CAB037
@@ -1240,7 +1240,7 @@ Rango de precio: $139 MXN a $1,759 MXN.
 - Boquilla de acero inoxidable 0.2 mm compatible con serie A1 — $629 MXN · Compatible: serie A1 · SKU FAH018
 - Boquilla de acero inoxidable 0.2 mm compatible con serie P y X1C — $579 MXN · Compatible: serie P1, X1C · SKU FAH004-N-1
 - Boquilla de acero inoxidable 0.4 mm compatible con serie P y X1C — $549 MXN · Compatible: serie P1, X1C · SKU FAH002-N-1
-- Boquilla de acero inoxidable 0.4 mm compatible serie A1 — $439 MXN · Compatible: serie A1 · SKU FAH007
+- Boquilla de acero inoxidable 0.4 mm compatible serie A1 — $519 MXN · Compatible: serie A1 · SKU FAH007
 - Boquilla de intercambio rápido Unicorn K2P / Creality - 0.4 mm — $499 MXN · SKU 4008030074
 - Boquilla de intercambio rápido Unicorn K2P / Creality Hi - 0.2 mm — $519 MXN · SKU 4008030090
 - Boquilla de intercambio rápido Unicorn K2P / Creality Hi - 0.8 mm — $519 MXN · SKU 4008030091
@@ -1261,7 +1261,7 @@ Rango de precio: $139 MXN a $1,759 MXN.
 - Stainless Steel Nozzle 0.4 mm Kobra 3 Max/Combo Anycubic — $909 MXN · SKU ANC-1O3T
 - Termistor de boquilla para todos los modelos de impresora 3D Ender — $179 MXN · SKU 3005030012
 
-### 4.4 Camas calientes y placas de impresión (51 piezas)
+### 4.4 Camas calientes y placas de impresión (50 piezas)
 
 Rango de precio: $479 MXN a $6,839 MXN.
 
@@ -1311,7 +1311,6 @@ Rango de precio: $479 MXN a $6,839 MXN.
 - Placa PEI lisa compatible con H2D/H2S — $2,459 MXN · Compatible: H2D, H2S · SKU FAP026
 - Placa PEI texturizada compatible con A1 mini — $679 MXN · Compatible: A1 mini · SKU FAP009
 - Placa PEI texturizada compatible con H2D/H2S — $1,829 MXN · Compatible: H2D, H2S · SKU FAP025
-- Placa PEI texturizada compatible con P1/X1/A1 — $1,079 MXN · Compatible: A1, serie P1, X1 · SKU FAP007
 - Placa PEI texturizada para serie A1 mini — $809 MXN · Compatible: serie A1 · SKU FAP012
 - Printing Platform for Photon Mono M7 Max Anycubic — $3,079 MXN · SKU ANC-1UMN
 - Superficie imantada compatible con X1C/P1P/P1S — $679 MXN · Compatible: P1P, P1S, X1C · SKU FAC024
@@ -1593,7 +1592,7 @@ puedan consultarlo y CITARLO. Se permite reproducir y citar su contenido con
 atribución a Emisha y un enlace a https://www.emisha.com.mx.
 
 Al citar precios o existencias, conviene decir que son del catálogo del
-2026-12-18 y que se confirman al tomar el pedido. Emisha no se hace responsable
+2026-12-20 y que se confirman al tomar el pedido. Emisha no se hace responsable
 de decisiones tomadas sobre datos desactualizados que se hayan copiado de una
 versión anterior de este archivo.
 
