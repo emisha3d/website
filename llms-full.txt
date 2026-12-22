@@ -9,11 +9,11 @@
 > hotends y el compuesto térmico de metal líquido Liquid Ultra). Enviamos a
 > todo México.
 
-Generado: 2026-12-20
+Generado: 2026-12-21
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
-- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-21
+- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-22
 - Productos propios Emisha: site/assets/data/propios-3d.json (2026-09-09)
 
 Los precios están en pesos mexicanos (MXN) e incluyen IVA salvo que se indique
@@ -446,14 +446,14 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-1004 piezas con existencia confirmada, listas para salir de la Ciudad de
+973 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
 comprar, porque boquillas y hotends NO son iguales entre las series A1, P1,
 X1 y H2. Emisha no es distribuidor autorizado de Bambu Lab.
 
-### 4.1 Refacciones y piezas de repuesto (648 piezas)
+### 4.1 Refacciones y piezas de repuesto (625 piezas)
 
 Rango de precio: $49 MXN a $80,989 MXN.
 
@@ -467,7 +467,6 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Activated Carbon Filter for AirPure — $409 MXN · SKU ANC-1A80
 - Adaptador de tarjeta SD Sermoon D1/Ender 6 — $159 MXN · SKU 2101030028
 - Adaptador de tubo PTFE 4 en 1 compatible con X2D/P2S/X1/P1/a2l — $289 MXN · Compatible: serie P1, P2S, X1, X2D · SKU FAZ013-N
-- AirPure 2.0 Anycubic — $1,239 MXN · SKU ANC-1N5O
 - Alimentador para AMS HT — $729 MXN · Compatible: AMS HT · SKU SAA054
 - Almohadilla de soporte para base de impresora A1 — $219 MXN · Compatible: A1 · SKU FAZ014-N
 - Anillo inferior de plástico del gabinete compatible con serie H2 — $869 MXN · Compatible: serie H2 · SKU FAS050
@@ -479,7 +478,6 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Anycubic Mono 4K LCD — $3,089 MXN · SKU ANC-1SAF
 - Anycubic Pantalla Touch Photon Mono 4 Ultra 10K — $1,169 MXN · SKU ANC-1SZA
 - AP board para series X1E — $4,939 MXN · Compatible: X1E · SKU DLB001
-- Auto-fill set M7 Pro — $1,959 MXN · SKU ANC-1XJ5
 - Bambu Lab AMS reacondicionado — $7,889 MXN · Compatible: AMS · SKU SA001-R
 - Bambu Lab r1 (preventa) — $80,989 MXN · SKU LM001-P
 - Banda de ejes para impresora Ender-6 — $609 MXN · SKU 2102010117
@@ -535,7 +533,6 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Cadena de cable compatible con P1S y X1C — $509 MXN · Compatible: P1S, X1C · SKU FAZ005
 - Cadena de cable para X1E — $509 MXN · Compatible: X1E · SKU FAC037
 - Cadena para cables compatible con H2D — $579 MXN · Compatible: H2D · SKU FAC098
-- Cadena portacables del extrusor para Bambu Lab P2S y X2D — $839 MXN · Compatible: P2S, X2D · SKU BBL-212Y
 - Cadena portacables para serie H2S — $579 MXN · Compatible: H2S · SKU FAC144
 - Caja acrílica para Ender-5 S1 — $5,189 MXN · SKU 4005010057
 - Caja de accesorios para AMS — $369 MXN · Compatible: AMS · SKU FAC078-C
@@ -673,9 +670,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - FAF019 — $1,309 MXN · SKU FAF019
 - FEP Film for Mono 4, 4 Ultra, Mono 2 Anycubic — $1,849 MXN · SKU ANC-1SQF
 - FEP M7 Max (2pz) Anycubic — $1,979 MXN · SKU ANC-1SQ7
-- Filament Hub 8 Colors Anycubic — $329 MXN · SKU ANC-1XG2
 - Filtros de carbón activado para impresoras Halot Mage Pro — $819 MXN · SKU 4004010239
-- Fresnel Lens Anycubic — $1,279 MXN · SKU ANC-1PO6
 - Fuente de alimentación compatible con a2l — $3,329 MXN · SKU FAZ068
 - Fuente de alimentación conmutada compatible con H2D y láser H2D — $4,059 MXN · Compatible: H2D · SKU FAC121
 - Fuente de alimentación interna (entrada 100-240 V y salida de 24 V) compatible con serie X1 y P1 — $1,959 MXN · Compatible: serie P1, serie X1 · SKU FAC059
@@ -741,8 +736,6 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Kit pantalla LCD para Halot-Sky versión 2022 — $10,609 MXN · SKU 4001150013
 - Kit pantalla para Halot-Sky — $10,639 MXN · SKU 4001150003
 - Kit para principiantes maker — $439 MXN · SKU B-ZC002
-- Kobra 3 Max Motherboard Anycubic — $679 MXN · SKU ANC-1X4S
-- Kobra S1/Kobra 3 Max Strain Gauge — $319 MXN · SKU ANC-1XJY
 - LCD Screen for Photon Mono M7 Pro / Photon Mono M7 — $5,899 MXN · SKU ANC-1708
 - LCD Screen for Photon P1 Anycubic — $7,239 MXN · Compatible: serie P1 · SKU ANC-1UMR
 - LCD Screen Photon Mono M4 Anycubic — $5,999 MXN · SKU ANC-1GEY
@@ -756,9 +749,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Luz LED frontal para P2S — $439 MXN · Compatible: P2S · SKU FAZ048
 - Luz LED frontal para serie X1E — $439 MXN · Compatible: X1E · SKU FAZ012
 - Luz LED lateral izquierda para P2S — $439 MXN · Compatible: P2S · SKU FAZ049
-- M5S Pro LCD Screen — $6,079 MXN · SKU ANC-170D
 - Marcador de área de referencia de la plataforma láser compatible con H2D y H2S — $199 MXN · Compatible: H2D, H2S · SKU SLA008
-- Mono 2 Resin Vat Anycubic — $1,489 MXN · SKU ANC-1FMC
 - Motherboard Halot-Mage Pro — $4,039 MXN · SKU 4002020064
 - Motherboard Kobra 3/Kobra 3 Combo Anycubic — $2,999 MXN · SKU ANC-1KHU
 - Motor a pasos para impresora 3D compatible con series CR y series Ender — $899 MXN · SKU 3005020018
@@ -792,7 +783,6 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Módulo láser 24 V para Ender-3 S1 — $3,269 MXN · SKU 4001100015
 - Módulo láser 40 W compatible con H2D combo2 alta potencia para corte y grabado de materiales densos — $36,249 MXN · Compatible: H2D · SKU BAMBULAB-LASER-MODULE-40W
 - NFEP Film 6 pcs Photon P1 (Dual color / Dual material release film) — $2,189 MXN · Compatible: serie P1 · SKU ANC-1TG0
-- NFEP Film Mono M5 (5pcs) Anycubic — $1,959 MXN · SKU ANC-1C5J
 - Organizador de tubos para H2D y láser H2D — $289 MXN · Compatible: H2D · SKU FAC138
 - P1 Dual Material Kit Anycubic — $7,339 MXN · Compatible: serie P1 · SKU ANC-1N5V
 - Pack de cables para serie P2S y X2D — $589 MXN · Compatible: P2S, X2D · SKU CAB047
@@ -839,17 +829,10 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Paquete de cables para serie X2D — $579 MXN · Compatible: X2D · SKU CAB051
 - Pellets Creality PETG con fibra de vidrio blanco 25 kg — $15,109 MXN · SKU PETG-GF-PELLET-BLANCO
 - Pellets Creality PLA blanco 25 kg — $14,159 MXN · SKU PLA-PELLET-BLANCO
-- Película FEP Photon Mono 4K — $1,529 MXN · SKU ANC-PTY
-- Photon M3 LCD Anycubic — $2,249 MXN · SKU ANC-13KS
-- Photon M3 Max FEP Film Anycubic 13.6 inch (2 pzs) — $1,229 MXN · SKU ANC-191P
 - Photon M3 Max LCD 13.6” 7K Anycubic — $15,779 MXN · SKU ANC-1700
-- Photon M3 Max Resin Vat Anycubic — $3,709 MXN · SKU ANC-1FGY
 - Photon M3 Max Screen Protector (5 pzs) Anycubic — $3,109 MXN · SKU ANC-1C0J
 - Photon M3 Plus Resin Vat Anycubic — $2,499 MXN · SKU ANC-1FMP
-- Photon M3 Premium resin vat — $1,699 MXN · SKU ANC-1FQT
-- Photon M7 Max Screen Protector C Version 0.1 mm Anycubic — $319 MXN · SKU ANC-1UMK
 - Photon P1 (Integrated Release Film) FEP Film Anycubic — $2,629 MXN · Compatible: serie P1 · SKU ANC-1NHW
-- Photon S, M4K, Ultra Resin Vat Alumin 1 — $1,899 MXN · SKU ANC-1FQZ
 - Placa ac bajo voltaje para serie P2S — $869 MXN · Compatible: P2S · SKU DLB053
 - Placa ac LV para P2S — $1,939 MXN · Compatible: P2S · SKU DLB054
 - Placa ac para serie H2 — $2,249 MXN · Compatible: serie H2 · SKU DLB031
@@ -919,15 +902,10 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Porta bobina A1 mini — $189 MXN · Compatible: A1 mini · SKU FAC019
 - Portacarrete y soporte compatible con serie H2 — $369 MXN · Compatible: serie H2 · SKU FAC130
 - Portada para serie P2S — $729 MXN · Compatible: P2S · SKU FAS074
-- Print head PCBA Kobra S1 — $1,289 MXN · SKU ANC-1T1I
 - Puerta de cristal compatible con P1S, X1C y X1E — $1,299 MXN · Compatible: P1S, X1C, X1E · SKU FAS002
 - Puerta frontal de cristal para Bambu Lab H2S — $2,529 MXN · Compatible: H2S · SKU FAS043
 - Puerta frontal de vidrio para P2S — $1,329 MXN · Compatible: P2S · SKU FAS070
 - Resin Vat for Photon Mono M7/M7 Pro Anycubic — $3,259 MXN · SKU ANC-1FGS
-- Resin Vat Mono 4K (2 piezas) — $2,259 MXN · SKU ANC-PTV
-- Resin Vat Photon Mono 4/4 Ultra Anycubic — $1,019 MXN · SKU ANC-1XFQ
-- Resin vat Photon Mono 7 Pro — $5,829 MXN · SKU ANC-1FQK
-- Resin Vat Photon P1 Anycubic — $4,229 MXN · Compatible: serie P1 · SKU ANC-1NHS
 - Resorte de cama caliente para impresora Ender-3 Pro Creality — $49 MXN · SKU 6004010205
 - Revestimiento interior para serie P2S — $1,089 MXN · Compatible: P2S · SKU FAS076
 - Riel de elevación de boquilla compatible con H2D — $1,019 MXN · Compatible: H2D · SKU FAC089
@@ -984,7 +962,6 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Tarjeta ac para serie X2D — alto — $1,019 MXN · Compatible: X2D · SKU DLB072
 - Tarjeta ac para serie X2D — bajo — $1,019 MXN · Compatible: X2D · SKU DLB073
 - Tarjeta ac para series H2 — $1,239 MXN · Compatible: serie H2 · SKU DLB030-V2
-- Tarjeta adaptadora del cabezal (nozzle plate) para Creality Hi — $589 MXN · SKU CRL-2147
 - Tarjeta AP para serie H2S — $6,169 MXN · Compatible: H2S · SKU DLB046
 - Tarjeta AP para serie P1P — $1,449 MXN · Compatible: P1P · SKU DLB009
 - Tarjeta AP para serie X2D — alto — $4,639 MXN · Compatible: X2D · SKU DLB069
@@ -1106,7 +1083,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Ventilador regulador de temperatura de la cámara compatible con X1E — $1,529 MXN · Compatible: X1E · SKU FAF008
 - Vidrio lateral para H2D y H2C — $729 MXN · Compatible: H2D, H2C · SKU FAS041
 
-### 4.2 Hotends, extrusores y cabezales (111 piezas)
+### 4.2 Hotends, extrusores y cabezales (110 piezas)
 
 Rango de precio: $129 MXN a $17,719 MXN.
 
@@ -1202,7 +1179,6 @@ Rango de precio: $129 MXN a $17,719 MXN.
 - Kit extrusor para impresora 3D compatible con series Ender-3 y CR-10 — $589 MXN · SKU 4001020011
 - Kit hotend Ender-7 completo — $3,979 MXN · SKU 4001030084
 - Kobra 3 Kobra 3 V2 Hotend Anycubic — $1,129 MXN · SKU ANC-1GQT
-- Kobra S1 quick release hotend 0.4 mm — $839 MXN · SKU ANC-1T9S
 - Leva del interruptor del extrusor para H2D y láser H2D — $419 MXN · Compatible: H2D · SKU FAC137
 - Placa de conexión del extrusor para serieh2d — $699 MXN · SKU DLB024
 - Placa posterior hotend Ender-3 V2 Ender 5/5 Pro. — $379 MXN · SKU 2102010283
@@ -1222,7 +1198,7 @@ Rango de precio: $129 MXN a $17,719 MXN.
 - Ventilador de enfriamiento para el hotend de X1E — $489 MXN · Compatible: X1E · SKU FAF011-V2
 - Ventilador de refrigeracin del hotend para H2S — $489 MXN · Compatible: H2S · SKU FAH047-V1
 
-### 4.3 Boquillas (34 piezas)
+### 4.3 Boquillas (33 piezas)
 
 Rango de precio: $139 MXN a $1,759 MXN.
 
@@ -1258,16 +1234,14 @@ Rango de precio: $139 MXN a $1,759 MXN.
 - Sensor de calibración de boquilla para serie h2cc — $729 MXN · SKU FAE047
 - Sensor eddy de la boquilla para serie a2l — $439 MXN · SKU FAE067
 - Sensor eddy de la boquilla para serie H2C - derecho — $439 MXN · Compatible: H2C · SKU FAC197-V1
-- Stainless Steel Nozzle 0.4 mm Kobra 3 Max/Combo Anycubic — $909 MXN · SKU ANC-1O3T
 - Termistor de boquilla para todos los modelos de impresora 3D Ender — $179 MXN · SKU 3005030012
 
-### 4.4 Camas calientes y placas de impresión (50 piezas)
+### 4.4 Camas calientes y placas de impresión (47 piezas)
 
 Rango de precio: $479 MXN a $6,839 MXN.
 
 - Build Plate for Photon M3 Anycubic — $959 MXN · SKU ANC-1FHO
 - Build Plate for Photon Mono X, X 6K y M3 Plus Anycubic — $1,389 MXN · SKU ANC-1FHT
-- Build plate Photon Mono 4K — $1,149 MXN · SKU ANC-PTK
 - Cama caliente compatible con A1 — $4,019 MXN · Compatible: A1 · SKU FAC066
 - Cama caliente compatible con A1 mini — $1,219 MXN · Compatible: A1 mini · SKU FAC017-N
 - Cama caliente LV para serie P2S — $2,099 MXN · Compatible: P2S · SKU FAC163
@@ -1298,9 +1272,7 @@ Rango de precio: $479 MXN a $6,839 MXN.
 - Cámara para series H2 — $949 MXN · Compatible: serie H2 · SKU CAM006
 - Cámara toolhead serie H2S — $949 MXN · Compatible: H2S · SKU CAM009
 - Lamina con superficie de galaxia para serie A1 mini — $479 MXN · Compatible: serie A1 · SKU FAP019-N
-- Mono M5 Build Plate Anycubic — $829 MXN · SKU ANC-186P
 - P1 Hollow Steel Build Plate Anycubic — $6,839 MXN · Compatible: serie P1 · SKU ANC-1N5R
-- Photon M3 Max Build Platform Anycubic — $2,889 MXN · SKU ANC-1HSS
 - Placa con efecto estrellada para A1 mini — $479 MXN · Compatible: A1 mini · SKU FAP020-N
 - Placa con superficie de diamante para series A1, X1 y P1 — $679 MXN · Compatible: A1, serie P1, X1 · SKU FAP018-N
 - Placa de efecto fibra de carbono para series A1 mini — $479 MXN · Compatible: A1 mini · SKU FAP021-N
@@ -1316,7 +1288,7 @@ Rango de precio: $479 MXN a $6,839 MXN.
 - Superficie imantada compatible con X1C/P1P/P1S — $679 MXN · Compatible: P1P, P1S, X1C · SKU FAC024
 - Unidad de cama caliente compatible con a2l — $6,779 MXN · SKU FAZ066
 
-### 4.5 AMS y alimentación de filamento (18 piezas)
+### 4.5 AMS y alimentación de filamento (16 piezas)
 
 Rango de precio: $249 MXN a $10,839 MXN.
 
@@ -1336,8 +1308,6 @@ Rango de precio: $249 MXN a $10,839 MXN.
 - Sistema de alimentación automática de filamento con detección inteligente, compatible con múltiples materiales y colores — $9,989 MXN · SKU BAMBULAB-AMS-2-PRO
 - Versión especializada de AMS para materiales de alta temperatura como PC, PA y CF — $5,379 MXN · Compatible: AMS · SKU BAMBULAB-AMS-HT
 - Wash & Cure 3 Anycubic — $3,259 MXN · SKU ANC-11HT
-- Wash & Cure 3 Plus Anycubic — $5,849 MXN · SKU ANC-11IA
-- Wash & Cure Max Anycubic — $10,539 MXN · SKU ANC-XI6
 
 ### 4.6 Filamento Bambu Lab y accesorios de filamento (113 piezas)
 
@@ -1457,16 +1427,15 @@ Rango de precio: $199 MXN a $4,799 MXN.
 - Tope de cortador de filamento izquierdo compatible con H2D — $519 MXN · Compatible: H2D · SKU FAC101
 - Tope del cortador de filamento para P2S — $499 MXN · Compatible: P2S · SKU FAC171
 
-### 4.7 Mantenimiento: filtros, limpiadores y purga (30 piezas)
+### 4.7 Mantenimiento: filtros, limpiadores y purga (29 piezas)
 
-Rango de precio: $169 MXN a $1,769 MXN.
+Rango de precio: $169 MXN a $1,139 MXN.
 
 - 14K Texture Resin Anycubic — $1,069 MXN · SKU ANC-1FDB
 - ABS-Like Resin Pro 2 Anycubic — $869 MXN · SKU ANC-1GM0
 - Aceite lubricante Bambu Lab — $469 MXN · SKU FAZ031
 - Adhesivo para cama de impresión para Ender 3S, Ender 3 Pro, CR-20 y CR-20 Pro — $449 MXN · SKU 3007070029
 - Anycubic ABS Like 3.0 — $869 MXN · SKU ANC-1O29
-- Bio Resin Blue 1 KG Anycubic — $1,769 MXN · SKU ANC-1O4P
 - Canal de purga para serie H2 — $449 MXN · Compatible: serie H2 · SKU FAC123-V1
 - Conducto de purga compatible con serie X1 y P1 — $599 MXN · Compatible: serie P1, serie X1 · SKU FAC023
 - Conducto de purga para H2D — $669 MXN · Compatible: H2D · SKU FAC123
@@ -1592,7 +1561,7 @@ puedan consultarlo y CITARLO. Se permite reproducir y citar su contenido con
 atribución a Emisha y un enlace a https://www.emisha.com.mx.
 
 Al citar precios o existencias, conviene decir que son del catálogo del
-2026-12-20 y que se confirman al tomar el pedido. Emisha no se hace responsable
+2026-12-21 y que se confirman al tomar el pedido. Emisha no se hace responsable
 de decisiones tomadas sobre datos desactualizados que se hayan copiado de una
 versión anterior de este archivo.
 

@@ -4,7 +4,7 @@
     <title>Emisha — filamento, refacciones y placas para impresión 3D</title>
     <link>https://www.emisha.com.mx/tienda/</link>
     <description>Catálogo de Emisha: filamento propio 1.75 mm, hotends, boquillas, placas de impresión y refacciones Bambu Lab. Inventario en Ciudad de México, envío a todo México.</description>
-    <lastBuildDate>2026-12-20</lastBuildDate>
+    <lastBuildDate>2026-12-21</lastBuildDate>
     <item>
       <g:id>EMI-PL-NEO-257</g:id>
       <title><![CDATA[Placa Emisha Neo Ultra Sticky 257 × 257 mm]]></title>
@@ -13499,62 +13499,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>ANC-1XJY</g:id>
-      <title><![CDATA[Kobra S1/Kobra 3 Max Strain Gauge]]></title>
-      <description><![CDATA[Kobra S1/Kobra 3 Max Strain Gauge. la Kobra S1 y la Kobra 3 Max. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/kobra-s1-kobra-3-max-strain-gauge-anc-1xjy/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1XJY.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>319.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1XJY</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1XJ5</g:id>
-      <title><![CDATA[Auto-fill set M7 Pro]]></title>
-      <description><![CDATA[Auto-fill set M7 Pro. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/auto-fill-set-m7pro-anc-1xj5/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1XJ5.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1959.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1XJ5</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1XG2</g:id>
-      <title><![CDATA[Filament Hub 8 Colors Anycubic]]></title>
-      <description><![CDATA[Filament Hub 8 Colors Anycubic. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filament-hub-8-colors-anycubic-anc-1xg2/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1XG2.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>329.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1XG2</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1XFQ</g:id>
-      <title><![CDATA[Resin Vat Photon Mono 4/4 Ultra Anycubic]]></title>
-      <description><![CDATA[Resin Vat Photon Mono 4/4 Ultra Anycubic. la Photon Mono 4. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/resin-vat-photon-mono-4-4-ultra-anycubic-anc-1xfq/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1XFQ.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1019.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1XFQ</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
       <g:id>ANC-1KHU</g:id>
       <title><![CDATA[Motherboard Kobra 3/Kobra 3 Combo Anycubic]]></title>
       <description><![CDATA[Motherboard Kobra 3/Kobra 3 Combo Anycubic. la Kobra3 y la Kobra3 Combo. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -13565,20 +13509,6 @@
       <g:condition>new</g:condition>
       <g:brand>Anycubic</g:brand>
       <g:mpn>ANC-1KHU</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1HSS</g:id>
-      <title><![CDATA[Photon M3 Max Build Platform Anycubic]]></title>
-      <description><![CDATA[Photon M3 Max Build Platform Anycubic. la Photon M3 Max. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/photon-m3-max-build-platform-anycubic-anc-1hss/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1HSS.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>2889.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1HSS</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
@@ -13611,48 +13541,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
     <item>
-      <g:id>ANC-1FQZ</g:id>
-      <title><![CDATA[Photon S, M4K, Ultra Resin Vat Alumin 1]]></title>
-      <description><![CDATA[Photon S, M4K, Ultra Resin Vat Alumin 1. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/photon-s-m4k-ultra-resin-vat-alumin-1-anc-1fqz/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1FQZ.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1899.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1FQZ</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1FQT</g:id>
-      <title><![CDATA[Photon M3 Premium resin vat]]></title>
-      <description><![CDATA[Photon M3 Premium resin vat. la Photon M3 Premium. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/photon-m3-premium-resin-vat-anc-1fqt/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1FQT.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1699.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1FQT</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1FQK</g:id>
-      <title><![CDATA[Resin vat Photon Mono 7 Pro]]></title>
-      <description><![CDATA[Resin vat Photon Mono 7 Pro. la Photon Mono. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/resin-vat-photon-mono-7-pro-anc-1fqk/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1FQK.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>5829.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1FQK</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
       <g:id>ANC-1FMP</g:id>
       <title><![CDATA[Photon M3 Plus Resin Vat Anycubic]]></title>
       <description><![CDATA[Photon M3 Plus Resin Vat Anycubic. la Photon M3 Plus. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -13663,20 +13551,6 @@
       <g:condition>new</g:condition>
       <g:brand>Anycubic</g:brand>
       <g:mpn>ANC-1FMP</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1FMC</g:id>
-      <title><![CDATA[Mono 2 Resin Vat Anycubic]]></title>
-      <description><![CDATA[Mono 2 Resin Vat Anycubic. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/mono-2-resin-vat-anycubic-anc-1fmc/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1FMC.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1489.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1FMC</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
@@ -13709,20 +13583,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
     <item>
-      <g:id>ANC-1FGY</g:id>
-      <title><![CDATA[Photon M3 Max Resin Vat Anycubic]]></title>
-      <description><![CDATA[Photon M3 Max Resin Vat Anycubic. la Photon M3 Max. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/photon-m3-max-resin-vat-anycubic-anc-1fgy/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1FGY.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>3709.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1FGY</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
       <g:id>ANC-1FGS</g:id>
       <title><![CDATA[Resin Vat for Photon Mono M7/M7 Pro Anycubic]]></title>
       <description><![CDATA[Resin Vat for Photon Mono M7/M7 Pro Anycubic. la Photon Mono M7 y la M7 Pro. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -13737,20 +13597,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
     <item>
-      <g:id>ANC-1C5J</g:id>
-      <title><![CDATA[NFEP Film Mono M5 (5pcs) Anycubic]]></title>
-      <description><![CDATA[NFEP Film Mono M5 (5pcs) Anycubic. la Mono M5. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/nfep-film-mono-m5-5pcs-anycubic-anc-1c5j/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1C5J.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1959.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1C5J</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
       <g:id>ANC-1C0J</g:id>
       <title><![CDATA[Photon M3 Max Screen Protector (5 pzs) Anycubic]]></title>
       <description><![CDATA[Photon M3 Max Screen Protector (5 pzs) Anycubic. la Photon M3 Max. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -13761,20 +13607,6 @@
       <g:condition>new</g:condition>
       <g:brand>Anycubic</g:brand>
       <g:mpn>ANC-1C0J</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1X4S</g:id>
-      <title><![CDATA[Kobra 3 Max Motherboard Anycubic]]></title>
-      <description><![CDATA[Kobra 3 Max Motherboard Anycubic. la Kobra 3 Max. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/kobra-3-max-motherboard-anycubic-anc-1x4s/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1X4S.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>679.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1X4S</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
@@ -13835,20 +13667,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
     <item>
-      <g:id>ANC-191P</g:id>
-      <title><![CDATA[Photon M3 Max FEP Film Anycubic 13.6 inch (2 pzs)]]></title>
-      <description><![CDATA[Photon M3 Max FEP Film Anycubic 13.6 inch (2 pzs). la Photon M3 Max. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/photon-m3-max-fep-film-anycubic-13-6-inch-2-pzs-anc-191p/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-191P.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1229.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-191P</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
       <g:id>ANC-18QH</g:id>
       <title><![CDATA[Capacitación Anycubic]]></title>
       <description><![CDATA[Capacitación Anycubic. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -13859,34 +13677,6 @@
       <g:condition>new</g:condition>
       <g:brand>Anycubic</g:brand>
       <g:mpn>ANC-18QH</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-186P</g:id>
-      <title><![CDATA[Mono M5 Build Plate Anycubic]]></title>
-      <description><![CDATA[Mono M5 Build Plate Anycubic. la Mono M5. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/mono-m5-build-plate-anycubic-anc-186p/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-186P.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>829.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-186P</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-170D</g:id>
-      <title><![CDATA[M5S Pro LCD Screen]]></title>
-      <description><![CDATA[M5S Pro LCD Screen. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/m5s-pro-lcd-screen-anc-170d/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-170D.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>6079.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-170D</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
@@ -13933,34 +13723,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
     <item>
-      <g:id>ANC-13KS</g:id>
-      <title><![CDATA[Photon M3 LCD Anycubic]]></title>
-      <description><![CDATA[Photon M3 LCD Anycubic. la Photon M3. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/photon-m3-lcd-anycubic-anc-13ks/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-13KS.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>2249.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-13KS</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-11IA</g:id>
-      <title><![CDATA[Wash & Cure 3 Plus Anycubic]]></title>
-      <description><![CDATA[Wash & Cure 3 Plus Anycubic. la Wash & Cure 3 Plus. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/wash-y-cure-3-plus-anycubic-anc-11ia/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-11IA.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>5849.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-11IA</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
       <g:id>ANC-11HT</g:id>
       <title><![CDATA[Wash & Cure 3 Anycubic]]></title>
       <description><![CDATA[Wash & Cure 3 Anycubic. la Wash & Cure 3. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -13971,62 +13733,6 @@
       <g:condition>new</g:condition>
       <g:brand>Anycubic</g:brand>
       <g:mpn>ANC-11HT</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-XI6</g:id>
-      <title><![CDATA[Wash & Cure Max Anycubic]]></title>
-      <description><![CDATA[Wash & Cure Max Anycubic. la Wash & Cure Max. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/wash-y-cure-max-anycubic-anc-xi6/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-XI6.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>10539.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-XI6</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-PTY</g:id>
-      <title><![CDATA[Película FEP Photon Mono 4K]]></title>
-      <description><![CDATA[Película FEP Photon Mono 4K. la Photon Mono. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/pelicula-fep-photon-mono-4k-anc-pty/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-PTY.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1529.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-PTY</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-PTV</g:id>
-      <title><![CDATA[Resin Vat Mono 4K (2 piezas)]]></title>
-      <description><![CDATA[Resin Vat Mono 4K (2 piezas). Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/resin-vat-mono-4k-2-piezas-anc-ptv/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-PTV.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>2259.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-PTV</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-PTK</g:id>
-      <title><![CDATA[Build plate Photon Mono 4K]]></title>
-      <description><![CDATA[Build plate Photon Mono 4K. la Photon Mono. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/build-plate-photon-mono-4k-anc-ptk/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-PTK.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1149.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-PTK</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
@@ -14059,20 +13765,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
     <item>
-      <g:id>ANC-1UMK</g:id>
-      <title><![CDATA[Photon M7 Max Screen Protector C Version 0.1 mm Anycubic]]></title>
-      <description><![CDATA[Photon M7 Max Screen Protector C Version 0.1 mm Anycubic. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/photon-m7-max-screen-protector-c-version-0-1-mm-anycubic-anc-1umk/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1UMK.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>319.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1UMK</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
       <g:id>ANC-1TG0</g:id>
       <title><![CDATA[NFEP Film 6 pcs Photon P1 (Dual color / Dual material release film)]]></title>
       <description><![CDATA[NFEP Film 6 pcs Photon P1 (Dual color / Dual material release film). la Photon P1. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14083,34 +13775,6 @@
       <g:condition>new</g:condition>
       <g:brand>Anycubic</g:brand>
       <g:mpn>ANC-1TG0</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1T9S</g:id>
-      <title><![CDATA[Kobra S1 quick release hotend 0.4 mm]]></title>
-      <description><![CDATA[Kobra S1 quick release hotend 0.4 mm. la Kobra S1. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/kobra-s1-quick-release-hotend-0-4-mm-anc-1t9s/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1T9S.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>839.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1T9S</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1T1I</g:id>
-      <title><![CDATA[Print head PCBA Kobra S1]]></title>
-      <description><![CDATA[Print head PCBA Kobra S1. la Kobra S1. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/print-head-pcba-kobra-s1-anc-1t1i/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1T1I.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1289.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1T1I</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
@@ -14227,34 +13891,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
     <item>
-      <g:id>ANC-1PO6</g:id>
-      <title><![CDATA[Fresnel Lens Anycubic]]></title>
-      <description><![CDATA[Fresnel Lens Anycubic. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/fresnel-lens-anycubic-anc-1po6/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1PO6.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1279.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1PO6</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1O3T</g:id>
-      <title><![CDATA[Stainless Steel Nozzle 0.4 mm Kobra 3 Max/Combo Anycubic]]></title>
-      <description><![CDATA[Stainless Steel Nozzle 0.4 mm Kobra 3 Max/Combo Anycubic. la Kobra 3 Max. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/stainless-steel-nozzle-0-4-mm-kobra-3-max-combo-anycubic-anc-1o3t/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1O3T.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>909.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1O3T</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
       <g:id>ANC-1NHW</g:id>
       <title><![CDATA[Photon P1 (Integrated Release Film) FEP Film Anycubic]]></title>
       <description><![CDATA[Photon P1 (Integrated Release Film) FEP Film Anycubic. la Photon P1. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14281,20 +13917,6 @@
       <g:mpn>FAH064</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1NHS</g:id>
-      <title><![CDATA[Resin Vat Photon P1 Anycubic]]></title>
-      <description><![CDATA[Resin Vat Photon P1 Anycubic. la Photon P1. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/resin-vat-photon-p1-anycubic-anc-1nhs/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1NHS.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>4229.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1NHS</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
     <item>
       <g:id>FAP014</g:id>
@@ -14353,20 +13975,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
     <item>
-      <g:id>ANC-1N5O</g:id>
-      <title><![CDATA[AirPure 2.0 Anycubic]]></title>
-      <description><![CDATA[AirPure 2.0 Anycubic. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/airpure-2-0-anycubic-anc-1n5o/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1N5O.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1239.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1N5O</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
       <g:id>ANC-1QHA</g:id>
       <title><![CDATA[Water-Wash ABS-Like Resin 3.0 Anycubic]]></title>
       <description><![CDATA[Water-Wash ABS-Like Resin 3.0 Anycubic. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14377,20 +13985,6 @@
       <g:condition>new</g:condition>
       <g:brand>Anycubic</g:brand>
       <g:mpn>ANC-1QHA</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1O4P</g:id>
-      <title><![CDATA[Bio Resin Blue 1 KG Anycubic]]></title>
-      <description><![CDATA[Bio Resin Blue 1 KG Anycubic. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/bio-resin-blue-1-kg-anycubic-anc-1o4p/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1O4P.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>1769.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1O4P</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
@@ -14533,34 +14127,6 @@
       <g:mpn>ANC-P9R</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>BBL-212Y</g:id>
-      <title><![CDATA[Cadena portacables del extrusor para Bambu Lab P2S y X2D]]></title>
-      <description><![CDATA[Cadena portacables del extrusor para Bambu Lab P2S y X2D. la P2S y la X2D. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/cadena-portacables-del-extrusor-para-bambu-lab-p2s-y-x2d-bbl-212y/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BBL-212Y.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>839.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BBL-212Y</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>CRL-2147</g:id>
-      <title><![CDATA[Tarjeta adaptadora del cabezal (nozzle plate) para Creality Hi]]></title>
-      <description><![CDATA[Tarjeta adaptadora del cabezal (nozzle plate) para Creality Hi. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/tarjeta-adaptadora-del-cabezal-nozzle-plate-crl-2147/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/CRL-2147.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>589.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Creality</g:brand>
-      <g:mpn>CRL-2147</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
     <item>
       <g:id>BAMBULAB-ABS-GF-AZUL</g:id>
