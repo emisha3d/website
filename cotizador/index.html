@@ -505,7 +505,7 @@
         </label>
         <label class="checkout__radio">
           <input type="radio" name="entrega" value="envio">
-          <span>Envío a domicilio<small data-envio-texto>Enviamos a todo México.</small></span>
+          <span>Envío a domicilio<small data-envio-texto>FedEx o DHL a todo México. El costo sale con tu código postal.</small></span>
         </label>
       </fieldset>
       <div class="field field--ancho" data-envio-campo hidden>
@@ -536,6 +536,11 @@
         <input id="im-referencias" name="referencias" maxlength="200"
                placeholder="Color de la casa, entre qué calles…">
       </div>
+      <fieldset class="checkout__entrega field--ancho" data-envio-opciones hidden>
+        <legend>Paquetería</legend>
+        <p class="field__hint" data-envio-estado>Llena tu dirección para ver el precio de FedEx y DHL.</p>
+        <div data-envio-lista></div>
+      </fieldset>
       <div class="field field--ancho" data-cotizar-campo hidden>
         <label for="im-comentario">Color y lo que debamos saber (opcional)</label>
         <textarea id="im-comentario" name="comentario" maxlength="1000" rows="3"
@@ -562,7 +567,7 @@
 <script src="../assets/js/preview3d.js?v=b58f16b0" defer></script>
 <script src="../assets/vendor/sentry-browser-11.12.0.min.js" defer></script>
 <script src="../assets/js/sentry-web.js?v=28663bf7" defer></script>
-<script src="../assets/js/cotizador.js?v=699dc42a" defer></script>
+<script src="../assets/js/cotizador.js?v=a77b3e62" defer></script>
 <script src="../assets/js/embudo.js?v=30140e7e" data-embudo="cotizador" defer></script>
 </body>
 </html>

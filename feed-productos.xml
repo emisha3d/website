@@ -8641,6 +8641,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
     <item>
+      <g:id>4001030150</g:id>
+      <title><![CDATA[Hotend cerámica y boquilla compatible con Creality Hi]]></title>
+      <description><![CDATA[Hotend cerámica y boquilla compatible con Creality Hi. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/hotend-ceramica-y-boquilla-compatible-con-creality-hi-4001030150/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/4001030150</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1149.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Creality</g:brand>
+      <g:mpn>4001030150</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
+    </item>
+    <item>
       <g:id>4004010270</g:id>
       <title><![CDATA[Cable Creality 485 para CFS - 100 cm]]></title>
       <description><![CDATA[Cable Creality 485 para CFS - 100 cm. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14855,20 +14869,6 @@
       <g:mpn>SPC008</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>4001030150</g:id>
-      <title><![CDATA[Hotend cerámica y boquilla compatible con Creality Hi]]></title>
-      <description><![CDATA[Hotend cerámica y boquilla compatible con Creality Hi. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/hotend-ceramica-y-boquilla-compatible-con-creality-hi-4001030150/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/4001030150</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>1149.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Creality</g:brand>
-      <g:mpn>4001030150</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
     <item>
       <g:id>4008030073</g:id>

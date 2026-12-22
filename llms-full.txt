@@ -446,7 +446,7 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-973 piezas con existencia confirmada, listas para salir de la Ciudad de
+974 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
@@ -1083,7 +1083,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Ventilador regulador de temperatura de la cámara compatible con X1E — $1,529 MXN · Compatible: X1E · SKU FAF008
 - Vidrio lateral para H2D y H2C — $729 MXN · Compatible: H2D, H2C · SKU FAS041
 
-### 4.2 Hotends, extrusores y cabezales (110 piezas)
+### 4.2 Hotends, extrusores y cabezales (111 piezas)
 
 Rango de precio: $129 MXN a $17,719 MXN.
 
@@ -1124,6 +1124,7 @@ Rango de precio: $129 MXN a $17,719 MXN.
 - Funda de silicón para hotend compatible con a2l — $309 MXN · SKU FAH071
 - Funda de silicón para hotend por inducción de serie H2C — $139 MXN · Compatible: H2C · SKU FAH067
 - Guía de filamento para extrusor dual para series h2cc — $279 MXN · SKU FAE048
+- Hotend cerámica y boquilla compatible con Creality Hi — $1,149 MXN · SKU 4001030150
 - Hotend compatible con series Ender-3 Neo — $1,169 MXN · SKU 4001030111
 - Hotend compatible con Sermoon D1 — $529 MXN · SKU 4001030106
 - Hotend completo con boquilla de acero endurecido 0.4 mm para P1P y P1S — $1,119 MXN · Compatible: P1P, P1S · SKU FAH001-P
