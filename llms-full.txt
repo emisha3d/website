@@ -90,22 +90,23 @@ Precios en pesos mexicanos con IVA incluido. Ninguna refacción se consigue ni
 se instala sin autorización del cliente: se cotizan aparte y la cotización
 llega por correo. Si el cliente decide no reparar, paga solo el diagnóstico y
 se le devuelve la impresora con el diagnóstico por escrito. El diagnóstico
-tarda de 1 a 2 días hábiles desde que se recibe el equipo.
+tarda de 24 a 48 horas (en días hábiles) desde que se recibe
+el equipo.
 
-Bambu Lab (y otros modelos o marcas que no están en las listas de abajo):
-- Diagnóstico: $300 MXN.
-- Mano de obra: $700 MXN sin refacciones.
-- Mano de obra con diagnóstico previo hecho en Emisha: $400 MXN.
-  (Diagnóstico $300 + reparación $400 = los mismos $700 MXN en total.)
+Todas las marcas:
+- Diagnóstico: $400 MXN, que se abona a la reparación.
+- Reparación sin refacciones, Bambu Lab A1 y A1 mini: $1,000 MXN en total
+  ($400 de diagnóstico + $600 de reparación).
+- Reparación sin refacciones, todos los demás modelos y marcas: $1,100 MXN en
+  total ($400 de diagnóstico + $700 de reparación).
+
+Bambu Lab:
 - Modelos: A1, A1 mini, A2L, P1P, P1S, P2S, X1 Carbon, X1E, X2D, H2D,
   H2D Pro, H2S, H2C y H3C, con su AMS. Una página por modelo en
   https://www.emisha.com.mx/reparacion/bambu-lab-<modelo>/ (por ejemplo
   https://www.emisha.com.mx/reparacion/bambu-lab-h2s/) y https://www.emisha.com.mx/reparacion/ams/
 
 Creality, Anycubic y Elegoo:
-- Diagnóstico: $400 MXN, que se abona a la reparación.
-- Reparación sin refacciones: $1,000 MXN en total ($400 de diagnóstico +
-  $600 de reparación).
 - El CFS (Creality), el ACE (Anycubic) o el Canvas (Elegoo) que llega junto
   con su impresora va en el mismo precio.
 - Creality: K1, K1C, K1 Max, K2 Plus, K2 Pro, Hi, Ender-3 V3 (V3, V3 KE y
@@ -121,7 +122,7 @@ Creality, Anycubic y Elegoo:
   https://www.emisha.com.mx/reparacion/elegoo-canvas/
 
 Otros modelos o marcas: se agendan en el mismo calendario con la opción «Otro
-modelo o marca» y llevan los precios de Bambu Lab de arriba.
+modelo o marca»: $1,100 MXN en total sin refacciones.
 
 Tiempo de entrega de la reparación (lo elige el cliente al agendar, por impresora;
 el cargo solo se cobra si se repara):
