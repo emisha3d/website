@@ -80,7 +80,59 @@
         "priceCurrency": "MXN",
         "lowPrice": "399",
         "highPrice": "1999",
-        "offerCount": "4",
+        "offerCount": "5",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Emisha Liquid Ultra 1 g",
+            "sku": "E-LM-U-1GR",
+            "price": "399.00",
+            "priceCurrency": "MXN",
+            "url": "https://www.emisha.com.mx/liquid-ultra/",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          },
+          {
+            "@type": "Offer",
+            "name": "Emisha Liquid Ultra 2 g",
+            "sku": "E-LM-U-2GR",
+            "price": "699.00",
+            "priceCurrency": "MXN",
+            "url": "https://www.emisha.com.mx/liquid-ultra/",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          },
+          {
+            "@type": "Offer",
+            "name": "Emisha Liquid Ultra 5 g",
+            "sku": "E-LM-U-5GR",
+            "price": "1199.00",
+            "priceCurrency": "MXN",
+            "url": "https://www.emisha.com.mx/liquid-ultra/",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          },
+          {
+            "@type": "Offer",
+            "name": "Emisha Liquid Ultra 10 g",
+            "sku": "E-LM-U-10GR",
+            "price": "1999.00",
+            "priceCurrency": "MXN",
+            "url": "https://www.emisha.com.mx/liquid-ultra/",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          },
+          {
+            "@type": "Offer",
+            "name": "Emisha Liquid Ultra Mundial 1 g",
+            "sku": "E-LM-U-1GR-EE",
+            "price": "699.00",
+            "priceCurrency": "MXN",
+            "url": "https://www.emisha.com.mx/liquid-ultra/",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          }
+        ],
         "availability": "https://schema.org/InStock",
         "areaServed": "MX",
         "seller": {
@@ -145,7 +197,7 @@
           "name": "¿Hacen envíos a todo México?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Contamos con inventario aquí en la Ciudad de México y los pedidos salen por MercadoLibre y Amazon, con la cobertura y los tiempos de entrega de cada plataforma. Para mayoreo o distribución, escríbenos por WhatsApp al +52 55 7563 9255."
+            "text": "Sí. Contamos con inventario aquí en la Ciudad de México y enviamos a todo el país. Puedes comprar en esta página, con el envío calculado en el carrito, o por MercadoLibre y Amazon, con la cobertura y los tiempos de entrega de cada plataforma. Para mayoreo o distribución, escríbenos por WhatsApp al +52 55 7563 9255."
           }
         }
       ]
@@ -297,46 +349,52 @@
       </div>
 
       <!-- ══════════════════════════════════════════════════════════════════
-           PRECIOS: actualizar aquí cuando cambien en los marketplaces.
-           Referencia: Amazon México, julio 2026.
+           PRECIOS: son los que cobra nuestro checkout (canal «Sitio web» de
+           CanalPulse). Cambiarlos también en el JSON-LD de arriba; build.sh
+           los compara y para si no coinciden.
            ══════════════════════════════════════════════════════════════════ -->
       <div class="variants">
         <div class="variant">
           <span class="variant__size">1 g</span>
           <span class="variant__price">$399 MXN</span>
           <span class="variant__note">≈ 3 aplicaciones · uso personal</span>
-          <a class="btn btn--ghost btn--sm btn--block" href="https://www.amazon.com.mx/dp/B0G5BDQY38" target="_blank" rel="noopener">Comprar</a>
+          <a class="btn btn--accent btn--sm btn--block" href="../?agregar=E-LM-U-1GR">Agregar al carrito</a>
+          <a style="margin-top:8px" class="btn btn--ghost btn--sm btn--block" href="https://www.amazon.com.mx/dp/B0G5BDQY38" target="_blank" rel="noopener">Ver en Amazon</a>
         </div>
         <div class="variant">
           <span class="variant__size">2 g</span>
           <span class="variant__price">$699 MXN</span>
           <span class="variant__note">≈ 6 aplicaciones</span>
-          <a class="btn btn--ghost btn--sm btn--block" href="https://www.amazon.com.mx/dp/B0GKLW8NRY" target="_blank" rel="noopener">Comprar</a>
+          <a class="btn btn--accent btn--sm btn--block" href="../?agregar=E-LM-U-2GR">Agregar al carrito</a>
+          <a style="margin-top:8px" class="btn btn--ghost btn--sm btn--block" href="https://www.amazon.com.mx/dp/B0GKLW8NRY" target="_blank" rel="noopener">Ver en Amazon</a>
         </div>
         <div class="variant">
           <span class="variant__size">5 g</span>
-          <span class="variant__price">$1,399 MXN</span>
+          <span class="variant__price">$1,199 MXN</span>
           <span class="variant__note">≈ 16 aplicaciones · taller</span>
-          <a class="btn btn--ghost btn--sm btn--block" href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Comprar</a>
+          <a class="btn btn--accent btn--sm btn--block" href="../?agregar=E-LM-U-5GR">Agregar al carrito</a>
+          <a style="margin-top:8px" class="btn btn--ghost btn--sm btn--block" href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Ver en MercadoLibre</a>
         </div>
         <div class="variant">
           <span class="variant__size">10 g</span>
           <span class="variant__price">$1,999 MXN</span>
           <span class="variant__note">≈ 33 aplicaciones · volumen</span>
-          <a class="btn btn--ghost btn--sm btn--block" href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Comprar</a>
+          <a class="btn btn--accent btn--sm btn--block" href="../?agregar=E-LM-U-10GR">Agregar al carrito</a>
+          <a style="margin-top:8px" class="btn btn--ghost btn--sm btn--block" href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Ver en MercadoLibre</a>
         </div>
         <div class="variant variant--feature" id="mundial">
           <span class="pill pill--accent" style="align-self:flex-start;margin-bottom:6px">Edición limitada</span>
           <span class="variant__size">Mundial 1 g</span>
           <span class="variant__price">$699 MXN</span>
           <span class="variant__note">Estuche negro cósmico numerado</span>
-          <a class="btn btn--accent btn--sm btn--block" href="https://www.mercadolibre.com.mx/emisha-liquid-ultra-1g-metal-liquido-alta-conductividad/up/MLMU3402409777?pdp_filters=item_id:MLM4041239714" target="_blank" rel="noopener">Comprar</a>
+          <a class="btn btn--accent btn--sm btn--block" href="../?agregar=E-LM-U-1GR-EE">Agregar al carrito</a>
+          <a style="margin-top:8px" class="btn btn--ghost btn--sm btn--block" href="https://www.mercadolibre.com.mx/emisha-liquid-ultra-1g-metal-liquido-alta-conductividad/up/MLMU3402409777?pdp_filters=item_id:MLM4041239714" target="_blank" rel="noopener">Ver en MercadoLibre</a>
         </div>
       </div>
 
       <p class="muted" style="font-size:.86rem;margin-top:18px">
-        Precios de referencia en pesos mexicanos. El precio final, las promociones y los tiempos
-        de entrega los define cada marketplace al momento de la compra.
+        Precios en pesos mexicanos comprando aquí, en nuestra tienda; el envío se calcula en el
+        carrito. En Amazon y MercadoLibre el precio y la entrega los define cada plataforma.
       </p>
     </div>
   </section>
@@ -599,7 +657,8 @@
         <details>
           <summary>¿Hacen envíos a todo México?</summary>
           <div class="faq__body">
-            <p>Sí. Contamos con inventario aquí en la Ciudad de México y los pedidos salen por
+            <p>Sí. Contamos con inventario aquí en la Ciudad de México y enviamos a todo el
+              país. Puedes comprar en esta página, con el envío calculado en el carrito, o por
               MercadoLibre y Amazon, con la cobertura y los tiempos de entrega de cada
               plataforma.</p>
             <p>Para mayoreo o distribución, escríbenos por
@@ -615,9 +674,10 @@
       <div class="cta-band">
         <span class="eyebrow eyebrow--accent">Disponible ahora</span>
         <h2>En existencia en la CDMX</h2>
-        <p>Compra en el canal que prefieras, con la protección al comprador de cada plataforma.</p>
+        <p>Compra aquí mismo o en el canal que prefieras.</p>
         <div class="hero__cta">
-          <a class="btn btn--accent btn--lg" href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Comprar en MercadoLibre</a>
+          <a class="btn btn--accent btn--lg" href="#comprar">Comprar aquí</a>
+          <a class="btn btn--ghost btn--lg" href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Comprar en MercadoLibre</a>
           <a class="btn btn--ghost btn--lg" href="https://www.amazon.com.mx/s?k=emisha+liquid+ultra" target="_blank" rel="noopener">Comprar en Amazon</a>
         </div>
       </div>
