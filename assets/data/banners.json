@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-23",
+  "actualizado": "2026-12-25",
   "nota": [
     "Las tiras que giran arriba de la tienda. Para cambiarlas no hace falta",
     "tocar código: edita este archivo y publica con ./build.sh --deploy.",
@@ -37,7 +37,7 @@
       "id": "reparacion",
       "eyebrow": "Servicio técnico",
       "titulo": "Reparamos tu impresora 3D",
-      "texto": "Taller propio en CDMX para Bambu Lab, Creality y Anycubic. Reparación desde $700.",
+      "texto": "Taller propio en CDMX para Bambu Lab, Creality y Anycubic. Reparación desde $1,000.",
       "cta": "Agendar reparación",
       "url": "/reparacion/",
       "tono": "tinta",
