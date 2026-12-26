@@ -4,7 +4,7 @@
     <title>Emisha — filamento, refacciones y placas para impresión 3D</title>
     <link>https://www.emisha.com.mx/tienda/</link>
     <description>Catálogo de Emisha: filamento propio 1.75 mm, hotends, boquillas, placas de impresión y refacciones Bambu Lab. Inventario en Ciudad de México, envío a todo México.</description>
-    <lastBuildDate>2026-12-21</lastBuildDate>
+    <lastBuildDate>2026-12-25</lastBuildDate>
     <item>
       <g:id>EMI-PL-NEO-257</g:id>
       <title><![CDATA[Placa Emisha Neo Ultra Sticky 257 × 257 mm]]></title>
@@ -589,6 +589,20 @@
       <g:identifier_exists>no</g:identifier_exists>
       <g:item_group_id>EMI-FIL-WOOD</g:item_group_id>
       <g:product_type>Impresión 3D &gt; Filamento &gt; 1.75 mm</g:product_type>
+    </item>
+    <item>
+      <g:id>EMI-HE-FUNDA-A1</g:id>
+      <title><![CDATA[Funda de silicona para hotend compatible con Bambu Lab A1 y A1 mini]]></title>
+      <description><![CDATA[Funda de silicona para el bloque calefactor del hotend de Bambu Lab A1 y A1 mini. Precio por pieza. Producto Emisha, inventario en Ciudad de México con envío a todo el país.]]></description>
+      <link>https://www.emisha.com.mx/hotends/funda-silicona-a1/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/hotends/funda-silicona-a1.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>10.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Emisha</g:brand>
+      <g:mpn>EMI-HE-FUNDA-A1</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones &gt; Fundas de silicona</g:product_type>
     </item>
     <item>
       <g:id>AFL001</g:id>
@@ -1193,20 +1207,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PLA-AZUL</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA basic azul 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA basic azul 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-azul-1-75-mm-1-kg-pla-azul/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-AZUL.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-AZUL</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-PLA-BAMBU-VERDE</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA Bambu verde 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA Bambu verde 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -1781,34 +1781,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
-      <g:id>BAMBULAB-PLA-NUBE-ALG-DUL</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA nube algodón dulce 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA nube algodón dulce 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-nube-algodon-dulce-1-75-mm-1-kg-alg-dul/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-NUBE-ALG-DUL.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>649.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-NUBE-ALG-DUL</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-PLATEADO</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA basic plateado 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA basic plateado 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-plateado-1-75-mm-1-kg-pla-plateado/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-PLATEADO.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-PLATEADO</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
       <g:id>BAMBULAB-PLA-PURPURA-INDI</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA púrpura índigo 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA púrpura índigo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -1819,20 +1791,6 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-PURPURA-INDI</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-    </item>
-    <item>
-      <g:id>BAMBULAB-PLA-ROJO</g:id>
-      <title><![CDATA[Filamento Bambu Lab PLA basic rojo 1.75 mm 1 kg]]></title>
-      <description><![CDATA[Filamento Bambu Lab PLA basic rojo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-rojo-1-75-mm-1-kg-pla-rojo/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-ROJO.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>519.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Bambu Lab</g:brand>
-      <g:mpn>BAMBULAB-PLA-ROJO</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -3019,7 +2977,7 @@
       <link>https://www.emisha.com.mx/refacciones/correa-xy-compatibles-con-p1p-p1s-x1c-y-x1e-fab001/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAB001.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>509.00 MXN</g:price>
+      <g:price>939.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAB001</g:mpn>
@@ -3103,7 +3061,7 @@
       <link>https://www.emisha.com.mx/refacciones/cinturon-y-para-a1-fab007/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAB007.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>469.00 MXN</g:price>
+      <g:price>289.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAB007</g:mpn>
@@ -5483,7 +5441,7 @@
       <link>https://www.emisha.com.mx/refacciones/boquilla-de-acero-endurecido-0-4-mm-compatible-fah001-n-1/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAH001-N-1.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>579.00 MXN</g:price>
+      <g:price>779.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAH001-N-1</g:mpn>
@@ -9593,6 +9551,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>4001020075</g:id>
+      <title><![CDATA[Extrusor kit para impresoras Ender-3 V3 Plus, K1, K1 Max, K1C]]></title>
+      <description><![CDATA[Extrusor kit para impresoras Ender-3 V3 Plus, K1, K1 Max, K1C. la Ender-3 V3 Plus, la K1, la K1 Max y la K1C. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/extrusor-kit-para-impresoras-ender-3-v3-plus-k1-k1-4001020075/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/4001020075</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2079.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Creality</g:brand>
+      <g:mpn>4001020075</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
+    </item>
+    <item>
       <g:id>FAZ066</g:id>
       <title><![CDATA[Unidad de cama caliente compatible con A2L]]></title>
       <description><![CDATA[Unidad de cama caliente compatible con A2L. la A2L. Refacción original Bambu Lab, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -10979,6 +10951,62 @@
       <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
     <item>
+      <g:id>4004010157</g:id>
+      <title><![CDATA[Película FEP fotopolimerizable Halot-Sky; LD-006; Halot-Lite]]></title>
+      <description><![CDATA[Película FEP fotopolimerizable Halot-Sky; LD-006; Halot-Lite. la Halot-Sky y la Halot-Lite. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/pelicula-fep-fotopolimerizable-halot-sky-ld-006-4004010157/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/4004010157</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>649.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Creality</g:brand>
+      <g:mpn>4004010157</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
+    </item>
+    <item>
+      <g:id>4004080015</g:id>
+      <title><![CDATA[Kit FEP para impresoras Halot Mage Pro]]></title>
+      <description><![CDATA[Kit FEP para impresoras Halot Mage Pro. la Halot Mage Pro. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/kit-fep-para-impresoras-halot-mage-pro-4004080015/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/4004080015</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1139.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Creality</g:brand>
+      <g:mpn>4004080015</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
+    </item>
+    <item>
+      <g:id>4004080017</g:id>
+      <title><![CDATA[Kit film de alta velocidad para impresoras Halot Mage Pro]]></title>
+      <description><![CDATA[Kit film de alta velocidad para impresoras Halot Mage Pro. la Halot Mage Pro. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/kit-film-de-alta-velocidad-para-impresoras-halot-mage-4004080017/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/4004080017</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1059.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Creality</g:brand>
+      <g:mpn>4004080017</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
+    </item>
+    <item>
+      <g:id>400150015</g:id>
+      <title><![CDATA[Kit de pantalla de impresión Halot-Mage/Mage Pro]]></title>
+      <description><![CDATA[Kit de pantalla de impresión Halot-Mage/Mage Pro. la Halot-Mage. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/kit-de-pantalla-de-impresion-halot-mage-mage-pro-400150015/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/400150015</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>6329.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Creality</g:brand>
+      <g:mpn>400150015</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
+    </item>
+    <item>
       <g:id>4001140006</g:id>
       <title><![CDATA[Kit de plataforma de formación para Halot-One Plus]]></title>
       <description><![CDATA[Kit de plataforma de formación para Halot-One Plus. la Halot-One Plus. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -11105,6 +11133,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
     <item>
+      <g:id>4001150018</g:id>
+      <title><![CDATA[Pantalla de impresión compatible con Halot-X1]]></title>
+      <description><![CDATA[Pantalla de impresión compatible con Halot-X1. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/pantalla-de-impresion-compatible-con-halot-x1-4001150018/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/4001150018</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>6909.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Creality</g:brand>
+      <g:mpn>4001150018</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
+    </item>
+    <item>
       <g:id>4002020064</g:id>
       <title><![CDATA[Motherboard Halot-Mage Pro]]></title>
       <description><![CDATA[Motherboard Halot-Mage Pro. la Halot-Mage Pro. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -11129,6 +11171,20 @@
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>4004010241</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
+    </item>
+    <item>
+      <g:id>4004080020</g:id>
+      <title><![CDATA[Película NACF compatible con Halot-X1]]></title>
+      <description><![CDATA[Película NACF compatible con Halot-X1. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/pelicula-nacf-compatible-con-halot-x1-4004080020/</link>
+      <g:image_link>https://catalogo.emisha.com.mx/img/4004080020</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>3659.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Creality</g:brand>
+      <g:mpn>4004080020</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
@@ -13681,20 +13737,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
     <item>
-      <g:id>ANC-18QH</g:id>
-      <title><![CDATA[Capacitación Anycubic]]></title>
-      <description><![CDATA[Capacitación Anycubic. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/capacitacion-anycubic-anc-18qh/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-18QH.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>5119.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-18QH</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
       <g:id>ANC-1708</g:id>
       <title><![CDATA[LCD Screen for Photon Mono M7 Pro / Photon Mono M7]]></title>
       <description><![CDATA[LCD Screen for Photon Mono M7 Pro / Photon Mono M7. la Photon Mono M7 Pro y la Photon Mono M7. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -13859,20 +13901,6 @@
       <g:condition>new</g:condition>
       <g:brand>Anycubic</g:brand>
       <g:mpn>ANC-1RFN</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
-    </item>
-    <item>
-      <g:id>ANC-1RFK</g:id>
-      <title><![CDATA[Extruder Kobra S1 Anycubic]]></title>
-      <description><![CDATA[Extruder Kobra S1 Anycubic. la Kobra S1. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/extruder-kobra-s1-anycubic-anc-1rfk/</link>
-      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-1RFK.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>899.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Anycubic</g:brand>
-      <g:mpn>ANC-1RFK</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
     </item>
@@ -14297,6 +14325,20 @@
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
     <item>
+      <g:id>BAMBULAB-PLA-AZUL</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA basic azul 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA basic azul 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-azul-1-75-mm-1-kg-pla-azul/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-AZUL.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>519.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-AZUL</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
       <g:id>BAMBULAB-PLA-CALABAZA-NAR</g:id>
       <title><![CDATA[Filamento Bambu Lab PLA calabaza naranja 1.75 mm 1 kg]]></title>
       <description><![CDATA[Filamento Bambu Lab PLA calabaza naranja 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14559,6 +14601,48 @@
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>BAMBULAB-PLA-MENTA-LIMA</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-NUBE-ALG-DUL</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA nube algodón dulce 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA nube algodón dulce 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-nube-algodon-dulce-1-75-mm-1-kg-alg-dul/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-NUBE-ALG-DUL.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>649.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-NUBE-ALG-DUL</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-PLATEADO</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA basic plateado 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA basic plateado 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-plateado-1-75-mm-1-kg-pla-plateado/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-PLATEADO.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>519.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-PLATEADO</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
+    </item>
+    <item>
+      <g:id>BAMBULAB-PLA-ROJO</g:id>
+      <title><![CDATA[Filamento Bambu Lab PLA basic rojo 1.75 mm 1 kg]]></title>
+      <description><![CDATA[Filamento Bambu Lab PLA basic rojo 1.75 mm 1 kg. Filamento original Bambu Lab. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/filamento-bambu-lab-pla-basic-rojo-1-75-mm-1-kg-pla-rojo/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/BAMBULAB-PLA-ROJO.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>519.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:mpn>BAMBULAB-PLA-ROJO</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
     </item>
@@ -14913,20 +14997,6 @@
       <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>
     <item>
-      <g:id>4001020075</g:id>
-      <title><![CDATA[Extrusor kit para impresoras Ender-3 V3 Plus, K1, K1 Max, K1C]]></title>
-      <description><![CDATA[Extrusor kit para impresoras Ender-3 V3 Plus, K1, K1 Max, K1C. la Ender-3 V3 Plus, la K1, la K1 Max y la K1C. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/extrusor-kit-para-impresoras-ender-3-v3-plus-k1-k1-4001020075/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/4001020075</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>2079.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Creality</g:brand>
-      <g:mpn>4001020075</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
-    </item>
-    <item>
       <g:id>2101030197</g:id>
       <title><![CDATA[Sensor de límite eje Y para Ender-3 V3 SE Ender-3 V3 KE]]></title>
       <description><![CDATA[Sensor de límite eje Y para Ender-3 V3 SE Ender-3 V3 KE. la Ender-3 V3 SE y la Ender-3 V3 KE. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
@@ -14965,90 +15035,6 @@
       <g:condition>new</g:condition>
       <g:brand>Creality</g:brand>
       <g:mpn>3205020146</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
-    </item>
-    <item>
-      <g:id>4004010157</g:id>
-      <title><![CDATA[Película FEP fotopolimerizable Halot-Sky; LD-006; Halot-Lite]]></title>
-      <description><![CDATA[Película FEP fotopolimerizable Halot-Sky; LD-006; Halot-Lite. la Halot-Sky y la Halot-Lite. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/pelicula-fep-fotopolimerizable-halot-sky-ld-006-4004010157/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/4004010157</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>649.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Creality</g:brand>
-      <g:mpn>4004010157</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
-    </item>
-    <item>
-      <g:id>4004080015</g:id>
-      <title><![CDATA[Kit FEP para impresoras Halot Mage Pro]]></title>
-      <description><![CDATA[Kit FEP para impresoras Halot Mage Pro. la Halot Mage Pro. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/kit-fep-para-impresoras-halot-mage-pro-4004080015/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/4004080015</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>1079.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Creality</g:brand>
-      <g:mpn>4004080015</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
-    </item>
-    <item>
-      <g:id>4004080017</g:id>
-      <title><![CDATA[Kit film de alta velocidad para impresoras Halot Mage Pro]]></title>
-      <description><![CDATA[Kit film de alta velocidad para impresoras Halot Mage Pro. la Halot Mage Pro. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/kit-film-de-alta-velocidad-para-impresoras-halot-mage-4004080017/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/4004080017</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>1059.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Creality</g:brand>
-      <g:mpn>4004080017</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
-    </item>
-    <item>
-      <g:id>400150015</g:id>
-      <title><![CDATA[Kit de pantalla de impresión Halot-Mage/Mage Pro]]></title>
-      <description><![CDATA[Kit de pantalla de impresión Halot-Mage/Mage Pro. la Halot-Mage. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/kit-de-pantalla-de-impresion-halot-mage-mage-pro-400150015/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/400150015</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>6099.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Creality</g:brand>
-      <g:mpn>400150015</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
-    </item>
-    <item>
-      <g:id>4001150018</g:id>
-      <title><![CDATA[Pantalla de impresión compatible con Halot-X1]]></title>
-      <description><![CDATA[Pantalla de impresión compatible con Halot-X1. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/pantalla-de-impresion-compatible-con-halot-x1-4001150018/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/4001150018</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>10349.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Creality</g:brand>
-      <g:mpn>4001150018</g:mpn>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
-    </item>
-    <item>
-      <g:id>4004080020</g:id>
-      <title><![CDATA[Película NACF compatible con Halot-X1]]></title>
-      <description><![CDATA[Película NACF compatible con Halot-X1. Refacción original Creality, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
-      <link>https://www.emisha.com.mx/refacciones/pelicula-nacf-compatible-con-halot-x1-4004080020/</link>
-      <g:image_link>https://catalogo.emisha.com.mx/img/4004080020</g:image_link>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>6019.00 MXN</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>Creality</g:brand>
-      <g:mpn>4004080020</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Creality</g:product_type>
     </item>

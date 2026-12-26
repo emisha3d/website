@@ -145,6 +145,51 @@
           "@type": "Organization",
           "@id": "https://www.emisha.com.mx/#organization",
           "name": "Emisha"
+        },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "MX",
+          "returnPolicyCountry": "MX",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+          "merchantReturnDays": 30,
+          "returnMethod": [
+            "https://schema.org/ReturnByMail",
+            "https://schema.org/ReturnInStore"
+          ],
+          "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility",
+          "refundType": [
+            "https://schema.org/FullRefund",
+            "https://schema.org/ExchangeRefund"
+          ],
+          "itemCondition": "https://schema.org/NewCondition",
+          "merchantReturnLink": "https://www.emisha.com.mx/devoluciones/"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "currency": "MXN",
+            "value": "149.00"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "MX"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 1,
+              "maxValue": 3,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 1,
+              "maxValue": 13,
+              "unitCode": "DAY"
+            }
+          }
         }
       }
     },

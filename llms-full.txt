@@ -9,11 +9,11 @@
 > hotends y el compuesto térmico de metal líquido Liquid Ultra). Enviamos a
 > todo México.
 
-Generado: 2026-12-21
+Generado: 2026-12-25
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
-- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-22
+- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-26
 - Productos propios Emisha: site/assets/data/propios-3d.json (2026-09-09)
 
 Los precios están en pesos mexicanos (MXN) e incluyen IVA salvo que se indique
@@ -446,14 +446,14 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-974 piezas con existencia confirmada, listas para salir de la Ciudad de
+975 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
 comprar, porque boquillas y hotends NO son iguales entre las series A1, P1,
 X1 y H2. Emisha no es distribuidor autorizado de Bambu Lab.
 
-### 4.1 Refacciones y piezas de repuesto (625 piezas)
+### 4.1 Refacciones y piezas de repuesto (630 piezas)
 
 Rango de precio: $49 MXN a $80,989 MXN.
 
@@ -538,7 +538,6 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Caja de accesorios para AMS — $369 MXN · Compatible: AMS · SKU FAC078-C
 - Caja de accesorios para AMS Lite — $369 MXN · Compatible: AMS lite · SKU FAC079-C
 - Camera para serie P1 — $949 MXN · Compatible: serie P1 · SKU CAM002
-- Capacitación Anycubic — $5,119 MXN · SKU ANC-18QH
 - Carcasa base para A1 — $1,469 MXN · Compatible: A1 · SKU FAS021
 - Carcasa base para A1 mini — $579 MXN · Compatible: A1 mini · SKU FAS013
 - Carcasa central del cabezal de impresión para serie X2D — $219 MXN · Compatible: X2D · SKU FAE055
@@ -556,7 +555,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Carril lineal del eje Y para A1 — $1,939 MXN · Compatible: A1 · SKU FAC042
 - Carro del cabezal de impresión para serie X2D — $1,089 MXN · Compatible: X2D · SKU FAE057
 - Cinturón X y y para series P2S — $509 MXN · Compatible: P2S · SKU FAC169
-- Cinturón Y para A1 — $469 MXN · Compatible: A1 · SKU FAB007
+- Cinturón Y para A1 — $289 MXN · Compatible: A1 · SKU FAB007
 - Cinturón Y para A1 mini — $289 MXN · Compatible: A1 mini · SKU FAB004
 - Cinturón Z para A1 — $219 MXN · Compatible: A1 · SKU FAB008
 - Coleccion de kit de componentes de raton inalambrico Bambu Lab — $509 MXN · SKU MH002
@@ -598,7 +597,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Correa del eje Z compatible con a2l — $369 MXN · SKU FAB015
 - Correa X y y para serie H2S — $689 MXN · Compatible: H2S · SKU FAC145
 - Correa XY compatible con H2D — $1,169 MXN · Compatible: H2D · SKU FAB010
-- Correa XY compatibles con P1P, P1S, X1C y X1E — $509 MXN · Compatible: P1P, P1S, X1C, X1E · SKU FAB001
+- Correa XY compatibles con P1P, P1S, X1C y X1E — $939 MXN · Compatible: P1P, P1S, X1C, X1E · SKU FAB001
 - Correa Z / conjunto de polea de sincronización Z compatible con H2D — $369 MXN · Compatible: H2D · SKU FAB011
 - Cortador de filamento compatible con Creality Hi — $589 MXN · SKU 4004010296
 - Cortador de filamento Creality — $769 MXN · SKU 4004010262
@@ -721,6 +720,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Kit de montaje para puerta frontal compatible con P1S y X1C — $779 MXN · Compatible: P1S, X1C · SKU FAS002-A1
 - Kit de nivelación automática compatible con series Ender 3/5 y CR-10 — $1,569 MXN · SKU 4001010026
 - Kit de nivelación automática de cama compatible con series Ender 3/5 y CR-10 — $1,799 MXN · SKU 4001010027
+- Kit de pantalla de impresión Halot-Mage/Mage Pro — $6,329 MXN · SKU 400150015
 - Kit de placa de retroiluminación LED para litofanías — 192x144 mm (4pcs) - KC010 — $579 MXN · SKU B-KC010
 - Kit de placa de retroiluminación LED para litofanías — 96x144 mm (2pcs) - KC009 — $439 MXN · SKU B-KC009
 - Kit de plataforma de formación para Halot-Lite — $2,979 MXN · SKU 4001140005
@@ -733,6 +733,8 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Kit de tornillos compatible con serie A1 y AMS Lite — $439 MXN · Compatible: serie A1, AMS lite · SKU SCR003
 - Kit de tornillos para series H2 — $369 MXN · Compatible: serie H2 · SKU SCR005
 - Kit de ventilación superior automática compatible con H2D — $379 MXN · Compatible: H2D · SKU FAS048
+- Kit FEP para impresoras Halot Mage Pro — $1,139 MXN · SKU 4004080015
+- Kit film de alta velocidad para impresoras Halot Mage Pro — $1,059 MXN · SKU 4004080017
 - Kit pantalla LCD para Halot-Sky versión 2022 — $10,609 MXN · SKU 4001150013
 - Kit pantalla para Halot-Sky — $10,639 MXN · SKU 4001150003
 - Kit para principiantes maker — $439 MXN · SKU B-ZC002
@@ -816,6 +818,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Pantalla de alta resolución compatible con P1P y P1S — $1,019 MXN · Compatible: P1P, P1S · SKU DIS002
 - Pantalla de alta resolución para series X1 — $4,719 MXN · Compatible: X1 · SKU DIS006
 - Pantalla de alta resolución para X1C y X1E — $6,459 MXN · Compatible: X1C, X1E · SKU DIS001
+- Pantalla de impresión compatible con Halot-X1 — $6,909 MXN · Compatible: X1 · SKU 4001150018
 - Pantalla de impresión para Halot-Lite — $8,019 MXN · SKU 4001150005
 - Pantalla LCD original compatible con series Ender 3 — $2,179 MXN · SKU 4001050009
 - Pantalla para serie P2S — $4,059 MXN · Compatible: P2S · SKU DIS009
@@ -829,6 +832,8 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Paquete de cables para serie X2D — $579 MXN · Compatible: X2D · SKU CAB051
 - Pellets Creality PETG con fibra de vidrio blanco 25 kg — $15,109 MXN · SKU PETG-GF-PELLET-BLANCO
 - Pellets Creality PLA blanco 25 kg — $14,159 MXN · SKU PLA-PELLET-BLANCO
+- Película FEP fotopolimerizable Halot-Sky; LD-006; Halot-Lite — $649 MXN · SKU 4004010157
+- Película NACF compatible con Halot-X1 — $3,659 MXN · Compatible: X1 · SKU 4004080020
 - Photon M3 Max LCD 13.6” 7K Anycubic — $15,779 MXN · SKU ANC-1700
 - Photon M3 Max Screen Protector (5 pzs) Anycubic — $3,109 MXN · SKU ANC-1C0J
 - Photon M3 Plus Resin Vat Anycubic — $2,499 MXN · SKU ANC-1FMP
@@ -1113,10 +1118,10 @@ Rango de precio: $129 MXN a $17,719 MXN.
 - Ensamble de calentador de hotend izquierdo compatible con H2D — $979 MXN · Compatible: H2D · SKU FAH028-V1
 - Ensamble de calentamiento del hotend para series A1 — $699 MXN · Compatible: A1 · SKU FAH012
 - Ensamble de engranajes del extrusor compatible con a2l — $689 MXN · SKU FAE062
-- Extruder Kobra S1 Anycubic — $899 MXN · SKU ANC-1RFK
 - Extruder Kobra S1 Max Anycubic — $449 MXN · SKU ANC-1RFN
 - Extrusor auxiliar para serie X2D — $1,399 MXN · Compatible: X2D · SKU FAE049
 - Extrusor kit compatible con Creality Hi — $1,229 MXN · SKU 4001020085
+- Extrusor kit para impresoras Ender-3 V3 Plus, K1, K1 Max, K1C — $2,079 MXN · SKU 4001020075
 - Funda de silicona para hotend compatible con H2D — $209 MXN · Compatible: H2D · SKU FAH022
 - Funda de silicona para hotend de A1 mini y A1 — $189 MXN · Compatible: A1 mini, A1 · SKU FAH006
 - Funda de silicona para hotend P1P, P1S, X1C y X1E — $209 MXN · Compatible: P1P, P1S, X1C, X1E · SKU FAH001-S-3
@@ -1206,7 +1211,7 @@ Rango de precio: $139 MXN a $1,759 MXN.
 - Almohadilla limpiadora de boquilla para P2S — $389 MXN · Compatible: P2S · SKU FAW006
 - Boquilla de 0.4 mm para impresoras CR-10S Pro, CR-10 Max, CR-10S Pro V2 — $219 MXN · SKU 4004020040
 - Boquilla de 0.6 mm compatible con series Ender-3/5 y series CR — $199 MXN · SKU 4004020044
-- Boquilla de acero endurecido 0.4 mm compatible con serie P y X1C — $579 MXN · Compatible: serie P1, X1C · SKU FAH001-N-1
+- Boquilla de acero endurecido 0.4 mm compatible con serie P y X1C — $779 MXN · Compatible: serie P1, X1C · SKU FAH001-N-1
 - Boquilla de acero endurecido 0.4 mm estándar compatible con H2/P2S/X2D/a2l — $929 MXN · Compatible: P2S, X2D, serie H2 · SKU FAH060-V1
 - Boquilla de acero endurecido 0.6 mm compatible con serie P y X1C — $579 MXN · Compatible: serie P1, X1C · SKU FAH005-N-1
 - Boquilla de acero endurecido 0.6 mm compatible serie A1 — $509 MXN · Compatible: serie A1 · SKU FAH020
@@ -1310,7 +1315,7 @@ Rango de precio: $249 MXN a $10,839 MXN.
 - Versión especializada de AMS para materiales de alta temperatura como PC, PA y CF — $5,379 MXN · Compatible: AMS · SKU BAMBULAB-AMS-HT
 - Wash & Cure 3 Anycubic — $3,259 MXN · SKU ANC-11HT
 
-### 4.6 Filamento Bambu Lab y accesorios de filamento (113 piezas)
+### 4.6 Filamento Bambu Lab y accesorios de filamento (109 piezas)
 
 Rango de precio: $199 MXN a $4,799 MXN.
 
@@ -1356,14 +1361,11 @@ Rango de precio: $199 MXN a $4,799 MXN.
 - Filamento Bambu Lab PLA amarillo 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-AMARILLO
 - Filamento Bambu Lab PLA arándano burbuja 1.75 mm 1 kg — $649 MXN · SKU BAMBULAB-PLA-ARANDANO-BUB
 - Filamento Bambu Lab PLA Bambu verde 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-BAMBU-VERDE
-- Filamento Bambu Lab PLA Basic azul 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-AZUL
 - Filamento Bambu Lab PLA Basic blanco jade 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-BLANCO-JADE
 - Filamento Bambu Lab PLA Basic cyan 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-CYAN
 - Filamento Bambu Lab PLA Basic magenta 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-MAGENTA
 - Filamento Bambu Lab PLA Basic morado 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-MORADO
 - Filamento Bambu Lab PLA Basic negro 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-NEGRO
-- Filamento Bambu Lab PLA Basic plateado 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-PLATEADO
-- Filamento Bambu Lab PLA Basic rojo 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-ROJO
 - Filamento Bambu Lab PLA beige 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-BEIGE
 - Filamento Bambu Lab PLA bronce 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-BRONCE
 - Filamento Bambu Lab PLA café 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-CAFE
@@ -1399,7 +1401,6 @@ Rango de precio: $199 MXN a $4,799 MXN.
 - Filamento Bambu Lab PLA metal verde 1.75 mm 1 kg — $929 MXN · SKU BAMBULAB-PLA-METAL-VERDE
 - Filamento Bambu Lab PLA muerdago verde 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-MUERDAGO-VER
 - Filamento Bambu Lab PLA naranja 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-NARANJA
-- Filamento Bambu Lab PLA nube algodon dulce 1.75 mm 1 kg — $649 MXN · SKU BAMBULAB-PLA-NUBE-ALG-DUL
 - Filamento Bambu Lab PLA púrpura indigo 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-PURPURA-INDI
 - Filamento Bambu Lab PLA Refill amarillo 1.75 mm 1 kg — $459 MXN · SKU BAMBULAB-PLA-SPL-AMARILLO
 - Filamento Bambu Lab PLA Refill azul 1.75 mm 1 kg — $459 MXN · SKU BAMBULAB-PLA-SPL-AZUL
@@ -1562,7 +1563,7 @@ puedan consultarlo y CITARLO. Se permite reproducir y citar su contenido con
 atribución a Emisha y un enlace a https://www.emisha.com.mx.
 
 Al citar precios o existencias, conviene decir que son del catálogo del
-2026-12-21 y que se confirman al tomar el pedido. Emisha no se hace responsable
+2026-12-25 y que se confirman al tomar el pedido. Emisha no se hace responsable
 de decisiones tomadas sobre datos desactualizados que se hayan copiado de una
 versión anterior de este archivo.
 
