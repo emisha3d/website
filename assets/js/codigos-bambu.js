@@ -1,1 +1,224 @@
-(function(){"use strict";var E=document.getElementById("cb-form"),u=document.getElementById("cb-codigo"),l=document.getElementById("cb-modelo"),s=document.getElementById("cb-resultado");if(!E||!u||!s)return;var R="/assets/data/codigos-bambu.json",k="525575639255",_={tu:["pill pill--brand pill--dot","Puedes intentarlo t\xFA"],mixto:["pill pill--brand pill--dot","Intenta esto primero"],taller:["pill pill--accent pill--dot","Normalmente es de taller"],aviso:["pill pill--dot","Es un aviso, no una falla"]},C={"03":"general","05":"placa_principal","07":"ams_carga",12:"ams_carga",18:"ams_carga","0C":"vision",10:"archivo",29:"filtro"},m={};if(l)for(var d=0;d<l.options.length;d++)l.options[d].value&&(m[l.options[d].value]=l.options[d].text);var o=null,v=null,h="";function A(){return o?Promise.resolve(o):(v||(v=fetch(R).then(function(e){if(!e.ok)throw new Error("HTTP "+e.status);return e.json()}).then(function(e){return e.porClave={},e.tipos.forEach(function(a,t){e.porClave[a.k]=t}),o=e,e}).catch(function(e){throw v=null,e})),v)}function i(e){return String(e??"").replace(/[&<>"']/g,function(a){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[a]})}function M(e){return e=String(e||"").toUpperCase().replace(/HMS/g,""),e=e.replace(/O/g,"0"),e.replace(/[^0-9A-F]/g,"")}function f(e){return e.replace(/(.{4})(?=.)/g,"$1-")}function I(e){var a=e.slice(0,2),t=parseInt(e.slice(2,4),16),n="ABCDEFGH";if(a==="07"||a==="12"){if(e.slice(2,4)==="FF")return"Carrete externo";if(t>=0&&t<8)return(a==="12"?"AMS lite ":"AMS ")+n[t]}if(a==="18"){if(e.slice(2,4)==="FF")return"Carrete externo";if(t>=0&&t<8)return"AMS HT "+n[t];if(t>=128&&t<136)return"AMS HT "+n[t-128]}return""}function P(e){return e.length===16&&o.h[e]?{code:e,d:o.h[e]}:e.length===8&&o.e[e]?{code:e,d:o.e[e]}:null}function N(e){var a=[],t={};function n(p,b){!t[p]&&a.length<8&&(t[p]=1,a.push({code:p,d:b}))}var r;if(e.length===4)for(r in o.e)r.slice(4)===e&&n(r,o.e[r]);if(e.length>=4){for(r in o.e)r.indexOf(e)===0&&n(r,o.e[r]);for(r in o.h)r.indexOf(e)===0&&n(r,o.h[r])}return a}function H(e){return e[0]>=0?o.t[e[0]]:""}function U(e,a){var t=m[l&&l.value],n="Hola, mi Bambu Lab"+(t?" "+t:"")+" marca el c\xF3digo "+f(e)+(a?": \xAB"+a+"\xBB":"")+".";return"https://wa.me/"+k+"?text="+encodeURIComponent(n)}function T(e,a,t){var n='<div class="cb-cta"><a class="btn btn--accent" href="/reparacion/">Agendar reparaci\xF3n</a><a class="btn btn--ghost" href="'+i(U(e,a))+'" target="_blank" rel="noopener">Preguntar por WhatsApp</a>',r=l&&l.value,p=/^ams_/.test(t)||/^(07|12|18)/.test(e);return p&&(n+='<a class="btn btn--ghost" href="/reparacion/ams/">Reparaci\xF3n de AMS</a>'),r&&m[r]&&(n+='<a class="btn btn--ghost" href="/reparacion/'+i(r)+'/">Reparaci\xF3n de '+i(m[r])+"</a>"),n+"</div>"}function x(e,a,t){var n=o.tipos[a[1]],r=H(a),p=o.mod[e.slice(0,2)]||"M\xF3dulo desconocido",b=I(e),B=_[n.nivel]||_.mixto,O=t&&o.x[e],L=O||n.pag,c='<article class="card cb-card">';return c+='<div class="cb-card__top"><span class="cb-card__code">'+i(f(e))+'</span><span class="'+B[0]+'">'+i(B[1])+"</span></div>",c+='<p class="cb-card__mod"><strong>'+i(n.n)+"</strong> \xB7 "+i(p)+(b?" \xB7 "+i(b):"")+"</p>",t?r?c+='<blockquote class="cb-msg"><p>\xAB'+i(r)+"\xBB</p><cite>Mensaje de Bambu Lab</cite></blockquote>":c+='<p class="muted" style="margin-top:10px">Bambu Lab no publica texto para este c\xF3digo. Abajo va nuestra gu\xEDa para esa parte de la impresora.</p>':c+='<p class="muted" style="margin-top:10px">No encontramos ese c\xF3digo exacto en la lista de Bambu Lab. Revisa que est\xE9 completo; mientras, esta es la gu\xEDa para esa parte de la impresora.</p>',L&&o.pag[L]&&(c+='<a class="cb-pagina" href="/reparacion/fallas/'+i(L)+'/"><small>'+(O?"Tenemos una gu\xEDa para este c\xF3digo":"Gu\xEDa relacionada")+"</small><strong>"+i(o.pag[L])+" \u2192</strong></a>"),c+='<div class="cb-guia"><h3>Qu\xE9 hacer</h3><p class="cb-guia__de">Nuestra gu\xEDa, desde el taller</p><ol>',n.pasos.forEach(function(q){c+="<li>"+i(q)+"</li>"}),c+='</ol><p class="cb-taller">'+i(n.taller)+"</p></div>",c+=T(e,t?r:"",n.k),c+"</article>"}function w(e){var a=C[e.slice(0,2)];return!a||o.porClave[a]==null?null:x(e,[-1,o.porClave[a]],!1)}function j(e,a){var t='<div class="card cb-card"><p><strong>'+i(a)+'</strong></p><ul class="cb-sug">';return e.forEach(function(n){t+='<li><button type="button" data-codigo="'+i(n.code)+'"><code>'+i(f(n.code))+"</code>"+i(H(n.d)||o.tipos[n.d[1]].n)+"</button></li>"}),t+"</ul></div>"}function F(e){try{var a=new URL(location.href);e?a.searchParams.set("codigo",f(e)):a.searchParams.delete("codigo"),a.href!==location.href&&history.replaceState(null,"",a.pathname+a.search+a.hash)}catch{}}function g(e){var a=M(u.value);if(F(a),!a){s.innerHTML="",h="";return}a+"|"+(l&&l.value)===h&&!e||(h=a+"|"+(l&&l.value),A().then(function(){if(M(u.value)===a){var t=P(a);if(t){s.innerHTML=x(t.code,t.d,!0);return}if(a.length<4&&!e){s.innerHTML="";return}var n=a.length<16?N(a):[];if(n.length===1&&(a.length>=8||a.length===4)){s.innerHTML=x(n[0].code,n[0].d,!0);return}if(n.length){s.innerHTML=j(n,a.length===4?"\xBFEs alguno de estos?":"Sigue escribiendo o elige uno:");return}if(a.length===8||a.length===16){var r=w(a);if(r){s.innerHTML=r;return}}e||a.length>=8?s.innerHTML='<div class="card cb-card"><p><strong>No encontramos ese c\xF3digo.</strong></p><p class="muted" style="margin-top:6px">Los c\xF3digos de Bambu Lab tienen 8 d\xEDgitos (como 0300-8008) o 16 (como 0300-0100-0001-0002). Revisa que est\xE9 completo, o m\xE1ndanos foto de la pantalla.</p>'+T(a,"","")+"</div>":s.innerHTML=""}}).catch(function(){s.innerHTML='<div class="card cb-card"><p><strong>No pudimos cargar la lista de c\xF3digos.</strong></p><p class="muted" style="margin-top:6px">Revisa tu conexi\xF3n y vuelve a intentar, o m\xE1ndanos el c\xF3digo por WhatsApp.</p>'+T(a,"","")+"</div>"}))}var S;u.addEventListener("input",function(){clearTimeout(S),S=setTimeout(function(){g(!1)},180)}),u.addEventListener("focus",function(){A().catch(function(){})},{once:!0}),l&&l.addEventListener("change",function(){h="",g(!1)}),E.addEventListener("submit",function(e){e.preventDefault(),g(!0)}),document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-codigo]");!a||a.tagName!=="BUTTON"||(u.value=f(M(a.getAttribute("data-codigo"))),g(!0),s.scrollIntoView({behavior:"smooth",block:"nearest"}))});var y=new URLSearchParams(location.search).get("codigo");y&&(u.value=y,g(!0))})();
+/* ==========================================================================
+   Emisha — buscador de códigos de error de Bambu Lab (/reparacion/codigos/)
+   Los datos (site/assets/data/codigos-bambu.json) salen de
+   herramientas/gen-codigos-bambu.py con la lista pública de Bambu Lab. Se
+   bajan solo cuando alguien va a buscar. ?codigo=0300-8008 abre directo.
+   ========================================================================== */
+(function () {
+  'use strict';
+  var form = document.getElementById('cb-form');
+  var input = document.getElementById('cb-codigo');
+  var modelo = document.getElementById('cb-modelo');
+  var salida = document.getElementById('cb-resultado');
+  if (!form || !input || !salida) return;
+
+  var DATOS_URL = '/assets/data/codigos-bambu.json';
+  var WA = '525575639255';
+  var NIVEL = {
+    tu: ['pill pill--brand pill--dot', 'Puedes intentarlo tú'],
+    mixto: ['pill pill--brand pill--dot', 'Intenta esto primero'],
+    taller: ['pill pill--accent pill--dot', 'Normalmente es de taller'],
+    aviso: ['pill pill--dot', 'Es un aviso, no una falla']
+  };
+  // Si el código no está en la lista: guía según el módulo.
+  var TIPO_POR_MODULO = { '03': 'general', '05': 'placa_principal', '07': 'ams_carga', '12': 'ams_carga',
+    '18': 'ams_carga', '0C': 'vision', '10': 'archivo', '29': 'filtro' };
+  var MODELOS = {};
+  if (modelo) for (var i = 0; i < modelo.options.length; i++) {
+    if (modelo.options[i].value) MODELOS[modelo.options[i].value] = modelo.options[i].text;
+  }
+
+  var datos = null, cargando = null, ultimo = '';
+
+  function cargar() {
+    if (datos) return Promise.resolve(datos);
+    if (!cargando) {
+      cargando = fetch(DATOS_URL).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      }).then(function (d) {
+        d.porClave = {};
+        d.tipos.forEach(function (t, i) { d.porClave[t.k] = i; });
+        datos = d;
+        return d;
+      }).catch(function (e) { cargando = null; throw e; });
+    }
+    return cargando;
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  // «HMS_0300_0100_0001_0002», «0300 8008», «03008008», «0300-8008» → hex en mayúsculas.
+  function normalizar(v) {
+    v = String(v || '').toUpperCase().replace(/HMS/g, '');
+    v = v.replace(/O/g, '0'); // la letra O en lugar del cero
+    return v.replace(/[^0-9A-F]/g, '');
+  }
+
+  function formato(c) { return c.replace(/(.{4})(?=.)/g, '$1-'); }
+
+  function unidad(c) {
+    var m = c.slice(0, 2), u = parseInt(c.slice(2, 4), 16), L = 'ABCDEFGH';
+    if (m === '07' || m === '12') {
+      if (c.slice(2, 4) === 'FF') return 'Carrete externo';
+      if (u >= 0 && u < 8) return (m === '12' ? 'AMS lite ' : 'AMS ') + L[u];
+    }
+    if (m === '18') {
+      if (c.slice(2, 4) === 'FF') return 'Carrete externo';
+      if (u >= 0 && u < 8) return 'AMS HT ' + L[u];
+      if (u >= 0x80 && u < 0x88) return 'AMS HT ' + L[u - 0x80];
+    }
+    return '';
+  }
+
+  function buscar(c) {
+    if (c.length === 16 && datos.h[c]) return { code: c, d: datos.h[c] };
+    if (c.length === 8 && datos.e[c]) return { code: c, d: datos.e[c] };
+    return null;
+  }
+
+  function sugerencias(c) {
+    var out = [], vistos = {};
+    function add(code, d) { if (!vistos[code] && out.length < 8) { vistos[code] = 1; out.push({ code: code, d: d }); } }
+    var k;
+    if (c.length === 4) { // «8008»: errores que terminan así
+      for (k in datos.e) if (k.slice(4) === c) add(k, datos.e[k]);
+    }
+    if (c.length >= 4) {
+      for (k in datos.e) if (k.indexOf(c) === 0) add(k, datos.e[k]);
+      for (k in datos.h) if (k.indexOf(c) === 0) add(k, datos.h[k]);
+    }
+    return out;
+  }
+
+  function texto(d) { return d[0] >= 0 ? datos.t[d[0]] : ''; }
+
+  function enlaceWA(code, msg) {
+    var m = MODELOS[modelo && modelo.value] ;
+    var t = 'Hola, mi Bambu Lab' + (m ? ' ' + m : '') + ' marca el código ' + formato(code) + (msg ? ': «' + msg + '»' : '') + '.';
+    return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t);
+  }
+
+  function ctas(code, msg, tipoK) {
+    var h = '<div class="cb-cta">' +
+      '<a class="btn btn--accent" href="/reparacion/">Agendar reparación</a>' +
+      '<a class="btn btn--ghost" href="' + esc(enlaceWA(code, msg)) + '" target="_blank" rel="noopener">Preguntar por WhatsApp</a>';
+    var m = modelo && modelo.value;
+    var esAms = /^ams_/.test(tipoK) || /^(07|12|18)/.test(code);
+    if (esAms) h += '<a class="btn btn--ghost" href="/reparacion/ams/">Reparación de AMS</a>';
+    if (m && MODELOS[m]) h += '<a class="btn btn--ghost" href="/reparacion/' + esc(m) + '/">Reparación de ' + esc(MODELOS[m]) + '</a>';
+    return h + '</div>';
+  }
+
+  function tarjeta(code, d, exacto) {
+    var tipo = datos.tipos[d[1]];
+    var msg = texto(d);
+    var mod = datos.mod[code.slice(0, 2)] || 'Módulo desconocido';
+    var uni = unidad(code);
+    var niv = NIVEL[tipo.nivel] || NIVEL.mixto;
+    var pagExacta = exacto && datos.x[code];
+    var pag = pagExacta || tipo.pag;
+    var h = '<article class="card cb-card">';
+    h += '<div class="cb-card__top"><span class="cb-card__code">' + esc(formato(code)) + '</span>' +
+      '<span class="' + niv[0] + '">' + esc(niv[1]) + '</span></div>';
+    h += '<p class="cb-card__mod"><strong>' + esc(tipo.n) + '</strong> · ' + esc(mod) + (uni ? ' · ' + esc(uni) : '') + '</p>';
+    if (!exacto) {
+      h += '<p class="muted" style="margin-top:10px">No encontramos ese código exacto en la lista de Bambu Lab. Revisa que esté completo; mientras, esta es la guía para esa parte de la impresora.</p>';
+    } else if (msg) {
+      h += '<blockquote class="cb-msg"><p>«' + esc(msg) + '»</p><cite>Mensaje de Bambu Lab</cite></blockquote>';
+    } else {
+      h += '<p class="muted" style="margin-top:10px">Bambu Lab no publica texto para este código. Abajo va nuestra guía para esa parte de la impresora.</p>';
+    }
+    if (pag && datos.pag[pag]) {
+      h += '<a class="cb-pagina" href="/reparacion/fallas/' + esc(pag) + '/"><small>' +
+        (pagExacta ? 'Tenemos una guía para este código' : 'Guía relacionada') + '</small><strong>' +
+        esc(datos.pag[pag]) + ' →</strong></a>';
+    }
+    h += '<div class="cb-guia"><h3>Qué hacer</h3><p class="cb-guia__de">Nuestra guía, desde el taller</p><ol>';
+    tipo.pasos.forEach(function (p) { h += '<li>' + esc(p) + '</li>'; });
+    h += '</ol><p class="cb-taller">' + esc(tipo.taller) + '</p></div>';
+    h += ctas(code, exacto ? msg : '', tipo.k);
+    return h + '</article>';
+  }
+
+  function tarjetaModulo(code) {
+    var k = TIPO_POR_MODULO[code.slice(0, 2)];
+    if (!k || datos.porClave[k] == null) return null;
+    return tarjeta(code, [-1, datos.porClave[k]], false);
+  }
+
+  function listaSug(sug, titulo) {
+    var h = '<div class="card cb-card"><p><strong>' + esc(titulo) + '</strong></p><ul class="cb-sug">';
+    sug.forEach(function (s) {
+      h += '<li><button type="button" data-codigo="' + esc(s.code) + '"><code>' + esc(formato(s.code)) + '</code>' +
+        esc(texto(s.d) || datos.tipos[s.d[1]].n) + '</button></li>';
+    });
+    return h + '</ul></div>';
+  }
+
+  function actualizarURL(c) {
+    try {
+      var u = new URL(location.href);
+      if (c) u.searchParams.set('codigo', formato(c)); else u.searchParams.delete('codigo');
+      if (u.href !== location.href) history.replaceState(null, '', u.pathname + u.search + u.hash);
+    } catch (e) { /* navegador viejo */ }
+  }
+
+  function pintar(desdeEnvio) {
+    var c = normalizar(input.value);
+    actualizarURL(c);
+    if (!c) { salida.innerHTML = ''; ultimo = ''; return; }
+    if (c + '|' + (modelo && modelo.value) === ultimo && !desdeEnvio) return;
+    ultimo = c + '|' + (modelo && modelo.value);
+    cargar().then(function () {
+      if (normalizar(input.value) !== c) return; // ya escribió otra cosa
+      var r = buscar(c);
+      if (r) { salida.innerHTML = tarjeta(r.code, r.d, true); return; }
+      if (c.length < 4 && !desdeEnvio) { salida.innerHTML = ''; return; }
+      var sug = c.length < 16 ? sugerencias(c) : [];
+      if (sug.length === 1 && (c.length >= 8 || c.length === 4)) { salida.innerHTML = tarjeta(sug[0].code, sug[0].d, true); return; }
+      if (sug.length) {
+        salida.innerHTML = listaSug(sug, c.length === 4 ? '¿Es alguno de estos?' : 'Sigue escribiendo o elige uno:');
+        return;
+      }
+      if (c.length === 8 || c.length === 16) {
+        var t = tarjetaModulo(c);
+        if (t) { salida.innerHTML = t; return; }
+      }
+      if (desdeEnvio || c.length >= 8) {
+        salida.innerHTML = '<div class="card cb-card"><p><strong>No encontramos ese código.</strong></p>' +
+          '<p class="muted" style="margin-top:6px">Los códigos de Bambu Lab tienen 8 dígitos (como 0300-8008) o 16 (como 0300-0100-0001-0002). Revisa que esté completo, o mándanos foto de la pantalla.</p>' +
+          ctas(c, '', '') + '</div>';
+      } else {
+        salida.innerHTML = '';
+      }
+    }).catch(function () {
+      salida.innerHTML = '<div class="card cb-card"><p><strong>No pudimos cargar la lista de códigos.</strong></p>' +
+        '<p class="muted" style="margin-top:6px">Revisa tu conexión y vuelve a intentar, o mándanos el código por WhatsApp.</p>' +
+        ctas(c, '', '') + '</div>';
+    });
+  }
+
+  var espera;
+  input.addEventListener('input', function () {
+    clearTimeout(espera);
+    espera = setTimeout(function () { pintar(false); }, 180);
+  });
+  input.addEventListener('focus', function () { cargar().catch(function () {}); }, { once: true });
+  if (modelo) modelo.addEventListener('change', function () { ultimo = ''; pintar(false); });
+  form.addEventListener('submit', function (e) { e.preventDefault(); pintar(true); });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-codigo]');
+    if (!b || b.tagName !== 'BUTTON') return;
+    input.value = formato(normalizar(b.getAttribute('data-codigo')));
+    pintar(true);
+    salida.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+
+  var inicial = new URLSearchParams(location.search).get('codigo');
+  if (inicial) { input.value = inicial; pintar(true); }
+})();

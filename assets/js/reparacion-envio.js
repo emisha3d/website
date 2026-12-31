@@ -1,2 +1,670 @@
-(function(){"use strict";var F=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?"http://localhost:8787":"https://emisha-checkout.matosic-hrvoje.workers.dev",te=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?"http://localhost:8788":"https://citas.emisha.com.mx",l=document.querySelector("[data-envio-form]");if(!l)return;var r=l.elements,k=document.querySelector("[data-envio-aviso]"),R=l.querySelector("[data-cotizar]"),A=l.querySelector("[data-cotizar-estado]"),B=l.querySelector("[data-opciones]"),D=l.querySelector("[data-opciones-lista]"),g=l.querySelector("[data-pagar]"),T=l.querySelector("[data-cp-estado]"),b=l.querySelector("[data-colonia-sel]"),N=new Intl.NumberFormat("es-MX",{style:"currency",currency:"MXN",maximumFractionDigits:0}),d=null,$="";function s(e,t){if(!e){k.hidden=!0;return}k.className="cita-aviso"+(t?" cita-aviso--"+t:""),k.textContent=e,k.hidden=!1,k.scrollIntoView({behavior:"smooth",block:"center"})}function _(e){return String(e??"").replace(/[&<>"']/g,function(t){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[t]})}var ae=15e3,re=3e4;function j(e){return window.AbortSignal&&AbortSignal.timeout?AbortSignal.timeout(e):void 0}var he=/^https:\/\/([a-z0-9-]+\.)*mercadopago\.com(\.mx)?\//;function V(e){var t=new Error(e);return t.servidor=!0,t}function oe(e,t){return e&&e.servidor?e.message:e&&e.name==="TimeoutError"?"El servidor tard\xF3 demasiado en contestar.":t}var P=5,f=l.querySelector("[data-equipos]"),q=l.querySelector("[data-cajas]"),ne=l.querySelector("[data-agregar-equipo]"),ie=l.querySelector("[data-agregar-caja]"),ge=f.querySelector("[data-equipo]").cloneNode(!0),qe=q.querySelector("[data-caja]").cloneNode(!0),I=0;function ce(e,t){return Array.prototype.slice.call(e.querySelectorAll(t))}function x(){return ce(f,"[data-equipo]")}function y(){return ce(q,"[data-caja]")}function le(e){var t=e.cloneNode(!0);return I++,t.querySelectorAll("[id]").forEach(function(a){a.id=a.id+"-"+I}),t.querySelectorAll("label[for]").forEach(function(a){a.htmlFor=a.htmlFor+"-"+I}),t.querySelectorAll("input, textarea, select").forEach(function(a){a.type==="radio"?(a.checked=!1,a.name=a.name.replace(/-\d+$/,"")+"-"+I):a.value=""}),t}function ue(e){return/^Anycubic /.test(e)?"anycubic":/^Elegoo /.test(e)?"elegoo":/^Creality /.test(e)?"creality":"bambu"}function U(e,t){var a=e.querySelector('[data-marca-radio][value="'+t+'"]');a&&(a.checked=!0);var o=e.querySelector("[data-picker-modelo]");o.hidden=t==="otra",e.querySelectorAll("[data-modelo-radio]").forEach(function(u){var i=!!t&&ue(u.value)!==t;u.closest(".picker__item").classList.toggle("picker__item--modelo-oculto",i),i&&(u.checked=!1)});var n=e.querySelector("[data-modelo-otro-campo]");n.hidden=t!=="otra",e.querySelector("[data-modelo-otro]").required=t==="otra"}function H(e){var t=e.querySelector("[data-marca-radio]:checked");return t?t.value:""}function J(e){var t=e.querySelector("[data-modelo-radio]:checked");return t?t.value:""}function L(){var e=x(),t=y();e.forEach(function(a,o){a.querySelector("[data-equipo-num]").textContent=e.length>1?"Impresora "+(o+1):"",a.querySelector("[data-quitar-equipo]").hidden=e.length<2}),t.forEach(function(a,o){a.querySelector("[data-caja-num]").textContent=t.length>1?"Caja "+(o+1):"",a.querySelector("[data-quitar-caja]").hidden=t.length<2}),ne.hidden=e.length>=P,ie.hidden=t.length>=P,l.querySelector("[data-varias-nota]").hidden=e.length<2,l.querySelector("[data-varias-cajas]").hidden=t.length<2}var X=!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);function W(e){e&&(e.classList.add("cfg-paso"),e.setAttribute("data-cfg-oculto",""),e.inert=!0)}function p(e){return!e||!e.hasAttribute("data-cfg-oculto")?!1:(e.removeAttribute("data-cfg-oculto"),e.inert=!1,!0)}function ye(){var e=document.querySelector(".site-header");if(!e)return 0;var t=getComputedStyle(e).position;return t==="sticky"||t==="fixed"?e.getBoundingClientRect().height:0}function E(e,t){e&&requestAnimationFrame(function(){var a=t||e,o=a.getBoundingClientRect().top+window.scrollY-ye()-12;o<=window.scrollY+4||window.scrollTo({top:o,behavior:X?"smooth":"auto"})})}function M(e){return e.querySelector("[data-falla]").closest(".field")}function de(e){W(e.querySelector("[data-picker-modelo]")),W(M(e))}function Se(e){p(e.querySelector("[data-picker-modelo]")),p(M(e))}f.addEventListener("change",function(e){var t=e.target,a=t.closest("[data-equipo]");if(a){if(t.matches("[data-marca-radio]")){if(U(a,t.value),t.value==="otra"){p(M(a));var o=a.querySelector("[data-modelo-otro]");E(o),o.focus({preventScroll:!0});return}var n=a.querySelector("[data-picker-modelo]");E(n,p(n)?t.closest(".picker__item"):null);return}if(t.matches("[data-modelo-radio]")){var u=M(a);E(u,p(u)?t.closest(".picker__item"):null)}}}),f.addEventListener("click",function(e){var t=e.target.closest("[data-quitar-equipo]");t&&(t.closest("[data-equipo]").remove(),L())}),q.addEventListener("click",function(e){var t=e.target.closest("[data-quitar-caja]");t&&(t.closest("[data-caja]").remove(),L(),v())});function se(){var e=le(ge);return U(e,""),de(e),f.appendChild(e),y().length<x().length&&y().length<P&&fe(),L(),e}function fe(){q.appendChild(le(qe)),L(),v()}ne.addEventListener("click",function(){var e=se();e.querySelector("[data-marca-radio]").focus({preventScroll:!0}),E(e)}),ie.addEventListener("click",function(){fe();var e=y();e[e.length-1].querySelector("input").focus()}),L(),de(f.querySelector("[data-equipo]"));var be=l.querySelector("[data-referencia-detalle]");r.referencia.addEventListener("change",function(){be.hidden=!(r.referencia.value==="recomendacion"||r.referencia.value==="otro")});function w(e){b.hidden=!0,r.colonia.hidden=!1,e!=null&&(r.colonia.value=e)}function _e(e){b.innerHTML='<option value="">Elige tu colonia</option>'+e.map(function(t){return"<option>"+_(t)+"</option>"}).join("")+'<option value="__otra__">Otra (escribirla)</option>',b.hidden=!1,r.colonia.hidden=!0,r.colonia.value=""}b.addEventListener("change",function(){if(b.value==="__otra__"){w(""),r.colonia.focus();return}r.colonia.value=b.value,v()});function Ee(){var e=(r.cp.value||"").trim();!/^[0-9]{5}$/.test(e)||e===$||($=e,T.textContent="Buscando\u2026",fetch(F+"/cp?codigo="+e,{signal:j(ae)}).then(function(t){return t.json().then(function(a){return{ok:t.ok,d:a}})}).then(function(t){if(!t.ok){w(),r.ciudad.value=r.estado.value="",T.textContent="Ese c\xF3digo postal no existe en el cat\xE1logo de Correos de M\xE9xico. Rev\xEDsalo: viene en tu recibo de luz o en Google Maps.";return}r.ciudad.value=t.d.municipio,r.estado.value=t.d.estado;var a=t.d.colonias||[];a.length===1?w(a[0]):a.length>1?_e(a):w(),T.textContent=t.d.municipio+", "+t.d.estado}).catch(function(){$="",w(),T.textContent="No pudimos consultar el c\xF3digo postal. Escribe los datos a mano."}))}r.cp.addEventListener("input",function(){v(),/^[0-9]{5}$/.test(r.cp.value.trim())&&Ee()});function v(){d&&(d=null,B.hidden=!0,D.innerHTML="",g.disabled=!0,g.textContent="Pagar gu\xEDa",A.textContent="Cambiaste datos: vuelve a cotizar.")}["colonia","ciudad","estado","valor_mxn"].forEach(function(e){r[e].addEventListener("input",v)}),q.addEventListener("input",v);var S=l.querySelector("[data-asegurar]"),Ce=l.querySelector("[data-seguro-campos]");S.addEventListener("change",function(){Ce.hidden=!S.checked,r.valor_mxn.required=S.checked,v()}),Array.prototype.forEach.call(r.caja_original,function(e){e.addEventListener("change",v)});function ke(){var e=l.querySelector('input[name="caja_original"]:checked');return{quiere:S.checked,valor_mxn:S.checked?parseFloat(r.valor_mxn.value):null,caja_original:!!(e&&e.value==="si")}}function je(){return y().map(function(e){function t(a){return parseFloat(e.querySelector('[data-medida="'+a+'"]').value)}return{peso_kg:t("peso_kg"),largo_cm:t("largo_cm"),ancho_cm:t("ancho_cm"),alto_cm:t("alto_cm")}})}function Y(e){for(var t=0;t<e.length;t++){var a=e[t];if(a&&!a.checkValidity())return a.reportValidity(),a.focus(),!1}return!0}function G(e){return Y(e.map(function(t){return r[t]}))}function xe(){return x().map(function(e){return{modelo:H(e)==="otra"?e.querySelector("[data-modelo-otro]").value.trim()||"Otro":J(e),falla:e.querySelector("[data-falla]").value.trim()}})}R.addEventListener("click",function(){if(s(""),!!Y(q.querySelectorAll("input"))){if(!l.querySelector('input[name="caja_original"]:checked')){s("Dinos si va en su caja original.","error");return}if(!(S.checked&&!G(["valor_mxn"]))&&G(["cp","ciudad","estado"])){if(!r.colonia.value.trim()){s("Elige tu colonia.","error");return}R.disabled=!0,A.textContent="Preguntando a las paqueter\xEDas\u2026 (unos segundos)",fetch(F+"/recoleccion/cotizar",{method:"POST",signal:j(re),headers:{"Content-Type":"application/json"},body:JSON.stringify({direccion:{cp:r.cp.value.trim(),colonia:r.colonia.value.trim(),ciudad:r.ciudad.value.trim(),estado:r.estado.value.trim()},cajas:je(),seguro:ke()})}).then(function(e){return e.json().then(function(t){return{ok:e.ok,d:t}})}).then(function(e){if(!e.ok)throw V(e.d.error||"No pudimos cotizar.");d={cotizacion_id:e.d.cotizacion_id,opciones:e.d.opciones,cp:r.cp.value.trim(),seguro:e.d.seguro};var t=e.d.seguro;D.innerHTML=e.d.opciones.map(function(a,o){var n=a.dias?a.dias===1?"1 d\xEDa":a.dias+" d\xEDas":"";return'<label class="opcion"><input type="radio" name="tarifa" value="'+_(a.id)+'"'+(o===0?" checked":"")+'><span class="opcion__txt"><b>'+_(a.paqueteria)+"</b><small>"+_([a.servicio,n&&"llega en "+n].filter(Boolean).join(" \xB7 "))+"</small>"+(t?"<small>Gu\xEDa "+N.format(a.centavos/100)+" + seguro "+N.format(t.centavos/100)+"</small>":"")+'</span><b class="precio">'+N.format(a.total_centavos/100)+"</b></label>"}).join(""),B.hidden=!1,A.textContent="",Pe(),E(B),g.disabled=!1,K()}).catch(function(e){A.textContent="",s(oe(e,"No pudimos cotizar.")+" Int\xE9ntalo de nuevo o escr\xEDbenos por WhatsApp al 55 7563 9255.","error")}).then(function(){R.disabled=!1})}}});function ve(){if(!d)return null;var e=l.querySelector('input[name="tarifa"]:checked');if(!e)return null;for(var t=0;t<d.opciones.length;t++)if(d.opciones[t].id===e.value)return d.opciones[t];return null}function K(){var e=ve();g.textContent=e?(d.seguro?"Pagar gu\xEDa y seguro \xB7 ":"Pagar gu\xEDa \xB7 ")+N.format(e.total_centavos/100):"Pagar gu\xEDa"}D.addEventListener("change",K);var Q=new URLSearchParams(location.search).get("cita"),pe=null;if(Q&&/^[0-9a-f-]{36}$/.test(Q)){var z=new URLSearchParams(location.search).get("t")||"";fetch(te+"/cita/"+Q+(/^[0-9a-f]{32}$/i.test(z)?"?t="+z:""),{signal:j(ae)}).then(function(e){return e.ok?e.json():null}).then(function(e){if(!(!e||e.estado!=="nueva")){pe={id:e.cita_id,folio:e.folio,llave:/^[0-9a-f]{32}$/i.test(z)?z:void 0},r.nombre.value||(r.nombre.value=e.nombre||"");var t=e.equipos&&e.equipos.length?e.equipos:[{modelo:e.modelo,descripcion:"",tipo_falla:e.tipo_falla}],a=Array.prototype.map.call(f.querySelectorAll("[data-equipo] [data-modelo-radio]"),function(n){return n.value}).filter(function(n,u,i){return i.indexOf(n)===u}).sort(function(n,u){return u.length-n.length});t.slice(0,P).forEach(function(n,u){var i=u===0?f.querySelector("[data-equipo]"):se(),c=String(n.modelo||""),h=a.filter(function(Ie){return c.toLowerCase().indexOf(Ie.toLowerCase())!==-1})[0];U(i,h?ue(h):"otra"),h?i.querySelector('[data-modelo-radio][value="'+h+'"]').checked=!0:i.querySelector("[data-modelo-otro]").value=c.slice(0,50),Se(i);var ee=i.querySelector("[data-falla]");ee.value||(ee.value=[n.tipo_falla,n.descripcion].filter(Boolean).join(". ")+(n.trae_ams||t.length===1&&e.trae_ams?`
-Mando tambi\xE9n el AMS.`:""))});var o=document.createElement("div");o.className="cita-aviso cita-aviso--ok",o.innerHTML="Vas a mandar por paqueter\xEDa la impresora de tu cita <b>"+_(e.folio)+"</b>. Ya no tienes que venir el "+_(e.fecha_legible)+"; tu cita queda como tu orden de reparaci\xF3n. Solo falta la caja, tu direcci\xF3n y tus datos.",l.parentNode.insertBefore(o,l)}}).catch(function(){})}function Le(){try{return JSON.parse(localStorage.getItem("emisha-origen-v1"))||void 0}catch{return}}var C=l.querySelector("[data-envio-firma]"),O=(function(){var e=C&&C.querySelector("[data-pad]");if(!e)return null;var t,a=!1,o=0;function n(){var i=e.getBoundingClientRect(),c=window.devicePixelRatio||1;i.width&&(e.width=Math.round(i.width*c),e.height=Math.round(i.height*c),t=e.getContext("2d"),t.scale(c,c),t.lineWidth=2.4,t.lineCap="round",t.lineJoin="round",t.strokeStyle="#0b1f4d",o=0)}function u(i){var c=e.getBoundingClientRect();return[i.clientX-c.left,i.clientY-c.top]}return e.addEventListener("pointerdown",function(i){if((!t||!e.width)&&n(),!!t){i.preventDefault(),e.setPointerCapture(i.pointerId),a=!0;var c=u(i);t.beginPath(),t.moveTo(c[0],c[1]),t.lineTo(c[0]+.1,c[1]+.1),t.stroke()}}),e.addEventListener("pointermove",function(i){if(a){var c=u(i);t.lineTo(c[0],c[1]),t.stroke(),o++}}),["pointerup","pointercancel","pointerleave"].forEach(function(i){e.addEventListener(i,function(){a=!1})}),C.querySelector("[data-pad-borrar]").addEventListener("click",n),"IntersectionObserver"in window?new IntersectionObserver(function(i){i[0].isIntersecting&&!o&&n()}).observe(e):setTimeout(n,0),{vacia:function(){return o<8},png:function(){return e.toDataURL("image/png")}}})();function we(){return O?C.querySelector("[data-acepta-cond]").checked?O.vacia()?["Firma en el recuadro, con el dedo o el mouse.",C.querySelector("[data-pad]")]:null:["Marca que le\xEDste y aceptas las condiciones del servicio.",C.querySelector(".envio-acepta")]:null}function Ae(e){return!O||!e?Promise.resolve():fetch(te+"/envio-firma",{method:"POST",signal:j(8e3),headers:{"Content-Type":"application/json"},body:JSON.stringify({pedido_id:e,cliente:O.png(),acepta:!0,nombre:r.nombre.value.trim()})}).catch(function(){})}l.addEventListener("submit",function(e){e.preventDefault(),s("");var t=ve();if(!t){s("Primero cotiza y elige una paqueter\xEDa.","error");return}for(var a=x(),o=0;o<a.length;o++){var n=a.length>1?" de la impresora "+(o+1):"",u=H(a[o]);if(!u){s("Elige la marca"+n+".","error");return}if(u!=="otra"&&!J(a[o])){s("Elige el modelo"+n+".","error");return}}if(Y(f.querySelectorAll("input:not([type=radio]), textarea"))&&G(["calle","nombre","telefono","correo"])){var i=we();if(i){s(i[0],"error"),i[1]&&i[1].scrollIntoView({behavior:X?"smooth":"auto",block:"center"});return}g.disabled=!0,g.textContent="Abriendo Mercado Pago\u2026",fetch(F+"/recoleccion",{method:"POST",signal:j(re),headers:{"Content-Type":"application/json"},body:JSON.stringify({cotizacion_id:d.cotizacion_id,tarifa_id:t.id,cliente:{nombre:r.nombre.value.trim(),correo:r.correo.value.trim(),telefono:r.telefono.value.trim(),referencia:r.referencia.value,referencia_detalle:r.referencia_detalle.value.trim()},direccion:{calle:r.calle.value.trim(),colonia:r.colonia.value.trim(),cp:r.cp.value.trim(),ciudad:r.ciudad.value.trim(),estado:r.estado.value.trim(),referencias:r.referencias.value.trim()},impresoras:xe(),cita:pe||void 0,origen_web:Le()})}).then(function(c){return c.json().then(function(h){return{ok:c.ok,status:c.status,d:h}})}).then(function(c){if(!c.ok)throw c.status===409&&v(),V(c.d.error||"No pudimos crear el pago.");if(!he.test(String(c.d.url_pago)))throw V("No se pudo abrir Mercado Pago.");try{localStorage.setItem("emisha-ultimo-pedido",c.d.pedido_id)}catch{}var h=c.d.url_pago;return Ae(c.d.pedido_id).then(function(){location.href=h})}).catch(function(c){s(oe(c,"No pudimos crear el pago.")+" Si sigue fallando, escr\xEDbenos por WhatsApp al 55 7563 9255.","error"),g.disabled=!d,K()})}});var m=Array.prototype.filter.call(l.children,function(e){return e.classList.contains("cita-paso")}),Z=Array.prototype.filter.call(l.children,function(e){return e.classList.contains("cita-enviar")})[0];function Te(){for(var e=x(),t=0;t<e.length;t++){var a=e[t],o=e.length>1?" de la impresora "+(t+1):"",n=H(a);if(!n)return["Elige la marca"+o+".",a.querySelector("[data-picker-marca]")];if(n==="otra"&&!a.querySelector("[data-modelo-otro]").value.trim())return["Dinos qu\xE9 marca y modelo es"+o+".",a.querySelector("[data-modelo-otro]")];if(n!=="otra"&&!J(a))return["Elige el modelo"+o+".",a.querySelector("[data-picker-modelo]")];if(a.querySelector("[data-falla]").value.trim().length<5)return["Cu\xE9ntanos qu\xE9 falla tiene"+o+".",a.querySelector("[data-falla]")]}return null}function Ne(){for(var e=q.querySelectorAll("input"),t=0;t<e.length;t++)if(!e[t].checkValidity()){var a=y().length>1?" de la caja "+(y().indexOf(e[t].closest("[data-caja]"))+1):"",o=l.querySelector('label[for="'+e[t].id+'"]');return["Falta "+(o?o.textContent.trim().toLowerCase():"un dato")+a+".",e[t]]}return l.querySelector('input[name="caja_original"]:checked')?S.checked&&!r.valor_mxn.checkValidity()?["Dinos cu\xE1nto vale (de $1,000 a $150,000).",r.valor_mxn]:null:["Dinos si va en su caja original.",l.querySelector(".envio-si-no")]}function me(e,t,a){var o=document.createElement("div");o.className="cfg-seguir",o.innerHTML='<button type="button" class="btn btn--accent">Continuar</button><p class="cfg-falta" aria-live="polite"></p>',e.appendChild(o),o.querySelector("button").addEventListener("click",function(){var n=o.querySelector(".cfg-falta"),u=a();if(u){n.textContent=u[0],u[1]&&(u[1].scrollIntoView({behavior:X?"smooth":"auto",block:"center"}),/^(INPUT|TEXTAREA|SELECT)$/.test(u[1].tagName)&&u[1].focus({preventScroll:!0}));return}n.textContent="",o.setAttribute("data-cfg-usado",""),p(t),E(t)})}function Pe(){m[3]&&p(m[3]),p(Z)}m.length>=4&&Z&&(m.slice(1).concat([Z]).forEach(W),me(m[0],m[1],Te),me(m[1],m[2],Ne))})();
+/* Emisha — /reparacion/envio/: el cliente de fuera de CDMX cotiza y paga la
+   guía para mandarnos su impresora. El worker de checkout cotiza en Skydropx
+   (del domicilio del cliente al taller), cobra con Mercado Pago lo que cobra
+   la paquetería + 15 %, y el taller compra la guía después desde /admin; al
+   cliente le llega el PDF por correo. El precio nunca sale de aquí: el
+   worker cobra lo que él mismo cotizó. */
+(function () {
+  'use strict';
+
+  var API = (/^(localhost|127\.0\.0\.1)$/.test(location.hostname))
+    ? 'http://localhost:8787'
+    : 'https://emisha-checkout.matosic-hrvoje.workers.dev';
+
+  // Las citas viven en el worker de reparaciones (el mismo que usa /reparacion/).
+  var API_CITAS = (/^(localhost|127\.0\.0\.1)$/.test(location.hostname))
+    ? 'http://localhost:8788'
+    : 'https://citas.emisha.com.mx';
+
+  var form = document.querySelector('[data-envio-form]');
+  if (!form) return;
+  var f = form.elements;
+  var aviso = document.querySelector('[data-envio-aviso]');
+  var btnCotizar = form.querySelector('[data-cotizar]');
+  var estadoCot = form.querySelector('[data-cotizar-estado]');
+  var caja = form.querySelector('[data-opciones]');
+  var lista = form.querySelector('[data-opciones-lista]');
+  var btnPagar = form.querySelector('[data-pagar]');
+  var cpEstado = form.querySelector('[data-cp-estado]');
+  var coloniaSel = form.querySelector('[data-colonia-sel]');
+  var mxn = new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN', maximumFractionDigits: 0 });
+
+  var cotizacion = null;   // {cotizacion_id, opciones, cp}
+  var cpUltimo = '';
+
+  function decir(texto, tipo) {
+    if (!texto) { aviso.hidden = true; return; }
+    aviso.className = 'cita-aviso' + (tipo ? ' cita-aviso--' + tipo : '');
+    aviso.textContent = texto;
+    aviso.hidden = false;
+    aviso.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  // Para lo que va dentro de innerHTML (también entre comillas de atributo).
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  // Tope de espera, igual que en la tienda: un «Preguntando…» eterno se ve
+  // como una página rota. Sin AbortSignal.timeout (Safari < 16) va sin tope.
+  var T_LEER = 15000;
+  var T_ENVIAR = 30000;
+  function limite(ms) {
+    return (window.AbortSignal && AbortSignal.timeout) ? AbortSignal.timeout(ms) : undefined;
+  }
+
+  // El botón de pagar solo lleva a Mercado Pago.
+  var URL_MP = /^https:\/\/([a-z0-9-]+\.)*mercadopago\.com(\.mx)?\//;
+
+  // Lo que se le dice al cliente cuando algo falla: el mensaje del worker si
+  // lo hubo (ya viene en español); si no, uno nuestro, nunca el «Failed to
+  // fetch» del navegador.
+  function errorServidor(texto) {
+    var e = new Error(texto);
+    e.servidor = true;
+    return e;
+  }
+  function mensajeDe(e, generico) {
+    if (e && e.servidor) return e.message;
+    if (e && e.name === 'TimeoutError') return 'El servidor tardó demasiado en contestar.';
+    return generico;
+  }
+
+  /* ---------------- Bloques repetibles: impresoras y cajas -------------- */
+  // Hasta 5 de cada uno (el worker pone el mismo tope). El primer bloque es la
+  // plantilla: los demás son copias vacías con ids propios.
+  var MAX = 5;
+  var equiposCont = form.querySelector('[data-equipos]');
+  var cajasCont = form.querySelector('[data-cajas]');
+  var btnOtraImp = form.querySelector('[data-agregar-equipo]');
+  var btnOtraCaja = form.querySelector('[data-agregar-caja]');
+  var plantillaEquipo = equiposCont.querySelector('[data-equipo]').cloneNode(true);
+  var plantillaCaja = cajasCont.querySelector('[data-caja]').cloneNode(true);
+  var serie = 0;
+
+  function bloques(cont, sel) { return Array.prototype.slice.call(cont.querySelectorAll(sel)); }
+  function equipos() { return bloques(equiposCont, '[data-equipo]'); }
+  function cajasBloques() { return bloques(cajasCont, '[data-caja]'); }
+
+  function copia(plantilla) {
+    var b = plantilla.cloneNode(true);
+    serie++;
+    b.querySelectorAll('[id]').forEach(function (el) { el.id = el.id + '-' + serie; });
+    b.querySelectorAll('label[for]').forEach(function (el) { el.htmlFor = el.htmlFor + '-' + serie; });
+    b.querySelectorAll('input, textarea, select').forEach(function (el) {
+      if (el.type === 'radio') {
+        // Cada impresora es su propio grupo de radios: si no, escoger el
+        // modelo de la segunda le quitaría el suyo a la primera.
+        el.checked = false;
+        el.name = el.name.replace(/-\d+$/, '') + '-' + serie;
+      } else el.value = '';
+    });
+    return b;
+  }
+
+  /* Marca → modelo, igual que en /reparacion/: la marca filtra las tarjetas
+     de modelo; «Otra marca» pide el modelo escrito. */
+  function marcaDe(valor) {
+    if (/^Anycubic /.test(valor)) return 'anycubic';
+    if (/^Elegoo /.test(valor)) return 'elegoo';
+    return /^Creality /.test(valor) ? 'creality' : 'bambu';
+  }
+  function ponerMarca(b, marca) {
+    var r = b.querySelector('[data-marca-radio][value="' + marca + '"]');
+    if (r) r.checked = true;
+    var pick = b.querySelector('[data-picker-modelo]');
+    pick.hidden = marca === 'otra';
+    b.querySelectorAll('[data-modelo-radio]').forEach(function (m) {
+      // Sin marca todavía (en gris): todos los modelos, para ver lo que hay.
+      var fuera = !!marca && marcaDe(m.value) !== marca;
+      m.closest('.picker__item').classList.toggle('picker__item--modelo-oculto', fuera);
+      if (fuera) m.checked = false;
+    });
+    var campo = b.querySelector('[data-modelo-otro-campo]');
+    campo.hidden = marca !== 'otra';
+    b.querySelector('[data-modelo-otro]').required = marca === 'otra';
+  }
+  function marcaElegida(b) { var r = b.querySelector('[data-marca-radio]:checked'); return r ? r.value : ''; }
+  function modeloElegido(b) { var r = b.querySelector('[data-modelo-radio]:checked'); return r ? r.value : ''; }
+
+  function numerar() {
+    var eq = equipos(), cj = cajasBloques();
+    eq.forEach(function (b, i) {
+      b.querySelector('[data-equipo-num]').textContent = eq.length > 1 ? 'Impresora ' + (i + 1) : '';
+      b.querySelector('[data-quitar-equipo]').hidden = eq.length < 2;
+    });
+    cj.forEach(function (b, i) {
+      b.querySelector('[data-caja-num]').textContent = cj.length > 1 ? 'Caja ' + (i + 1) : '';
+      b.querySelector('[data-quitar-caja]').hidden = cj.length < 2;
+    });
+    btnOtraImp.hidden = eq.length >= MAX;
+    btnOtraCaja.hidden = cj.length >= MAX;
+    form.querySelector('[data-varias-nota]').hidden = eq.length < 2;
+    form.querySelector('[data-varias-cajas]').hidden = cj.length < 2;
+  }
+
+  /* ---------------- Paso a paso (como /reparacion/) --------------------
+     Lo que todavía no toca se ve en gris y no se puede tocar. Dentro de cada
+     impresora: marca → modelo → falla. Luego los pasos grandes se abren con
+     «Continuar» (impresoras → caja → dirección) y «Tus datos» y el botón de
+     pagar se abren cuando sale la cotización. */
+  var suave = !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function cerrar(el) {
+    if (!el) return;
+    el.classList.add('cfg-paso');
+    el.setAttribute('data-cfg-oculto', '');
+    el.inert = true;
+  }
+  function abrir(el) {
+    if (!el || !el.hasAttribute('data-cfg-oculto')) return false;
+    el.removeAttribute('data-cfg-oculto');
+    el.inert = false;
+    return true;
+  }
+  function altoEncabezado() {
+    var h = document.querySelector('.site-header');
+    if (!h) return 0;
+    var pos = getComputedStyle(h).position;
+    return pos === 'sticky' || pos === 'fixed' ? h.getBoundingClientRect().height : 0;
+  }
+  // Baja (nunca sube) hasta `ancla` (la tarjeta que se acaba de escoger, para
+  // que quede arriba completa con el paso nuevo debajo) o hasta `el`.
+  function bajarA(el, ancla) {
+    if (!el) return;
+    requestAnimationFrame(function () {
+      var ref = ancla || el;
+      var y = ref.getBoundingClientRect().top + window.scrollY - altoEncabezado() - 12;
+      if (y <= window.scrollY + 4) return;
+      window.scrollTo({ top: y, behavior: suave ? 'smooth' : 'auto' });
+    });
+  }
+  function campoFalla(b) { return b.querySelector('[data-falla]').closest('.field'); }
+  function prepararBloque(b) {
+    cerrar(b.querySelector('[data-picker-modelo]'));
+    cerrar(campoFalla(b));
+  }
+  function abrirBloque(b) {
+    abrir(b.querySelector('[data-picker-modelo]'));
+    abrir(campoFalla(b));
+  }
+
+  equiposCont.addEventListener('change', function (ev) {
+    var t = ev.target, b = t.closest('[data-equipo]');
+    if (!b) return;
+    if (t.matches('[data-marca-radio]')) {
+      ponerMarca(b, t.value);
+      if (t.value === 'otra') {
+        abrir(campoFalla(b));
+        var otro = b.querySelector('[data-modelo-otro]');
+        bajarA(otro);
+        otro.focus({ preventScroll: true });
+        return;
+      }
+      var pick = b.querySelector('[data-picker-modelo]');
+      bajarA(pick, abrir(pick) ? t.closest('.picker__item') : null);
+      return;
+    }
+    if (t.matches('[data-modelo-radio]')) {
+      var fl = campoFalla(b);
+      bajarA(fl, abrir(fl) ? t.closest('.picker__item') : null);
+    }
+  });
+  equiposCont.addEventListener('click', function (ev) {
+    var q = ev.target.closest('[data-quitar-equipo]');
+    if (!q) return;
+    q.closest('[data-equipo]').remove();
+    numerar();
+  });
+  cajasCont.addEventListener('click', function (ev) {
+    var q = ev.target.closest('[data-quitar-caja]');
+    if (!q) return;
+    q.closest('[data-caja]').remove();
+    numerar();
+    invalidar();
+  });
+
+  // Otra impresora: casi siempre es otra caja, así que se agrega también una
+  // caja vacía mientras haya menos cajas que impresoras.
+  function agregarEquipo() {
+    var b = copia(plantillaEquipo);
+    ponerMarca(b, '');
+    prepararBloque(b);
+    equiposCont.appendChild(b);
+    if (cajasBloques().length < equipos().length && cajasBloques().length < MAX) agregarCaja();
+    numerar();
+    return b;
+  }
+  function agregarCaja() {
+    cajasCont.appendChild(copia(plantillaCaja));
+    numerar();
+    invalidar();
+  }
+  btnOtraImp.addEventListener('click', function () {
+    var b = agregarEquipo();
+    b.querySelector('[data-marca-radio]').focus({ preventScroll: true });
+    bajarA(b);
+  });
+  btnOtraCaja.addEventListener('click', function () {
+    agregarCaja();
+    var u = cajasBloques();
+    u[u.length - 1].querySelector('input').focus();
+  });
+  numerar();
+  prepararBloque(equiposCont.querySelector('[data-equipo]'));
+
+  /* ---------------- «¿Cómo nos encontraste?» ---------------------------- */
+  var refDetalle = form.querySelector('[data-referencia-detalle]');
+  f.referencia.addEventListener('change', function () {
+    refDetalle.hidden = !(f.referencia.value === 'recomendacion' || f.referencia.value === 'otro');
+  });
+
+  /* ---------------- Código postal → colonia, municipio, estado ---------- */
+  function mostrarInputColonia(valor) {
+    coloniaSel.hidden = true;
+    f.colonia.hidden = false;
+    if (valor != null) f.colonia.value = valor;
+  }
+  function mostrarSelectColonia(colonias) {
+    coloniaSel.innerHTML = '<option value="">Elige tu colonia</option>' +
+      colonias.map(function (c) { return '<option>' + esc(c) + '</option>'; }).join('') +
+      '<option value="__otra__">Otra (escribirla)</option>';
+    coloniaSel.hidden = false;
+    f.colonia.hidden = true;
+    f.colonia.value = '';
+  }
+  coloniaSel.addEventListener('change', function () {
+    if (coloniaSel.value === '__otra__') { mostrarInputColonia(''); f.colonia.focus(); return; }
+    f.colonia.value = coloniaSel.value;
+    invalidar();
+  });
+
+  function buscarCp() {
+    var codigo = (f.cp.value || '').trim();
+    if (!/^[0-9]{5}$/.test(codigo) || codigo === cpUltimo) return;
+    cpUltimo = codigo;
+    cpEstado.textContent = 'Buscando…';
+    fetch(API + '/cp?codigo=' + codigo, { signal: limite(T_LEER) })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (r) {
+        if (!r.ok) {
+          // No está en SEPOMEX: casi siempre es un dígito equivocado, y las
+          // paqueterías tampoco lo aceptan (Skydropx contesta "no existe").
+          mostrarInputColonia();
+          f.ciudad.value = f.estado.value = '';
+          cpEstado.textContent = 'Ese código postal no existe en el catálogo de Correos de México. Revísalo: viene en tu recibo de luz o en Google Maps.';
+          return;
+        }
+        f.ciudad.value = r.d.municipio;
+        f.estado.value = r.d.estado;
+        var colonias = r.d.colonias || [];
+        if (colonias.length === 1) mostrarInputColonia(colonias[0]);
+        else if (colonias.length > 1) mostrarSelectColonia(colonias);
+        else mostrarInputColonia();
+        cpEstado.textContent = r.d.municipio + ', ' + r.d.estado;
+      })
+      .catch(function () {
+        cpUltimo = '';
+        mostrarInputColonia();
+        cpEstado.textContent = 'No pudimos consultar el código postal. Escribe los datos a mano.';
+      });
+  }
+  f.cp.addEventListener('input', function () {
+    invalidar();
+    if (/^[0-9]{5}$/.test(f.cp.value.trim())) buscarCp();
+  });
+
+  /* ---------------- Cotizar ------------------------------------------- */
+  // Cualquier cambio en la caja o el lugar vuelve a pedir cotización: el
+  // precio depende de las dos cosas.
+  function invalidar() {
+    if (!cotizacion) return;
+    cotizacion = null;
+    caja.hidden = true;
+    lista.innerHTML = '';
+    btnPagar.disabled = true;
+    btnPagar.textContent = 'Pagar guía';
+    estadoCot.textContent = 'Cambiaste datos: vuelve a cotizar.';
+  }
+  ['colonia', 'ciudad', 'estado', 'valor_mxn'].forEach(function (k) {
+    f[k].addEventListener('input', invalidar);
+  });
+  cajasCont.addEventListener('input', invalidar);
+
+  // Seguro: el valor declarado cambia el precio, y sin caja original no se
+  // ofrece Estafeta; las dos cosas piden cotizar otra vez.
+  var asegurar = form.querySelector('[data-asegurar]');
+  var camposSeguro = form.querySelector('[data-seguro-campos]');
+  asegurar.addEventListener('change', function () {
+    camposSeguro.hidden = !asegurar.checked;
+    f.valor_mxn.required = asegurar.checked;
+    invalidar();
+  });
+  Array.prototype.forEach.call(f.caja_original, function (r) { r.addEventListener('change', invalidar); });
+  function datosSeguro() {
+    var original = form.querySelector('input[name="caja_original"]:checked');
+    return {
+      quiere: asegurar.checked,
+      valor_mxn: asegurar.checked ? parseFloat(f.valor_mxn.value) : null,
+      caja_original: !!(original && original.value === 'si')
+    };
+  }
+
+  function datosCajas() {
+    return cajasBloques().map(function (b) {
+      function v(k) { return parseFloat(b.querySelector('[data-medida="' + k + '"]').value); }
+      return { peso_kg: v('peso_kg'), largo_cm: v('largo_cm'), ancho_cm: v('ancho_cm'), alto_cm: v('alto_cm') };
+    });
+  }
+
+  function revisarEls(els) {
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      if (el && !el.checkValidity()) { el.reportValidity(); el.focus(); return false; }
+    }
+    return true;
+  }
+  function revisar(campos) {
+    return revisarEls(campos.map(function (k) { return f[k]; }));
+  }
+  function datosImpresoras() {
+    return equipos().map(function (b) {
+      return {
+        modelo: marcaElegida(b) === 'otra' ? (b.querySelector('[data-modelo-otro]').value.trim() || 'Otro') : modeloElegido(b),
+        falla: b.querySelector('[data-falla]').value.trim()
+      };
+    });
+  }
+
+  btnCotizar.addEventListener('click', function () {
+    decir('');
+    // La colonia puede estar escondida tras el select: se revisa aparte.
+    if (!revisarEls(cajasCont.querySelectorAll('input'))) return;
+    if (!form.querySelector('input[name="caja_original"]:checked')) { decir('Dinos si va en su caja original.', 'error'); return; }
+    if (asegurar.checked && !revisar(['valor_mxn'])) return;
+    if (!revisar(['cp', 'ciudad', 'estado'])) return;
+    if (!f.colonia.value.trim()) { decir('Elige tu colonia.', 'error'); return; }
+    btnCotizar.disabled = true;
+    estadoCot.textContent = 'Preguntando a las paqueterías… (unos segundos)';
+    fetch(API + '/recoleccion/cotizar', {
+      method: 'POST',
+      signal: limite(T_ENVIAR),
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        direccion: { cp: f.cp.value.trim(), colonia: f.colonia.value.trim(), ciudad: f.ciudad.value.trim(), estado: f.estado.value.trim() },
+        cajas: datosCajas(),
+        seguro: datosSeguro()
+      })
+    })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (r) {
+        if (!r.ok) throw errorServidor(r.d.error || 'No pudimos cotizar.');
+        cotizacion = { cotizacion_id: r.d.cotizacion_id, opciones: r.d.opciones, cp: f.cp.value.trim(), seguro: r.d.seguro };
+        var seg = r.d.seguro;
+        lista.innerHTML = r.d.opciones.map(function (o, i) {
+          var dias = o.dias ? (o.dias === 1 ? '1 día' : o.dias + ' días') : '';
+          return '<label class="opcion"><input type="radio" name="tarifa" value="' + esc(o.id) + '"' + (i === 0 ? ' checked' : '') + '>' +
+            '<span class="opcion__txt"><b>' + esc(o.paqueteria) + '</b>' +
+            '<small>' + esc([o.servicio, dias && 'llega en ' + dias].filter(Boolean).join(' · ')) + '</small>' +
+            (seg ? '<small>Guía ' + mxn.format(o.centavos / 100) + ' + seguro ' + mxn.format(seg.centavos / 100) + '</small>' : '') +
+            '</span><b class="precio">' + mxn.format(o.total_centavos / 100) + '</b></label>';
+        }).join('');
+        caja.hidden = false;
+        estadoCot.textContent = '';
+        abrirDatos();
+        bajarA(caja);
+        btnPagar.disabled = false;
+        precioBoton();
+      })
+      .catch(function (e) {
+        estadoCot.textContent = '';
+        decir(mensajeDe(e, 'No pudimos cotizar.') + ' Inténtalo de nuevo o escríbenos por WhatsApp al 55 7563 9255.', 'error');
+      })
+      .then(function () { btnCotizar.disabled = false; });
+  });
+
+  function elegida() {
+    if (!cotizacion) return null;
+    var r = form.querySelector('input[name="tarifa"]:checked');
+    if (!r) return null;
+    for (var i = 0; i < cotizacion.opciones.length; i++) if (cotizacion.opciones[i].id === r.value) return cotizacion.opciones[i];
+    return null;
+  }
+  function precioBoton() {
+    var o = elegida();
+    btnPagar.textContent = o
+      ? (cotizacion.seguro ? 'Pagar guía y seguro · ' : 'Pagar guía · ') + mxn.format(o.total_centavos / 100)
+      : 'Pagar guía';
+  }
+  lista.addEventListener('change', precioBoton);
+
+  /* ---------------- Viene de una cita (?cita=<uuid>) ------------------- */
+  // «Quiero enviar mi impresora» en la página de su cita: llega con nombre,
+  // modelo y falla ya puestos, y el pedido queda ligado a esa cita para que
+  // el taller sepa que ya no viene en persona. Correo y WhatsApp no salen de
+  // la consulta pública de la cita, así que se piden aquí.
+  var citaId = new URLSearchParams(location.search).get('cita');
+  var cita = null;
+  if (citaId && /^[0-9a-f-]{36}$/.test(citaId)) {
+    // La llave del correo (?t=): sin ella el worker solo da folio y estado.
+    var llave = new URLSearchParams(location.search).get('t') || '';
+    fetch(API_CITAS + '/cita/' + citaId + (/^[0-9a-f]{32}$/i.test(llave) ? '?t=' + llave : ''), { signal: limite(T_LEER) })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (c) {
+        if (!c || c.estado !== 'nueva') return;
+        // Sin llave válida la cita no se liga (el checkout la verifica con citas).
+        cita = { id: c.cita_id, folio: c.folio, llave: /^[0-9a-f]{32}$/i.test(llave) ? llave : undefined };
+        if (!f.nombre.value) f.nombre.value = c.nombre || '';
+        var equipos = (c.equipos && c.equipos.length) ? c.equipos : [{ modelo: c.modelo, descripcion: '', tipo_falla: c.tipo_falla }];
+        // El modelo de la cita viene legible ("Bambu Lab X1 Carbon"): se busca
+        // la opción más larga que aparezca en el texto ("A1 mini" antes que "A1").
+        // Un bloque por impresora de la cita (hasta MAX).
+        var opciones = Array.prototype.map.call(equiposCont.querySelectorAll('[data-equipo] [data-modelo-radio]'), function (o) { return o.value; })
+          .filter(function (v, i, a) { return a.indexOf(v) === i; })
+          .sort(function (a, b) { return b.length - a.length; });
+        equipos.slice(0, MAX).forEach(function (e, i) {
+          var b = i === 0 ? equiposCont.querySelector('[data-equipo]') : agregarEquipo();
+          var texto = String(e.modelo || '');
+          var hallado = opciones.filter(function (v) { return texto.toLowerCase().indexOf(v.toLowerCase()) !== -1; })[0];
+          ponerMarca(b, hallado ? marcaDe(hallado) : 'otra');
+          if (hallado) b.querySelector('[data-modelo-radio][value="' + hallado + '"]').checked = true;
+          else b.querySelector('[data-modelo-otro]').value = texto.slice(0, 50);
+          abrirBloque(b);
+          var falla = b.querySelector('[data-falla]');
+          if (!falla.value) {
+            falla.value = [e.tipo_falla, e.descripcion].filter(Boolean).join('. ') +
+              ((e.trae_ams || (equipos.length === 1 && c.trae_ams)) ? '\nMando también el AMS.' : '');
+          }
+        });
+        var nota = document.createElement('div');
+        nota.className = 'cita-aviso cita-aviso--ok';
+        nota.innerHTML = 'Vas a mandar por paquetería la impresora de tu cita <b>' + esc(c.folio) + '</b>. ' +
+          'Ya no tienes que venir el ' + esc(c.fecha_legible) + '; tu cita queda como tu orden de reparación. ' +
+          'Solo falta la caja, tu dirección y tus datos.';
+        form.parentNode.insertBefore(nota, form);
+      })
+      .catch(function () { /* sin cita, el formulario sirve igual */ });
+  }
+
+  /* ---------------- Pagar --------------------------------------------- */
+  function origenWeb() {
+    try { return JSON.parse(localStorage.getItem('emisha-origen-v1')) || undefined; } catch (e) { return undefined; }
+  }
+
+  /* ---------------- Firma de las condiciones (2026-12-16) ---------------
+     El cliente firma antes de pagar; al salir la guía entregada, citas arma
+     su hoja de recepción ya firmada y en el taller nadie espera la firma. */
+  var firmaCaja = form.querySelector('[data-envio-firma]');
+  var pad = (function () {
+    var cv = firmaCaja && firmaCaja.querySelector('[data-pad]');
+    if (!cv) return null;
+    var ctx, dib = false, trazos = 0;
+    function medir() {
+      var r = cv.getBoundingClientRect(), k = window.devicePixelRatio || 1;
+      if (!r.width) return;
+      cv.width = Math.round(r.width * k); cv.height = Math.round(r.height * k);
+      ctx = cv.getContext('2d'); ctx.scale(k, k);
+      ctx.lineWidth = 2.4; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#0b1f4d';
+      trazos = 0;
+    }
+    function pt(e) { var r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+    cv.addEventListener('pointerdown', function (e) {
+      if (!ctx || !cv.width) medir();
+      if (!ctx) return;
+      e.preventDefault(); cv.setPointerCapture(e.pointerId); dib = true;
+      var p = pt(e); ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(p[0] + 0.1, p[1] + 0.1); ctx.stroke();
+    });
+    cv.addEventListener('pointermove', function (e) { if (!dib) return; var p = pt(e); ctx.lineTo(p[0], p[1]); ctx.stroke(); trazos++; });
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (t) { cv.addEventListener(t, function () { dib = false; }); });
+    firmaCaja.querySelector('[data-pad-borrar]').addEventListener('click', medir);
+    // El paso puede estar cerrado (sin medidas) al cargar: se mide al verse.
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { if (es[0].isIntersecting && !trazos) medir(); }).observe(cv);
+    else setTimeout(medir, 0);
+    return { vacia: function () { return trazos < 8; }, png: function () { return cv.toDataURL('image/png'); } };
+  })();
+  function faltaFirma() {
+    if (!pad) return null;
+    if (!firmaCaja.querySelector('[data-acepta-cond]').checked) return ['Marca que leíste y aceptas las condiciones del servicio.', firmaCaja.querySelector('.envio-acepta')];
+    if (pad.vacia()) return ['Firma en el recuadro, con el dedo o el mouse.', firmaCaja.querySelector('[data-pad]')];
+    return null;
+  }
+  // Manda la firma con el pedido ya creado. Si falla no se detiene el pago:
+  // el taller le manda después el enlace para firmar en su celular.
+  function mandarFirma(pedidoId) {
+    if (!pad || !pedidoId) return Promise.resolve();
+    return fetch(API_CITAS + '/envio-firma', {
+      method: 'POST', signal: limite(8000), headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ pedido_id: pedidoId, cliente: pad.png(), acepta: true, nombre: f.nombre.value.trim() })
+    }).catch(function () {});
+  }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    decir('');
+    var o = elegida();
+    if (!o) { decir('Primero cotiza y elige una paquetería.', 'error'); return; }
+    var eqs = equipos();
+    for (var k = 0; k < eqs.length; k++) {
+      var cual = eqs.length > 1 ? ' de la impresora ' + (k + 1) : '';
+      var mk = marcaElegida(eqs[k]);
+      if (!mk) { decir('Elige la marca' + cual + '.', 'error'); return; }
+      if (mk !== 'otra' && !modeloElegido(eqs[k])) { decir('Elige el modelo' + cual + '.', 'error'); return; }
+    }
+    if (!revisarEls(equiposCont.querySelectorAll('input:not([type=radio]), textarea'))) return;
+    if (!revisar(['calle', 'nombre', 'telefono', 'correo'])) return;
+    var sinFirma = faltaFirma();
+    if (sinFirma) {
+      decir(sinFirma[0], 'error');
+      if (sinFirma[1]) sinFirma[1].scrollIntoView({ behavior: suave ? 'smooth' : 'auto', block: 'center' });
+      return;
+    }
+
+    btnPagar.disabled = true;
+    btnPagar.textContent = 'Abriendo Mercado Pago…';
+    fetch(API + '/recoleccion', {
+      method: 'POST',
+      signal: limite(T_ENVIAR),
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        cotizacion_id: cotizacion.cotizacion_id,
+        tarifa_id: o.id,
+        cliente: {
+          nombre: f.nombre.value.trim(),
+          correo: f.correo.value.trim(),
+          telefono: f.telefono.value.trim(),
+          referencia: f.referencia.value,
+          referencia_detalle: f.referencia_detalle.value.trim()
+        },
+        direccion: {
+          calle: f.calle.value.trim(), colonia: f.colonia.value.trim(), cp: f.cp.value.trim(),
+          ciudad: f.ciudad.value.trim(), estado: f.estado.value.trim(), referencias: f.referencias.value.trim()
+        },
+        impresoras: datosImpresoras(),
+        cita: cita || undefined,
+        origen_web: origenWeb()
+      })
+    })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, status: r.status, d: d }; }); })
+      .then(function (r) {
+        if (!r.ok) {
+          // 409 = la cotización venció o cambió el CP: hay que cotizar otra vez.
+          if (r.status === 409) invalidar();
+          throw errorServidor(r.d.error || 'No pudimos crear el pago.');
+        }
+        // Solo se sale hacia Mercado Pago; otra URL no se sigue.
+        if (!URL_MP.test(String(r.d.url_pago))) throw errorServidor('No se pudo abrir Mercado Pago.');
+        try { localStorage.setItem('emisha-ultimo-pedido', r.d.pedido_id); } catch (e) {}
+        var url = r.d.url_pago;
+        return mandarFirma(r.d.pedido_id).then(function () { location.href = url; });
+      })
+      .catch(function (e) {
+        decir(mensajeDe(e, 'No pudimos crear el pago.') + ' Si sigue fallando, escríbenos por WhatsApp al 55 7563 9255.', 'error');
+        btnPagar.disabled = !cotizacion;
+        precioBoton();
+      });
+  });
+  /* ---------------- Pasos grandes con «Continuar» ---------------------- */
+  var pasosForm = Array.prototype.filter.call(form.children, function (x) { return x.classList.contains('cita-paso'); });
+  var enviarFinal = Array.prototype.filter.call(form.children, function (x) { return x.classList.contains('cita-enviar'); })[0];
+
+  function faltaImpresoras() {
+    var eqs = equipos();
+    for (var k = 0; k < eqs.length; k++) {
+      var b = eqs[k], cual = eqs.length > 1 ? ' de la impresora ' + (k + 1) : '';
+      var mk = marcaElegida(b);
+      if (!mk) return ['Elige la marca' + cual + '.', b.querySelector('[data-picker-marca]')];
+      if (mk === 'otra' && !b.querySelector('[data-modelo-otro]').value.trim()) return ['Dinos qué marca y modelo es' + cual + '.', b.querySelector('[data-modelo-otro]')];
+      if (mk !== 'otra' && !modeloElegido(b)) return ['Elige el modelo' + cual + '.', b.querySelector('[data-picker-modelo]')];
+      if (b.querySelector('[data-falla]').value.trim().length < 5) return ['Cuéntanos qué falla tiene' + cual + '.', b.querySelector('[data-falla]')];
+    }
+    return null;
+  }
+  function faltaCaja() {
+    var ins = cajasCont.querySelectorAll('input');
+    for (var i = 0; i < ins.length; i++) {
+      if (!ins[i].checkValidity()) {
+        var n = cajasBloques().length > 1 ? ' de la caja ' + (cajasBloques().indexOf(ins[i].closest('[data-caja]')) + 1) : '';
+        var et = form.querySelector('label[for="' + ins[i].id + '"]');
+        return ['Falta ' + (et ? et.textContent.trim().toLowerCase() : 'un dato') + n + '.', ins[i]];
+      }
+    }
+    if (!form.querySelector('input[name="caja_original"]:checked')) return ['Dinos si va en su caja original.', form.querySelector('.envio-si-no')];
+    if (asegurar.checked && !f.valor_mxn.checkValidity()) return ['Dinos cuánto vale (de $1,000 a $150,000).', f.valor_mxn];
+    return null;
+  }
+
+  function botonSeguir(paso, siguiente, revisarPaso) {
+    var cont = document.createElement('div');
+    cont.className = 'cfg-seguir';
+    cont.innerHTML = '<button type="button" class="btn btn--accent">Continuar</button><p class="cfg-falta" aria-live="polite"></p>';
+    paso.appendChild(cont);
+    cont.querySelector('button').addEventListener('click', function () {
+      var aviso = cont.querySelector('.cfg-falta');
+      var falta = revisarPaso();
+      if (falta) {
+        aviso.textContent = falta[0];
+        if (falta[1]) {
+          falta[1].scrollIntoView({ behavior: suave ? 'smooth' : 'auto', block: 'center' });
+          if (/^(INPUT|TEXTAREA|SELECT)$/.test(falta[1].tagName)) falta[1].focus({ preventScroll: true });
+        }
+        return;
+      }
+      aviso.textContent = '';
+      cont.setAttribute('data-cfg-usado', '');
+      abrir(siguiente);
+      bajarA(siguiente);
+    });
+  }
+
+  function abrirDatos() {
+    if (pasosForm[3]) abrir(pasosForm[3]);
+    abrir(enviarFinal);
+  }
+
+  if (pasosForm.length >= 4 && enviarFinal) {
+    pasosForm.slice(1).concat([enviarFinal]).forEach(cerrar);
+    botonSeguir(pasosForm[0], pasosForm[1], faltaImpresoras);
+    botonSeguir(pasosForm[1], pasosForm[2], faltaCaja);
+  }
+})();

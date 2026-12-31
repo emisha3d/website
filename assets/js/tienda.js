@@ -1,1 +1,1751 @@
-(function(){"use strict";var te="https://emisha-checkout.matosic-hrvoje.workers.dev",ma="https://catalogo.emisha.com.mx",Ne="https://wa.me/525575639255?text=",j=15e3,Te=3e4;function x(e){return window.AbortSignal&&AbortSignal.timeout?AbortSignal.timeout(e):void 0}function R(e){return String(e??"").replace(/[&<>"']/g,function(a){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[a]})}var ha=/^https:\/\/([a-z0-9-]+\.)*mercadopago\.com(\.mx)?\//,ga=/^https:\/\/admin\.canalpulse\.com\/assets\/[0-9a-f-]+$/;function Oe(e){return ga.test(e||"")?e+"?width=480&format=webp":e}function je(e,a,t,n){var r=document.createElement("img"),o=Oe(e);r.src=o,r.alt=a,r.width=480,r.height=480,r.decoding="async",t!=null&&t<4?(r.loading="eager",t<2&&r.setAttribute("fetchpriority","high")):r.loading="lazy";var i=o===e;return r.addEventListener("error",function(){if(!i){i=!0,r.src=e;return}n&&n()}),r}var Re=["EMI-HE-","EMI-PL-","EMI-PLACA-","EMI-HOTEND-","EMI-CP-","E-PLA-","E-PETG-"],me=[["EMI-CP-","/placas/"],["EMI-PL-","/placas/"],["EMI-PLACA-","/placas/"],["EMI-HE-","/hotends/"],["EMI-HOTEND-","/hotends/"],["EMI-FIL-","/filamentos/"]],ne={"EMI-HE-FUNDA-A1":"/hotends/funda-silicona-a1/"},re={},he=[["E-PLA-","filamento"],["E-PETG-","filamento"],["EMI-FIL-","filamento"],["EMI-CP-","placa"],["EMI-PL-","placa"],["EMI-PLACA-","placa"],["EMI-HE-","hotend"],["EMI-HOTEND-","hotend"]];function ba(e){if(e.perfil)return e.perfil;if(re[e.sku])return re[e.sku];for(var a=0;a<he.length;a++)if(e.sku.indexOf(he[a][0])===0)return he[a][1];return"refaccion"}function ya(e){return/-(5|10)KG-/i.test(e.sku)}function _a(e){if(ne[e.sku])return ne[e.sku];if(e.pagina)return e.pagina;for(var a=0;a<me.length;a++)if(e.sku.indexOf(me[a][0])===0)return me[a][1];return""}function Ea(){return fetch("/assets/data/propios-3d.json",{signal:x(j)}).then(function(e){return e.ok?e.json():{productos:[]}}).then(function(e){var a=e.productos||[];return a.forEach(function(t){t.perfil&&(re[t.sku]=t.perfil,t.en_inventario&&(re[t.en_inventario]=t.perfil)),t.pagina&&(ne[t.sku]=t.pagina,t.en_inventario&&(ne[t.en_inventario]=t.pagina))}),a.map(function(t){return{sku:t.sku,nombre:t.nombre,detalle:t.detalle,precio_centavos:t.precio_centavos,imagen:t.imagen,perfil:t.perfil,pagina:t.pagina,wa:t.wa,en_inventario:t.en_inventario,origen:"propio-3d",stock:0,disponible:!0}})}).catch(function(){return[]})}function De(e){for(var a=0;a<Re.length;a++)if(e.sku.indexOf(Re[a])===0)return!0;return!1}var Ue="emisha-carrito-v1",b=[],d={},s=null,D=null,oe=!1,ge=0;function ka(){try{var e=JSON.parse(localStorage.getItem(Ue));if(e&&e.carrito_id&&e.lineas)return Object.keys(e.lineas).forEach(function(a){if(/^AG-/.test(a)){var t=a.replace(/^AG-/,"");e.lineas[t]=(e.lineas[t]||0)+e.lineas[a],delete e.lineas[a]}}),e}catch{}return{carrito_id:ie(),lineas:{}}}function ie(){return crypto.randomUUID?crypto.randomUUID():"c-"+Date.now()+"-"+Math.random().toString(36).slice(2)}var l=ka();function be(){localStorage.setItem(Ue,JSON.stringify(l))}function U(e,a){var t=d[e];t&&t.origen==="propio-3d"||(a=Math.max(0,Math.min(a,d[e]&&d[e].stock||0)),a===0?delete l.lineas[e]:l.lineas[e]=a,l.carrito_id=ie(),be(),se(e),le())}var Sa=new Intl.NumberFormat("es-MX",{style:"currency",currency:"MXN"});function y(e){return Sa.format(e/100)}function J(){var e=0,a=0,t=0,n=0,r=0,o=!1,i=!1;return Object.keys(l.lineas).forEach(function(c){var v=d[c];if(v){var f=l.lineas[c];e+=v.precio_centavos*f,a+=f,v.origen==="ag"&&v.sale_de!=="taller"?(i=!0,r+=Aa(v)*f):(o=!0,n+=v.precio_centavos*f,t+=Fe(v)*f)}}),{centavos:e,piezas:a,kg:Math.round(t*1e3)/1e3,propio:n,hayPropio:o,hayAG:i,agGramos:r}}function Aa(e){var a=s&&s.ag||{},t=Fe(e);return t>0?t*1e3+(a.empaque_filamento_g||300):a.pieza_g||400}function Ca(e){var a=s&&s.ag;if(!a||!e)return 0;var t=Math.max(0,Math.ceil(e/1e3)-1);return a.base_centavos+t*a.kg_extra_centavos}function ye(e){return!!(s&&s.cotiza_filamento&&e.hayPropio&&e.kg>0)}function He(e){var a=ye(e),t=(e.hayPropio||e.hayAG)&&!a?e.hayAG?Math.max(Je(e.propio,e.kg),s&&s.centavos||0):Je(e.propio,e.kg):0,n=e.hayAG?Ca(e.agGramos):0;return{propio:t,ag:n,total:t+n,pendiente:a}}function Fe(e){var a=/^E-(?:PLA|PETG)-.*-(\d+(?:\.\d+)?)KG-/i.exec(e.sku||"");if(a)return Number(a[1]);if(e.perfil!=="filamento")return 0;var t=/(\d+(?:[.,]\d+)?)\s*KG\b/i.exec(e.nombre||"");if(t)return Number(t[1].replace(",","."));var n=/(\d+)\s*X\s*(\d+)\s*G\b/i.exec(e.nombre||"");return n?Number(n[1])*Number(n[2])/1e3:0}function _e(e){return!!(s&&s.filamento_centavos&&s.filamento_desde_kg&&e>=s.filamento_desde_kg)}function Be(e){return _e(e)?"Env\xEDo ("+s.filamento_desde_kg+" kg o m\xE1s de filamento)":"Env\xEDo"}function Je(e,a){return _e(a)?s.filamento_centavos:!s||!s.centavos||s.gratis_desde_centavos&&e>=s.gratis_desde_centavos?0:s.centavos}var _=document.querySelector("[data-tienda-grid]"),X=!!(_&&_.getAttribute("data-solo")==="bambu"),V=document.querySelector("[data-tienda-aviso]"),H=document.querySelector("[data-cart-abrir]"),Ee=document.querySelector("[data-cart-n]"),Ve=document.querySelector("[data-cart-total]"),E=document.querySelector("[data-cart-drawer]"),W=document.querySelector("[data-cart-fondo]"),ce=document.querySelector("[data-cart-lineas]"),ke=document.querySelector("[data-cart-cuenta]");function M(e,a){V&&(V.textContent=e||"",V.hidden=!e,V.classList.toggle("tienda-aviso--error",!!a),e&&a&&V.scrollIntoView&&V.scrollIntoView({behavior:"smooth",block:"center"}))}function We(e,a){var t=document.createElement("div");t.className="prod",t.dataset.sku=e.sku;var n=e.origen==="ag",r=e.origen==="propio-3d",o=r?"":n?e.disponible?e.stock<=3?'<span class="prod__pocas">\xDAltimas '+R(e.stock)+"</span>":"":'<span class="prod__pocas" style="color:var(--muted)">Sobre pedido</span>':e.stock<=3?'<span class="prod__pocas">\xDAltimas '+R(e.stock)+"</span>":"",i=n&&!(e.disponible&&e.stock>0),c=i||r?'<a class="btn btn--ghost btn--sm btn--block" data-wa target="_blank" rel="noopener"></a>':'<button type="button" class="btn btn--primary btn--sm" data-agregar>Agregar</button><div class="prod__stepper" data-stepper hidden><button type="button" aria-label="Quitar una pieza" data-menos>\u2212</button><span data-cantidad aria-live="polite">0</span><button type="button" aria-label="Agregar una pieza" data-mas>+</button></div>',v=_a(e),f=v?"a":"div",L=v?"a":"div";if(t.innerHTML="<"+f+' class="prod__media"'+(v?' data-ver tabindex="-1" aria-hidden="true"':' aria-hidden="true"')+"><span>"+R($e(e.nombre))+"</span></"+f+'><div class="prod__body"><'+L+' class="prod__nombre"'+(v?" data-ver":"")+"></"+L+'><div class="prod__precio">'+y(e.precio_centavos)+" "+o+'</div><div class="prod__acciones">'+c+"</div></div>",t.querySelector(".prod__nombre").textContent=e.nombre,v)for(var B=t.querySelectorAll("[data-ver]"),h=0;h<B.length;h++)B[h].href=v;if(i||r){var O=t.querySelector("[data-wa]");if(r?(O.textContent="Pedir por WhatsApp",O.className="btn btn--accent btn--sm btn--block",O.href=Ne+encodeURIComponent(e.wa||"Hola, quiero: "+e.nombre)):(O.textContent=e.disponible?"Pedir por WhatsApp":"Preguntar sobre pedido",O.href=Ne+encodeURIComponent((e.disponible?"Hola, me interesa: ":"Hola, \xBFpueden conseguir esta pieza sobre pedido? ")+e.nombre+" ("+Na(e.sku)+")")),e.imagen){var Ge=t.querySelector(".prod__media");Ge.textContent="",Ge.appendChild(je(e.imagen,e.nombre,a,function(){Ge.textContent=$e(e.nombre)}))}return t}if(e.imagen){var pa=t.querySelector(".prod__media");pa.textContent="",pa.appendChild(je(e.imagen,e.nombre,a))}return t.querySelector("[data-agregar]").addEventListener("click",function(){U(e.sku,1)}),t.querySelector("[data-menos]").addEventListener("click",function(){U(e.sku,(l.lineas[e.sku]||0)-1)}),t.querySelector("[data-mas]").addEventListener("click",function(){U(e.sku,(l.lineas[e.sku]||0)+1)}),t}function Ke(e,a){var t=Oe(a);e.src=t,t!==a&&(e.onerror=function(){e.onerror=null,e.src=a})}function $e(e){return(e||"?").trim().charAt(0).toUpperCase()}function se(e){var a=document.querySelectorAll('.prod[data-sku="'+e+'"]');if(a.length)for(var t=l.lineas[e]||0,n=d[e],r=0;r<a.length;r++){var o=a[r],i=o.querySelector("[data-agregar]");i&&(i.hidden=t>0,o.querySelector("[data-stepper]").hidden=t===0,o.querySelector("[data-cantidad]").textContent=t,o.querySelector("[data-mas]").disabled=n&&t>=n.stock)}}function le(){var e=J();Ee&&(Ee.hidden=e.piezas===0,Ee.textContent=e.piezas),Ve&&(Ve.textContent=e.piezas?y(e.centavos):"Carrito"),wa(e)}function wa(e){if(!(!ce||!ke)){if(ce.textContent="",!e.piezas){var a=document.createElement("p");a.className="drawer__vacio",a.textContent="Todav\xEDa no agregas nada.",ce.appendChild(a),ke.textContent="";var t=E&&E.querySelector("[data-pagar]");t&&(t.disabled=!0);return}Object.keys(l.lineas).forEach(function(i){var c=d[i];c&&ce.appendChild(Pa(c,l.lineas[i]))});var n=He(e),r=e.hayPropio&&!_e(e.kg)&&s&&s.gratis_desde_centavos-e.propio;ke.innerHTML="<div><span>"+e.piezas+(e.piezas===1?" pieza":" piezas")+"</span><span>"+y(e.centavos)+"</span></div>"+(e.hayPropio&&n.pendiente?"<div><span>Env\xEDo</span><span>Se calcula con tu direcci\xF3n</span></div>":"")+((e.hayPropio||e.hayAG)&&!n.pendiente?"<div><span>"+R(Be(e.kg))+"</span><span>"+(n.propio===0?"Gratis":y(n.propio))+"</span></div>":"")+(n.propio>0&&r>0&&!e.hayAG?'<div class="drawer__falta"><span>Te faltan '+y(r)+(e.hayAG?" en productos Emisha":"")+" para el env\xEDo gratis</span></div>":"")+(e.hayAG?"<div><span>Env\xEDo del proveedor a nuestro taller (aprox.)</span><span>"+y(n.ag)+"</span></div>":"")+'<div class="drawer__total"><span>Total</span><span>'+y(e.centavos+n.total)+(n.pendiente?" + env\xEDo":"")+"</span></div>";var o=E&&E.querySelector("[data-pagar]");o&&(o.disabled=!1)}}function Pa(e,a){var t=document.createElement("div");t.className="linea",t.innerHTML=(e.imagen?'<img class="linea__img" alt="" loading="lazy" decoding="async" width="56" height="56">':'<div class="linea__img"></div>')+'<div class="linea__txt"><div class="linea__nombre"></div><div class="linea__fila"><div class="prod__stepper"><button type="button" aria-label="Quitar una pieza" data-menos>\u2212</button><span data-cantidad>'+R(a)+'</span><button type="button" aria-label="Agregar una pieza" data-mas>+</button></div><span class="linea__precio">'+y(e.precio_centavos*a)+"</span></div></div>",t.querySelector(".linea__nombre").textContent=e.nombre,e.imagen&&Ke(t.querySelector(".linea__img"),e.imagen),t.querySelector("[data-menos]").addEventListener("click",function(){U(e.sku,(l.lineas[e.sku]||0)-1)});var n=t.querySelector("[data-mas]");return n.disabled=a>=e.stock,n.addEventListener("click",function(){U(e.sku,(l.lineas[e.sku]||0)+1)}),t}function Se(){if(E){E.hidden=!1,W&&(W.hidden=!1),H&&H.setAttribute("aria-expanded","true"),document.body.style.overflow="hidden";var e=E.querySelector("[data-cart-cerrar]");e&&e.focus()}}function ue(){E&&(E.hidden=!0,W&&(W.hidden=!0),H&&(H.setAttribute("aria-expanded","false"),H.focus()),document.body.style.overflow="")}H&&H.addEventListener("click",Se),W&&W.addEventListener("click",ue),E&&E.querySelector("[data-cart-cerrar]").addEventListener("click",ue),document.addEventListener("keydown",function(e){e.key==="Escape"&&E&&!E.hidden&&ue()});function qa(){return fetch("/assets/data/refacciones-slugs.json",{signal:x(j)}).then(function(e){return e.ok?e.json():{}}).catch(function(){return{}})}function xa(){var e=qa();return fetch(ma+"/productos",{signal:x(j)}).then(function(a){return a.ok?a.json():{productos:[]}}).then(function(a){return e.then(function(t){return[a,t||{}]})}).then(function(a){var t=a[0],n=a[1];return(t.productos||[]).map(function(r){return{pagina:n[r.sku]?"/refacciones/"+n[r.sku]+"/":"",sale_de:r.sale_de||null,sku:r.sku,nombre:r.nombre,precio_centavos:r.precio_centavos,stock:r.stock,imagen:r.imagen,origen:"ag",marca:r.marca||null,disponible:!!r.disponible,perfil:r.perfil}})}).catch(function(){return null})}function La(e){return fetch(e,{signal:x(j)}).then(function(a){if(!a.ok)throw new Error("HTTP "+a.status);return a.json()})}var Ae=!1;function Ma(){if(_){var e=xa();Promise.all([La(te+"/productos"),Ea()]).then(function(a){return Ia(a[0],a[1]),b.length&&(Ae=!0,Z(),le(),aa()),e}).then(function(a){var t=a===null;if(za(a||[]),Ga(t),!b.length){_.innerHTML='<p class="muted">Por ahora no hay piezas disponibles en l\xEDnea. Encu\xE9ntranos en la <a href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">tienda oficial de MercadoLibre</a>.</p>',we();return}Ae?Va():(Ae=!0,Z(),aa()),le(),t||Ta(),Oa(),ja()}).catch(function(a){window.console&&console.error("[tienda] no se pudo armar el cat\xE1logo:",a),_.textContent="";var t=document.createElement("p");t.className="muted";var n=a&&a.name==="TimeoutError";t.innerHTML=(n?"El cat\xE1logo est\xE1 tardando m\xE1s de lo normal. ":"No pudimos cargar el cat\xE1logo. ")+'Recarga la p\xE1gina en un momento o p\xEDdenos lo que buscas por <a href="https://wa.me/525575639255" target="_blank" rel="noopener">WhatsApp</a>.',_.appendChild(t),we()})}}function Ia(e,a){var t=X?a:[];s=e.envio||null;var n=(e.productos||[]).filter(function(o){return!(o.stock<=0||ya(o))});b=n.filter(function(o){return X?De(o):!0});var r={};(e.productos||[]).forEach(function(o){r[o.sku]=!0}),t=t.filter(function(o){return!r[o.sku]&&!(o.en_inventario&&r[o.en_inventario])}),b=b.concat(t),d={},n.forEach(function(o){o.oculto=!0,d[o.sku]=o}),b.forEach(function(o){o.oculto=!1,d[o.sku]=o,o._busca=ra(o)})}function za(e){e.forEach(function(a){d[a.sku]=a,a._busca=ra(a)}),b=b.concat(e)}function Ga(e){var a=!1;Object.keys(l.lineas).forEach(function(t){var n=d[t];!n&&e||(!n||n.origen==="propio-3d"||n.origen==="ag"&&!(n.disponible&&n.stock>0))&&(delete l.lineas[t],a=!0)}),a&&(l.carrito_id=ie(),be())}function Na(e){return String(e||"").replace(/^(AG|MM)-/i,"")}function Xe(e){var a=String(e||"").trim(),t=a.replace(/^(AG|MM)-/i,"");return d[a]||d[t]||d[t.toUpperCase()]||d["AG-"+t]||null}function Ta(){var e=null;try{e=new URLSearchParams(window.location.search).get("carrito")}catch{return}if(e){var a=Object.keys(l.lineas),t={};e.split(",").forEach(function(r){var o=/^\s*([^:\s]+)(?::(\d+))?\s*$/.exec(r),i=o&&Xe(o[1]);if(!(!i||i.origen==="propio-3d"||i.origen==="ag"&&!(i.disponible&&i.stock>0))){var c=Math.min((t[i.sku]||0)+parseInt(o[2]||"1",10),i.stock||0);c>0&&(t[i.sku]=c)}});try{var n=new URL(window.location.href);n.searchParams.delete("carrito"),history.replaceState(null,"",n.pathname+n.search+n.hash)}catch{}Object.keys(t).length&&(l.lineas=t,l.carrito_id=ie(),be(),a.concat(Object.keys(t)).forEach(se),le(),Se())}}function Oa(){var e=null;try{e=new URLSearchParams(window.location.search).get("agregar")}catch{return}if(e){try{var a=new URL(window.location.href);a.searchParams.delete("agregar"),history.replaceState(null,"",a.pathname+a.search+a.hash)}catch{}var t=Xe(e);if(t&&(e=t.sku),!t||t.origen==="propio-3d"||!(t.stock>0)){M("Ese producto est\xE1 agotado por ahora. Escr\xEDbenos por WhatsApp y te avisamos cuando vuelva.",!0);return}U(e,(l.lineas[e]||0)+1),Se()}}var k=document.querySelector("[data-cats-lista]"),Q=document.querySelector("[data-cats-toggle]"),I=document.querySelector("[data-cuenta]"),de=[],z=null,Ce={},Qe=!1;Q&&k&&(window.matchMedia("(max-width: 900px)").matches&&(k.hidden=!0),Q.addEventListener("click",function(){k.hidden=!k.hidden,Q.setAttribute("aria-expanded",String(!k.hidden))}));function ja(){return k?fetch("/assets/data/categorias.json",{signal:x(j)}).then(function(e){return e.json()}).then(function(e){de=X?[]:e.categorias||[],de=de.concat(Ha()),Fa()}).catch(function(){}):Promise.resolve()}var Ra={placa:"Placas de impresi\xF3n",boquilla:"Boquillas",hotend:"Hotends",filamento:"Filamentos",ams:"AMS",mantenimiento:"Mantenimiento",refaccion:"Refacciones",impresora:"Impresoras"},Da={"propio-3d":"Emisha",ag:"Bambu Lab"},Ua={BAM:"Bambu Lab",CRE:"Creality",ANY:"Anycubic"};function Ha(){var e={};return b.forEach(function(a){var t=a.origen==="ag"?Ua[a.marca]||"Bambu Lab":Da[a.origen];if(!t&&X&&!a.origen&&De(a)&&(t="Emisha"),!!t){var n=ba(a);e[n]=e[n]||{},(e[n][t]=e[n][t]||[]).push(a.sku)}}),Object.keys(e).map(function(a){var t=Object.keys(e[a]).map(function(n){return{slug:a+"-"+n.toLowerCase().replace(/\s+/g,"-"),nombre:n,skus:e[a][n]}});return{slug:"tipo-"+a,nombre:Ra[a]||a,subcategorias:t}})}function Ye(e){for(var a={},t=0;t<e.length;t++)a[e[t]]=!0;return a}function Ze(e){for(var a=0,t=0;t<e.length;t++)d[e[t]]&&!d[e[t]].oculto&&a++;return a}function Fa(){k.textContent="";var e=document.createElement("button");e.type="button",e.className="cats__btn cats__todo",e.innerHTML="Todo el cat\xE1logo <b>"+b.length+"</b>",e.addEventListener("click",function(){Y(null)}),k.appendChild(e);var a=de.slice().sort(function(t,n){return t.nombre.localeCompare(n.nombre,"es")});a.forEach(function(t){var n=[];t.subcategorias.forEach(function(f){n=n.concat(f.skus)});var r=Ze(n);if(r){var o=document.createElement("div");o.className="cats__grupo";var i=document.createElement("button");i.type="button",i.className="cats__btn",i.setAttribute("aria-expanded","false"),i.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span></span><b>'+r+"</b>",i.querySelector("span").textContent=t.nombre;var c=document.createElement("ul");c.className="cats__sub",c.hidden=!0,t.subcategorias.slice().sort(function(f,L){return f.nombre.localeCompare(L.nombre,"es")}).forEach(function(f){var L=Ze(f.skus);if(L){var B=document.createElement("li"),h=document.createElement("button");h.type="button",h.innerHTML="<span></span><b>"+L+"</b>",h.querySelector("span").textContent=f.nombre;var O={nombre:t.nombre+" \xB7 "+f.nombre,skus:Ye(f.skus),boton:h,slug:f.slug};Ce[f.slug]={cat:O,padre:i,sub:c},h.addEventListener("click",function(){Y(O)}),B.appendChild(h),c.appendChild(B)}});var v={nombre:t.nombre,skus:Ye(n),boton:i,slug:t.slug};Ce[t.slug]={cat:v,padre:i,sub:c},i.addEventListener("click",function(){var f=i.getAttribute("aria-expanded")==="true";i.setAttribute("aria-expanded",String(!f)),c.hidden=f,Y(v)}),o.appendChild(i),o.appendChild(c),k.appendChild(o)}}),Ba()}function Ba(){if(!Qe){Qe=!0;var e=null;try{e=new URLSearchParams(window.location.search).get("cat")}catch{return}var a=e&&Ce[e];a&&(a.padre.setAttribute("aria-expanded","true"),a.sub.hidden=!1,Y(a.cat),!window.matchMedia("(max-width: 900px)").matches&&I&&I.scrollIntoView&&I.scrollIntoView({block:"start"}))}}function Y(e){z=e,k.querySelectorAll(".es-activa").forEach(function(n){n.classList.remove("es-activa")}),e&&e.boton&&e.boton.classList.add("es-activa");try{var a=new URL(window.location.href);e&&e.slug?a.searchParams.set("cat",e.slug):a.searchParams.delete("cat"),window.history.replaceState(window.history.state,"",a.toString())}catch{}if(p&&p.value&&(p.value="",N="",G&&(G.hidden=!0)),Z(),k&&window.matchMedia("(max-width: 900px)").matches){k.hidden=!0,Q&&Q.setAttribute("aria-expanded","false");var t=document.querySelector("[data-tienda-grid]");t&&t.scrollIntoView&&t.scrollIntoView({behavior:"smooth",block:"start"})}}var ea=document.querySelector("[data-cuenta-limpiar]");ea&&ea.addEventListener("click",function(){p&&(p.value="",N=""),G&&(G.hidden=!0),Y(null),window.scrollTo({top:0,behavior:"smooth"})});var C=X?null:document.querySelector("[data-destacados]"),Ja=C?fetch("/assets/data/destacados.json",{signal:x(j)}).then(function(e){return e.ok?e.json():null}).catch(function(){return null}):null;try{C&&new URLSearchParams(window.location.search).get("cat")&&(C.hidden=!0)}catch{}function we(){C&&(C.hidden=!0)}function aa(){if(!C)return Promise.resolve();var e=C;return Ja.then(function(a){var t=(a&&a.skus||[]).map(function(r){return d[r]}).filter(function(r){return r&&r.stock>0&&!r.oculto});if(!t.length){we();return}e.querySelector("[data-destacados-titulo]").textContent=a.titulo||"Selecci\xF3n Emisha",e.querySelector("[data-destacados-sub]").textContent=a.subtitulo||"";var n=e.querySelector("[data-destacados-fila]");n.textContent="",t.forEach(function(r,o){n.appendChild(We(r,o))}),t.forEach(function(r){se(r.sku)}),e.dataset.listo="1",ta()})}function ta(){var e=C;if(e){if(!e.dataset.listo){(z||N)&&(e.hidden=!0);return}e.hidden=!!(z||N)}}var na=48,p=document.querySelector("[data-buscar]"),w=document.querySelector("[data-sugerencias]"),G=document.querySelector("[data-buscar-limpiar]"),N="",S=0,P=[],q=-1;function ra(e){return Pe(e.nombre+" "+String(e.sku||"").replace(/^AG-/,""))}function Pe(e){return(e||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}function oa(e,a){for(var t=0;t<a.length;t++)if(e._busca.indexOf(a[t])===-1)return!1;return!0}function ia(){var e=z?b.filter(function(t){return z.skus[t.sku]}):b;if(!N)return e;var a=N.split(/\s+/).filter(Boolean);return e.filter(function(t){return oa(t,a)})}function Z(){if(_){if(P=ia(),S=0,ta(),ca(),_.textContent="",!P.length){_.innerHTML='<p class="muted">Ninguna pieza coincide con esa b\xFAsqueda. Prueba con menos palabras.</p>';return}qe()}}function Va(){if(_){if(P=ia(),ca(),!S){Z();return}qe(Math.max(S,na))}}function ca(){if(I){var e=!!(z||N);I.hidden=!e,e&&(I.querySelector("[data-cuenta-titulo]").textContent=z?z.nombre:"Resultados",I.querySelector("[data-cuenta-n]").textContent=P.length+(P.length===1?" pieza":" piezas"),I.querySelector("[data-cuenta-limpiar]").hidden=!1)}}function qe(e){var a=Math.min(typeof e=="number"?e:S+na,P.length);a<S&&(a=S);for(var t=C&&!C.hidden?2:0,n=document.createDocumentFragment(),r=S;r<a;r++)n.appendChild(We(P[r],r+t));var o=_.querySelector("[data-ver-mas]");o&&o.remove(),_.appendChild(n);for(var i=S;i<a;i++)se(P[i].sku);S=a,S<P.length&&_.appendChild(Wa())}function Wa(){var e=document.createElement("div");e.dataset.verMas="",e.style.gridColumn="1/-1",e.style.textAlign="center",e.style.padding="10px 0 4px";var a=document.createElement("button");return a.type="button",a.className="btn btn--ghost",a.textContent="Ver m\xE1s ("+(P.length-S)+" piezas)",a.addEventListener("click",function(){qe()}),e.appendChild(a),e}function Ka(){if(w){var e=Pe(p.value.trim());if(e.length<2)return ee();for(var a=e.split(/\s+/).filter(Boolean),t=[],n=0;n<b.length&&t.length<8;n++)oa(b[n],a)&&t.push(b[n]);w.textContent="",q=-1,t.length?t.forEach(function(r){var o=document.createElement("li"),i=document.createElement("button");i.type="button",i.className="buscador__op",i.setAttribute("role","option"),i.innerHTML=(r.imagen?'<img alt="" loading="lazy" decoding="async" width="38" height="38">':"")+"<span></span><b>"+y(r.precio_centavos)+"</b>",i.querySelector("span").textContent=r.nombre,r.imagen&&Ke(i.querySelector("img"),r.imagen),i.addEventListener("click",function(){p.value=r.nombre,xe(r.nombre),ee()}),o.appendChild(i),w.appendChild(o)}):w.innerHTML='<li class="buscador__vacio">Sin coincidencias</li>',w.hidden=!1,p.setAttribute("aria-expanded","true")}}function ee(){w&&(w.hidden=!0,q=-1,p&&p.setAttribute("aria-expanded","false"))}function sa(e){var a=w.querySelectorAll(".buscador__op");a.length&&(q>=0&&a[q].removeAttribute("aria-selected"),q=(q+e+a.length)%a.length,a[q].setAttribute("aria-selected","true"),a[q].scrollIntoView({block:"nearest"}))}function xe(e){N=Pe(e.trim()),G&&(G.hidden=!e),Z()}if(p){var la;p.addEventListener("input",function(){clearTimeout(la);var e=p.value;la=setTimeout(function(){xe(e),Ka()},140)}),p.addEventListener("keydown",function(e){w.hidden||(e.key==="ArrowDown"?(e.preventDefault(),sa(1)):e.key==="ArrowUp"?(e.preventDefault(),sa(-1)):e.key==="Enter"&&q>=0?(e.preventDefault(),w.querySelectorAll(".buscador__op")[q].click()):e.key==="Escape"&&ee())}),p.addEventListener("blur",function(){setTimeout(ee,140)})}G&&G.addEventListener("click",function(){p.value="",xe(""),ee(),p.focus()});var ua="emisha-datos-envio-v1",da=["nombre","email","telefono","calle","colonia","cp","ciudad","estado","referencias"],fa=document.querySelector("[data-pagar]"),m=document.querySelector("[data-checkout]"),u=m&&m.querySelector("[data-checkout-form]");fa&&m&&u&&(fa.addEventListener("click",$a),u.addEventListener("submit",function(e){e.preventDefault(),Za(Ya())}),m.querySelector("[data-cerrar]").addEventListener("click",K),u.addEventListener("change",function(e){if(e.target.name==="referencia"){var a=u.querySelector("[data-referencia-detalle]");a&&(a.hidden=!(e.target.value==="otro"||e.target.value==="recomendacion"))}}));function $a(){var e=J();e.piezas&&(ue(),M(""),Qa(),ve="",ze(),D=null,fe(),m.showModal?m.showModal():m.setAttribute("open",""))}function fe(){var e=J(),a=D&&D.cp===va()?D:null,t=He(e),n=a?a.propio:t.propio,r=a?a.ag:t.ag,o=n+r,i=t.pendiente&&!(a&&a.completa),c=a&&a.paqueteria?"Env\xEDo \xB7 "+a.paqueteria+(a.dias?" \xB7 "+a.dias+(a.dias===1?" d\xEDa":" d\xEDas"):""):Be(e.kg),v=a&&a.agPaq?"Env\xEDo del proveedor a nuestro taller \xB7 "+a.agPaq:"Env\xEDo del proveedor a nuestro taller (aprox.)",f=oe?' <span style="color:var(--muted)">\xB7  calculando\u2026</span>':"",L=Object.keys(l.lineas).some(function(h){return d[h]&&d[h].origen==="ag"&&d[h].sale_de!=="taller"}),B=Object.keys(l.lineas).some(function(h){return d[h]&&d[h].sale_de==="taller"});m.querySelector("[data-checkout-resumen]").innerHTML="<div><span>"+e.piezas+(e.piezas===1?" pieza":" piezas")+"</span><span>"+y(e.centavos)+"</span></div>"+(e.hayPropio||e.hayAG?"<div><span>"+R(i?"Env\xEDo":c)+"</span><span>"+(i?"Se calcula con tu direcci\xF3n":n===0?"Gratis":y(n))+(e.hayAG?"":f)+"</span></div>":"")+(e.hayAG?"<div><span>"+R(v)+"</span><span>"+y(r)+f+"</span></div>":"")+'<div class="checkout__total"><span>Total</span><span>'+y(e.centavos+(i?r:o))+(i?" + env\xEDo":"")+"</span></div>"+(L?'<div style="display:block;font-size:.86rem;color:var(--muted);margin-top:8px">Algunas refacciones de tu carrito las surte nuestro proveedor: llegan primero a nuestro taller y de aqu\xED te las mandamos, as\xED que pueden tardar unos d\xEDas m\xE1s. Si algo no estuviera disponible, te avisamos y te devolvemos tu dinero.</div>':B?'<div style="display:block;font-size:.86rem;color:var(--muted);margin-top:8px">Algunas refacciones de tu carrito salen de nuestro taller en 2 a 4 d\xEDas h\xE1biles. Si algo no estuviera disponible, te avisamos y te devolvemos tu dinero.</div>':"")}function va(){return T?(T.value||"").trim():""}function Le(){var e=J().hayAG&&!!(s&&s.ag),a=!!(s&&s.cotizado)||ye(J());if(!(!e&&!a)){var t=va();if(/^[0-9]{5}$/.test(t)){var n={calle:ae("calle"),colonia:ae("colonia"),cp:t,ciudad:ae("ciudad"),estado:ae("estado"),referencias:ae("referencias")},r=!!(n.calle&&n.colonia&&n.ciudad&&n.estado);if(!(!r&&!e)){var o=Object.keys(l.lineas).map(function(c){return{sku:c,cantidad:l.lineas[c]}});if(o.length){var i=++ge;oe=!0,fe(),fetch(te+"/cotizar-envio",{method:"POST",signal:x(Te),headers:{"Content-Type":"application/json"},body:JSON.stringify({lineas:o,envio:n})}).then(function(c){return c.ok?c.json():null}).then(function(c){if(i===ge){if(oe=!1,c&&typeof c.envio_centavos=="number"){var v=typeof c.envio_propio_centavos=="number";D={cp:t,centavos:c.envio_centavos,propio:v?c.envio_propio_centavos:c.envio_centavos,ag:v&&c.envio_ag?c.envio_ag.centavos:0,agPaq:c.envio_ag?c.envio_ag.paqueteria:null,completa:v?!!c.direccion_completa:!0,paqueteria:c.modo==="cotizado"?c.paqueteria:null,dias:c.modo==="cotizado"?c.dias:null}}fe()}}).catch(function(){i===ge&&(oe=!1,fe())})}}}}}function ae(e){return u&&u.elements[e]?(u.elements[e].value||"").trim():""}function K(){m.close?m.close():m.removeAttribute("open")}function Xa(){try{return JSON.parse(localStorage.getItem("emisha-origen-v1"))||void 0}catch{return}}function Qa(){try{var e=JSON.parse(localStorage.getItem(ua));if(!e)return;da.forEach(function(a){var t=u.elements[a];t&&!t.value&&e[a]&&(t.value=e[a])})}catch{}}function Ya(){var e={};da.forEach(function(a){e[a]=(u.elements[a]?u.elements[a].value:"").trim()});try{localStorage.setItem(ua,JSON.stringify(e))}catch{}return e.referencia=u.elements.referencia?u.elements.referencia.value:"",e.referencia_detalle=u.elements.referencia_detalle?u.elements.referencia_detalle.value.trim():"",e.acepta_marketing=!!(u.elements.acepta_marketing&&u.elements.acepta_marketing.checked),e}function Za(e){var a=Object.keys(l.lineas).map(function(n){return{sku:n,cantidad:l.lineas[n]}});if(a.length){if(a.length>100){K(),M("Un pedido admite hasta 100 productos distintos. Divide tu carrito en dos pedidos o escr\xEDbenos por WhatsApp al +52 55 7563 9255.",!0);return}var t=m.querySelector("[data-confirmar]");t.disabled=!0,t.textContent="Preparando el pago\u2026",fetch(te+"/pedido",{method:"POST",signal:x(Te),headers:{"Content-Type":"application/json"},body:JSON.stringify({carrito_id:l.carrito_id,lineas:a,comprador:{nombre:e.nombre,email:e.email,telefono:e.telefono,referencia:e.referencia,referencia_detalle:e.referencia_detalle,acepta_marketing:e.acepta_marketing},origen_web:Xa(),envio:{calle:e.calle,colonia:e.colonia,cp:e.cp,ciudad:e.ciudad,estado:e.estado,referencias:e.referencias}})}).then(function(n){return n.json().then(function(r){return{status:n.status,datos:r}})}).then(function(n){if((n.status===201||n.status===200)&&n.datos.url_pago){if(!ha.test(String(n.datos.url_pago))){pe(),K(),M("No se pudo abrir Mercado Pago. Int\xE9ntalo de nuevo en un momento o escr\xEDbenos por WhatsApp al +52 55 7563 9255 y te mandamos el link de pago.",!0);return}try{localStorage.setItem("emisha-ultimo-pedido",n.datos.pedido_id)}catch{}window.location.href=n.datos.url_pago;return}if(n.status===409&&n.datos.faltantes){pe(),K(),n.datos.faltantes.forEach(function(r){d[r.sku]&&(d[r.sku].stock=r.available),U(r.sku,Math.min(l.lineas[r.sku]||0,r.available))}),M("El inventario cambi\xF3 mientras armabas tu carrito: lo ajustamos a las piezas que s\xED hay. Revisa las cantidades y vuelve a intentar.",!0);return}pe(),K(),n.status===503?M("El pago en l\xEDnea se activa muy pronto. Mientras tanto escr\xEDbenos por WhatsApp al +52 55 7563 9255 con lo que traes en el carrito y te lo apartamos.",!0):M(n.datos&&n.datos.error||"No se pudo iniciar el pago. Int\xE9ntalo de nuevo.",!0)}).catch(function(n){pe(),K(),M(n&&n.name==="TimeoutError"?"Mercado Pago est\xE1 tardando en responder. Int\xE9ntalo de nuevo en un momento o escr\xEDbenos por WhatsApp al +52 55 7563 9255.":"No se pudo iniciar el pago. Revisa tu conexi\xF3n e int\xE9ntalo de nuevo.",!0)})}}var T=u&&u.elements.cp,A=u&&u.elements.colonia,g=m&&m.querySelector("[data-colonia-sel]"),Me=m&&m.querySelector("[data-cp-aviso]"),ve="",Ie=!1;function F(e){Me&&(Me.textContent=e||"",Me.hidden=!e)}function $(e){g&&(g.hidden=!0,g.required=!1),A.hidden=!1,A.required=!0,e!==void 0&&(A.value=e)}function et(e){if(!g)return $();g.textContent="";var a=document.createElement("option");a.value="",a.textContent="Elige tu colonia\u2026",g.appendChild(a),e.forEach(function(n){var r=document.createElement("option");r.value=n,r.textContent=n,g.appendChild(r)});var t=document.createElement("option");t.value="__otra__",t.textContent="Otra (escribirla)",g.appendChild(t),A.value&&e.indexOf(A.value)!==-1?g.value=A.value:(g.value="",A.value=""),g.hidden=!1,g.required=!0,A.hidden=!0,A.required=!1}g&&g.addEventListener("change",function(){if(g.value==="__otra__"){$(""),A.focus();return}A.value=g.value,Le()});function ze(){if(T){var e=(T.value||"").trim();if(!/^[0-9]{5}$/.test(e)){F("");return}e!==ve&&(ve=e,F("Buscando\u2026"),fetch(te+"/cp?codigo="+e,{signal:x(j)}).then(function(a){return a.json().then(function(t){return{ok:a.ok,datos:t}})}).then(function(a){if(!a.ok){Ie&&(u.elements.ciudad.value="",u.elements.estado.value="",Ie=!1),$(),F("No encontramos ese c\xF3digo postal. Escribe los datos a mano.");return}u.elements.ciudad.value=a.datos.municipio,u.elements.estado.value=a.datos.estado,Ie=!0,Le();var t=a.datos.colonias||[];t.length===1?($(t[0]),F(a.datos.municipio+", "+a.datos.estado)):t.length>1?(et(t),F(a.datos.municipio+", "+a.datos.estado+" \xB7 elige tu colonia")):($(),F(a.datos.municipio+", "+a.datos.estado))}).catch(function(){ve="",$(),F("No pudimos consultar el c\xF3digo postal. Escribe los datos a mano.")}))}}T&&(T.addEventListener("input",function(){/^[0-9]{5}$/.test(T.value.trim())&&ze()}),T.addEventListener("blur",ze)),["calle","colonia"].forEach(function(e){var a=u&&u.elements[e];a&&a.addEventListener("blur",function(){(!D||!D.completa&&(s&&s.cotizado||ye(J())))&&Le()})});function pe(){var e=m.querySelector("[data-confirmar]");e.disabled=!1,e.textContent="Continuar al pago"}Ma()})();
+/* Emisha — tienda: catálogo vivo + carrito + checkout.
+   El catálogo y el stock vienen del worker de checkout (que a su vez habla
+   con el inventario central). Aquí no hay precios propios: lo que pinta la
+   página es informativo y el cobro real siempre se calcula en el servidor.
+
+   El carrito vive en localStorage. El carrito_id identifica UN intento de
+   compra: si el contenido cambia, se genera uno nuevo; si solo se reintenta
+   el pago (doble clic, recarga), se conserva y el servidor responde con el
+   mismo pedido (replay seguro). */
+(function () {
+  'use strict';
+
+  var API = 'https://emisha-checkout.matosic-hrvoje.workers.dev';
+
+  // Segundo origen: refacciones Bambu Lab que surte el mayorista. NO entran
+  // al carrito — el checkout aparta stock en el inventario propio y estas
+  // piezas están en la bodega del mayorista, así que se piden por WhatsApp. Van
+  // marcadas para que se note que es otro camino, no un botón roto.
+  var AG_API = 'https://catalogo.emisha.com.mx';
+  var WA = 'https://wa.me/525575639255?text=';
+
+  // Tope de espera: si el worker no contesta en este tiempo, se da por caído
+  // y se ofrece WhatsApp. Un «Cargando…» eterno se ve igual que una página
+  // rota. AbortSignal.timeout no existe en navegadores viejos (Safari < 16):
+  // ahí la petición sale sin tope, como antes.
+  var T_LEER = 15000;     // GET de catálogo y JSON
+  var T_ENVIAR = 30000;   // POST (cotizar, crear el pedido)
+  function limite(ms) {
+    return (window.AbortSignal && AbortSignal.timeout) ? AbortSignal.timeout(ms) : undefined;
+  }
+
+  // Para lo que va dentro de innerHTML (también entre comillas de atributo).
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  // El botón de pagar solo lleva a Mercado Pago. Si el worker devolviera otra
+  // cosa (configuración rota, respuesta alterada), no se sigue.
+  var URL_MP = /^https:\/\/([a-z0-9-]+\.)*mercadopago\.com(\.mx)?\//;
+
+  // Las fotos de CanalPulse salen de un Directus que redimensiona al vuelo:
+  // la original pesa 15–45 KB en JPEG; a 480 px en WebP, 5–12 KB. La tarjeta
+  // mide ~170–230 px, así que 480 alcanza para pantallas 2x. Si el
+  // redimensionado fallara, la tarjeta vuelve a la original (ver foto()).
+  var CANALPULSE = /^https:\/\/admin\.canalpulse\.com\/assets\/[0-9a-f-]+$/;
+  function fotoChica(url) {
+    return CANALPULSE.test(url || '') ? url + '?width=480&format=webp' : url;
+  }
+
+  // <img> de producto. La caja .prod__media ya tiene aspect-ratio 1:1 y la
+  // foto va en absoluto, así que cargarla no mueve nada; width/height van
+  // igual, por si la foto se usa fuera de esa caja. La primera fila de
+  // tarjetas es lo más grande que se ve al abrir (el LCP): esas no esperan al
+  // lazy-load, y las dos primeras van con prioridad alta.
+  // alFallar: qué hacer si ni la original carga (opcional).
+  function foto(url, alt, orden, alFallar) {
+    var img = document.createElement('img');
+    var chica = fotoChica(url);
+    img.src = chica;
+    img.alt = alt;
+    img.width = 480;
+    img.height = 480;
+    img.decoding = 'async';
+    if (orden != null && orden < 4) {
+      img.loading = 'eager';
+      if (orden < 2) img.setAttribute('fetchpriority', 'high');
+    } else {
+      img.loading = 'lazy';
+    }
+    var reintentada = chica === url;
+    img.addEventListener('error', function () {
+      if (!reintentada) { reintentada = true; img.src = url; return; }
+      if (alFallar) alFallar();
+    });
+    return img;
+  }
+
+  // Modo "solo impresión 3D": lo prende la portada con
+  // <div data-tienda-grid data-solo="bambu">. Deja fuera las 1,500 piezas
+  // impresas del catálogo propio y enseña únicamente lo de impresora:
+  // las refacciones Bambu Lab del mayorista más los hotends y placas propios.
+  // /tienda/ no lleva el atributo, así que ahí sigue saliendo todo.
+  // Cuando las placas entren al inventario, basta con que su SKU empiece
+  // con uno de estos prefijos para que aparezcan solas.
+  // 'EMI-CP-' son las placas Cold Plate, que ya viven en CanalPulse con stock:
+  // sin este prefijo el catálogo vivo las trae pero la portada las esconde.
+  // 'E-PLA-' y 'E-PETG-' son los filamentos propios: en CanalPulse viven con
+  // el SKU con el que se publican en MercadoLibre, no con uno EMI-.
+  var PREFIJOS_PROPIOS_3D = ['EMI-HE-', 'EMI-PL-', 'EMI-PLACA-', 'EMI-HOTEND-',
+                             'EMI-CP-', 'E-PLA-', 'E-PETG-'];
+
+  // A dónde lleva la tarjeta al hacerle clic. Las curadas ya traen su 'pagina'
+  // en el JSON; las del catálogo vivo se resuelven por prefijo de SKU, que es
+  // lo único que comparten (EMI-CP-* son las camas, EMI-HE-* las boquillas).
+  // Las 1,500 piezas impresas y las del mayorista no tienen página: se quedan sin
+  // enlace, igual que hoy.
+  var PAGINA_POR_PREFIJO = [
+    ['EMI-CP-', '/placas/'], ['EMI-PL-', '/placas/'], ['EMI-PLACA-', '/placas/'],
+    ['EMI-HE-', '/hotends/'], ['EMI-HOTEND-', '/hotends/'],
+    ['EMI-FIL-', '/filamentos/']
+  ];
+
+  // sku -> ficha, armado con el archivo curado. Incluye el SKU de inventario
+  // ('en_inventario'), que es con el que llega la pieza del catálogo vivo.
+  // Las propias que viven solo en el inventario (sin renglón en
+  // propios-3d.json) y tienen ficha escrita a mano.
+  var PAGINA_POR_SKU = { 'EMI-HE-FUNDA-A1': '/hotends/funda-silicona-a1/' };
+
+  // sku -> perfil (filamento, placa, hotend, boquilla), del mismo archivo
+  // curado. Lo que no está ahí se resuelve por prefijo.
+  var PERFIL_POR_SKU = {};
+  var PERFIL_POR_PREFIJO = [
+    ['E-PLA-', 'filamento'], ['E-PETG-', 'filamento'], ['EMI-FIL-', 'filamento'],
+    ['EMI-CP-', 'placa'], ['EMI-PL-', 'placa'], ['EMI-PLACA-', 'placa'],
+    ['EMI-HE-', 'hotend'], ['EMI-HOTEND-', 'hotend']
+  ];
+
+  function perfilDe(p) {
+    if (p.perfil) return p.perfil;
+    if (PERFIL_POR_SKU[p.sku]) return PERFIL_POR_SKU[p.sku];
+    for (var i = 0; i < PERFIL_POR_PREFIJO.length; i++) {
+      if (p.sku.indexOf(PERFIL_POR_PREFIJO[i][0]) === 0) return PERFIL_POR_PREFIJO[i][1];
+    }
+    return 'refaccion';
+  }
+
+  // Las cajas de 5 y 10 kg viven en CanalPulse (se venden en MercadoLibre) pero
+  // no se venden en el sitio: decisión de Hrvoje, 14 sep 2026. El worker de
+  // checkout las rechaza igual, por si quedaron en un carrito guardado.
+  function fueraDelSitio(p) {
+    return /-(5|10)KG-/i.test(p.sku);
+  }
+
+  function paginaDe(p) {
+    if (PAGINA_POR_SKU[p.sku]) return PAGINA_POR_SKU[p.sku];
+    if (p.pagina) return p.pagina;
+    for (var i = 0; i < PAGINA_POR_PREFIJO.length; i++) {
+      if (p.sku.indexOf(PAGINA_POR_PREFIJO[i][0]) === 0) return PAGINA_POR_PREFIJO[i][1];
+    }
+    return '';
+  }
+
+  // Boquillas y placas propias que todavía NO viven en el inventario: hoy se
+  // piden por WhatsApp. Se leen de un archivo curado a mano. Cuando entren a
+  // CanalPulse con stock, el catálogo en vivo las trae solas y este archivo
+  // se puede vaciar.
+  function catalogoPropio3D() {
+    return fetch('/assets/data/propios-3d.json', { signal: limite(T_LEER) })
+      .then(function (r) { return r.ok ? r.json() : { productos: [] }; })
+      .then(function (d) {
+        var lista = d.productos || [];
+        // El mapa se arma con TODO el archivo, incluso lo que ya vive en
+        // inventario: es de ahí de donde sale la ficha de las camas, que
+        // llegan del catálogo vivo con otro SKU (EMI-CP-*).
+        lista.forEach(function (p) {
+          // El tipo también se hereda: la pieza que llega del catálogo vivo no
+          // trae perfil, y sin él se queda fuera del árbol de la portada.
+          if (p.perfil) {
+            PERFIL_POR_SKU[p.sku] = p.perfil;
+            if (p.en_inventario) PERFIL_POR_SKU[p.en_inventario] = p.perfil;
+          }
+          if (!p.pagina) return;
+          PAGINA_POR_SKU[p.sku] = p.pagina;
+          if (p.en_inventario) PAGINA_POR_SKU[p.en_inventario] = p.pagina;
+        });
+        return lista.map(function (p) {
+          return {
+            sku: p.sku, nombre: p.nombre, detalle: p.detalle,
+            precio_centavos: p.precio_centavos, imagen: p.imagen,
+            perfil: p.perfil, pagina: p.pagina, wa: p.wa,
+            en_inventario: p.en_inventario,
+            origen: 'propio-3d', stock: 0, disponible: true
+          };
+        });
+      })
+      .catch(function () { return []; });
+  }
+
+  function esPropia3D(p) {
+    for (var i = 0; i < PREFIJOS_PROPIOS_3D.length; i++) {
+      if (p.sku.indexOf(PREFIJOS_PROPIOS_3D[i]) === 0) return true;
+    }
+    return false;
+  }
+  var LLAVE = 'emisha-carrito-v1';
+
+  var catalogo = [];          // [{sku, nombre, precio_centavos, stock}]
+  var porSku = {};
+  var envioCfg = null;        // {centavos, gratis_desde_centavos} — lo manda el worker
+  // Envío cotizado con la paquetería para ESTA dirección. Null mientras no
+  // haya dirección completa (o si el worker no cotiza): ahí manda la tarifa
+  // plana. Se guarda el CP con el que se cotizó para no reusarlo si lo cambian.
+  var cotizacion = null;
+  var cotizando = false;      // hay una cotización en vuelo
+  var cotTurno = 0;           // solo cuenta la respuesta de la última que se pidió
+
+  /* --- Estado del carrito ---------------------------------------------- */
+
+  function cargarCarrito() {
+    try {
+      var c = JSON.parse(localStorage.getItem(LLAVE));
+      if (c && c.carrito_id && c.lineas) {
+        // Carritos de antes del 23 nov 2026: las refacciones iban con «AG-» y
+        // el catálogo ya las publica sin prefijo. Se renombran para no perderlas.
+        Object.keys(c.lineas).forEach(function (sku) {
+          if (/^AG-/.test(sku)) {
+            var nuevo = sku.replace(/^AG-/, '');
+            c.lineas[nuevo] = (c.lineas[nuevo] || 0) + c.lineas[sku];
+            delete c.lineas[sku];
+          }
+        });
+        return c;
+      }
+    } catch (e) { /* carrito corrupto: se empieza de cero */ }
+    return { carrito_id: nuevoId(), lineas: {} };  // lineas: {sku: cantidad}
+  }
+
+  function nuevoId() {
+    return (crypto.randomUUID) ? crypto.randomUUID()
+      : 'c-' + Date.now() + '-' + Math.random().toString(36).slice(2);
+  }
+
+  var carrito = cargarCarrito();
+
+  function guardar() { localStorage.setItem(LLAVE, JSON.stringify(carrito)); }
+
+  // Cambió el contenido => es OTRO intento de compra: nuevo carrito_id.
+  function fijarCantidad(sku, n) {
+    // Las piezas del mayorista SÍ se venden: no se apartan en CanalPulse (no son de
+    // esta bodega) pero se cobran igual y el taller se las pide al mayorista con la
+    // dirección del cliente. Las propias curadas siguen fuera del carrito:
+    // ésas no existen en ningún inventario todavía, así que no hay qué cobrar.
+    var _p = porSku[sku];
+    if (_p && _p.origen === 'propio-3d') return;
+    n = Math.max(0, Math.min(n, (porSku[sku] && porSku[sku].stock) || 0));
+    if (n === 0) delete carrito.lineas[sku];
+    else carrito.lineas[sku] = n;
+    carrito.carrito_id = nuevoId();
+    guardar();
+    pintarCantidad(sku);
+    pintarCarrito();
+  }
+
+  /* --- Utilidades ------------------------------------------------------- */
+
+  var mxn = new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN' });
+  function precio(centavos) { return mxn.format(centavos / 100); }
+
+  // Las piezas del mayorista salen del mayorista en su propio paquete y pagan lo que cobra
+  // el mayorista; el envío de Emisha se calcula
+  // solo con lo propio. Igual que armarCarrito() del worker.
+  function totalCarrito() {
+    var t = 0, piezas = 0, kg = 0, propio = 0, taller = 0, agGramos = 0, hayPropio = false, hayAG = false;
+    Object.keys(carrito.lineas).forEach(function (sku) {
+      var p = porSku[sku];
+      if (!p) return;
+      var n = carrito.lineas[sku];
+      t += p.precio_centavos * n;
+      piezas += n;
+      if (p.origen === 'ag' && p.sale_de !== 'taller') {
+        hayAG = true;
+        agGramos += gramosAG(p) * n;
+      } else {
+        hayPropio = true;
+        propio += p.precio_centavos * n;
+        if (p.sale_de === 'taller') taller += p.precio_centavos * n;
+        kg += kgFilamento(p) * n;
+      }
+    });
+    // Redondeado al gramo: 0.75 kg sumados en flotante dan 9.999… y no 10.
+    return {
+      centavos: t, piezas: piezas, kg: Math.round(kg * 1000) / 1000,
+      propio: propio, taller: taller, hayPropio: hayPropio, hayAG: hayAG, agGramos: agGramos
+    };
+  }
+
+  // Peso del paquete del mayorista por pieza: los kilos del rollo más carrete y caja;
+  // lo demás, el bulto promedio. Mismos números que gramosEnvioAG() del worker.
+  function gramosAG(p) {
+    var cfg = (envioCfg && envioCfg.ag) || {};
+    var kg = kgFilamento(p);
+    return kg > 0 ? kg * 1000 + (cfg.empaque_filamento_g || 300) : (cfg.pieza_g || 400);
+  }
+
+  // Aproximado del envío del mayorista antes de saber el CP: DHL, primer kilo más
+  // kilos extra. Con el CP, /cotizar-envio da el número de verdad (que puede
+  // salir más barato por Paquete Express, o más caro en zona extendida).
+  function envioAGAprox(gramos) {
+    var cfg = envioCfg && envioCfg.ag;
+    if (!cfg || !gramos) return 0;
+    var extra = Math.max(0, Math.ceil(gramos / 1000) - 1);
+    return cfg.base_centavos + extra * cfg.kg_extra_centavos;
+  }
+
+  // Lo que cobra el proveedor por mandar al taller las piezas que llegan ahí.
+  // Igual que en el worker, que es el que cobra.
+  function envioTaller(t) {
+    var cfg = envioCfg && envioCfg.taller;
+    if (!cfg || !cfg.centavos || !(t.taller > 0)) return 0;
+    return cfg.gratis_desde_centavos && t.taller >= cfg.gratis_desde_centavos ? 0 : cfg.centavos;
+  }
+
+  // Con filamento el envío lo cotiza la paquetería y nunca es gratis
+  // (cotizaFilamento() del worker): sin dirección no hay número que enseñar.
+  function envioPorCotizar(t) {
+    return !!(envioCfg && envioCfg.cotiza_filamento && t.hayPropio && t.kg > 0);
+  }
+
+  // El envío sin cotizar: lo propio con las reglas de siempre, lo del mayorista aprox.
+  // `pendiente`: lo propio espera la dirección y no suma todavía.
+  function envioEstimado(t) {
+    var pendiente = envioPorCotizar(t);
+    // Con piezas del mayorista nuestra guía se paga siempre (llegan al taller y de
+    // aquí salen): sin «gratis». Igual que planaForzada() del worker (17 dic 2026).
+    var propio = (t.hayPropio || t.hayAG) && !pendiente
+      ? (t.hayAG ? Math.max(costoEnvio(t.propio, t.kg), (envioCfg && envioCfg.centavos) || 0) : costoEnvio(t.propio, t.kg)) : 0;
+    var ag = (t.hayAG ? envioAGAprox(t.agGramos) : 0) + envioTaller(t);
+    return { propio: propio, ag: ag, total: propio + ag, pendiente: pendiente };
+  }
+
+  // Kilos de filamento de una pieza: la MISMA regla que kgFilamento() del
+  // worker, que es el que cobra. Emisha trae los kilos en el SKU
+  // (E-PLA-M-1KG-*); Bambu Lab (mayorista, perfil 'filamento') en el nombre.
+  function kgFilamento(p) {
+    var s = /^E-(?:PLA|PETG)-.*-(\d+(?:\.\d+)?)KG-/i.exec(p.sku || '');
+    if (s) return Number(s[1]);
+    if (p.perfil !== 'filamento') return 0;
+    var kg = /(\d+(?:[.,]\d+)?)\s*KG\b/i.exec(p.nombre || '');
+    if (kg) return Number(kg[1].replace(',', '.'));
+    var juego = /(\d+)\s*X\s*(\d+)\s*G\b/i.exec(p.nombre || '');
+    if (juego) return Number(juego[1]) * Number(juego[2]) / 1000;
+    return 0;
+  }
+
+  // Con 10 kg o más de filamento el envío tiene su propia tarifa, aunque el
+  // subtotal pase del envío gratis.
+  function envioPorFilamento(kg) {
+    return !!(envioCfg && envioCfg.filamento_centavos && envioCfg.filamento_desde_kg &&
+      kg >= envioCfg.filamento_desde_kg);
+  }
+
+  function etiquetaEnvio(kg) {
+    return envioPorFilamento(kg)
+      ? 'Envío (' + envioCfg.filamento_desde_kg + ' kg o más de filamento)'
+      : 'Envío';
+  }
+
+  // Informativo: el cobro real del envío siempre lo calcula el worker.
+  function costoEnvio(subtotalCentavos, kg) {
+    if (envioPorFilamento(kg)) return envioCfg.filamento_centavos;
+    if (!envioCfg || !envioCfg.centavos) return 0;
+    if (envioCfg.gratis_desde_centavos && subtotalCentavos >= envioCfg.gratis_desde_centavos) return 0;
+    return envioCfg.centavos;
+  }
+
+  /* --- Pintado ---------------------------------------------------------- */
+
+  var grid = document.querySelector('[data-tienda-grid]');
+  var soloBambu = !!(grid && grid.getAttribute('data-solo') === 'bambu');
+  var aviso = document.querySelector('[data-tienda-aviso]');
+  var cartBtn = document.querySelector('[data-cart-abrir]');
+  var cartN = document.querySelector('[data-cart-n]');
+  var cartTotal = document.querySelector('[data-cart-total]');
+  var drawer = document.querySelector('[data-cart-drawer]');
+  var fondo = document.querySelector('[data-cart-fondo]');
+  var lineasEl = document.querySelector('[data-cart-lineas]');
+  var cuentaEl = document.querySelector('[data-cart-cuenta]');
+
+  function avisar(texto, esError) {
+    if (!aviso) return;
+    aviso.textContent = texto || '';
+    aviso.hidden = !texto;
+    aviso.classList.toggle('tienda-aviso--error', !!esError);
+    // El aviso vive arriba del catálogo y el botón de pagar abajo: sin esto
+    // el error queda fuera de pantalla y parece que el clic no hizo nada.
+    if (texto && esError && aviso.scrollIntoView) {
+      aviso.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  // orden: posición de la tarjeta en lo que se ve primero (0 = la primera).
+  // Solo sirve para decidir qué fotos no esperan al lazy-load; sin orden,
+  // lazy.
+  function tarjeta(p, orden) {
+    var el = document.createElement('div');
+    el.className = 'prod';
+    el.dataset.sku = p.sku;
+
+    var esAG = p.origen === 'ag';
+    var esPropiaWA = p.origen === 'propio-3d';
+    var pocas = esPropiaWA ? '' : esAG
+      ? (p.disponible
+          ? (p.stock <= 3 ? '<span class="prod__pocas">Últimas ' + esc(p.stock) + '</span>' : '')
+          : '<span class="prod__pocas" style="color:var(--muted)">Sobre pedido</span>')
+      : (p.stock <= 3 ? '<span class="prod__pocas">Últimas ' + esc(p.stock) + '</span>' : '');
+
+    // Las propias curadas y las del mayorista agotadas llevan enlace de WhatsApp; las
+    // del mayorista con existencia se compran como cualquier otra pieza.
+    var agSobrePedido = esAG && !(p.disponible && p.stock > 0);
+    var acciones = (agSobrePedido || esPropiaWA)
+      ? '<a class="btn btn--ghost btn--sm btn--block" data-wa target="_blank" rel="noopener"></a>'
+      : '<button type="button" class="btn btn--primary btn--sm" data-agregar>Agregar</button>' +
+        '<div class="prod__stepper" data-stepper hidden>' +
+          '<button type="button" aria-label="Quitar una pieza" data-menos>−</button>' +
+          '<span data-cantidad aria-live="polite">0</span>' +
+          '<button type="button" aria-label="Agregar una pieza" data-mas>+</button>' +
+        '</div>';
+
+    // La foto y el nombre abren la página del producto cuando existe. La foto
+    // va con tabindex="-1": si no, cada tarjeta gastaría dos paradas del
+    // tabulador para llegar al mismo lado. El href se pone por propiedad, no
+    // dentro del innerHTML, por lo mismo que el nombre: aquí no se inyecta HTML.
+    var pagina = paginaDe(p);
+    var etqMedia = pagina ? 'a' : 'div';
+    var etqNombre = pagina ? 'a' : 'div';
+
+    el.innerHTML =
+      '<' + etqMedia + ' class="prod__media"' +
+        (pagina ? ' data-ver tabindex="-1" aria-hidden="true"' : ' aria-hidden="true"') + '>' +
+        '<span>' + esc(inicial(p.nombre)) + '</span>' +
+      '</' + etqMedia + '>' +
+      '<div class="prod__body">' +
+        '<' + etqNombre + ' class="prod__nombre"' + (pagina ? ' data-ver' : '') + '></' + etqNombre + '>' +
+        '<div class="prod__precio">' + precio(p.precio_centavos) + ' ' + pocas + '</div>' +
+        '<div class="prod__acciones">' + acciones + '</div>' +
+      '</div>';
+    el.querySelector('.prod__nombre').textContent = p.nombre;  // sin inyectar HTML
+    if (pagina) {
+      var enlaces = el.querySelectorAll('[data-ver]');
+      for (var e = 0; e < enlaces.length; e++) enlaces[e].href = pagina;
+    }
+
+    if (agSobrePedido || esPropiaWA) {
+      var wa = el.querySelector('[data-wa]');
+      if (esPropiaWA) {
+        wa.textContent = 'Pedir por WhatsApp';
+        wa.className = 'btn btn--accent btn--sm btn--block';   // las propias resaltan
+        wa.href = WA + encodeURIComponent(p.wa || ('Hola, quiero: ' + p.nombre));
+      } else {
+        wa.textContent = p.disponible ? 'Pedir por WhatsApp' : 'Preguntar sobre pedido';
+        wa.href = WA + encodeURIComponent(
+          (p.disponible
+            ? 'Hola, me interesa: '
+            : 'Hola, ¿pueden conseguir esta pieza sobre pedido? ') +
+          p.nombre + ' (' + skuPub(p.sku) + ')');
+      }
+      if (p.imagen) {
+        var m2 = el.querySelector('.prod__media');
+        m2.textContent = '';
+        // Si ni la foto original carga: la inicial, no un ícono roto.
+        m2.appendChild(foto(p.imagen, p.nombre, orden, function () {
+          m2.textContent = inicial(p.nombre);
+        }));
+      }
+      return el;
+    }
+    if (p.imagen) {
+      var media = el.querySelector('.prod__media');
+      media.textContent = '';
+      media.appendChild(foto(p.imagen, p.nombre, orden));
+    }
+    el.querySelector('[data-agregar]').addEventListener('click', function () {
+      fijarCantidad(p.sku, 1);
+    });
+    el.querySelector('[data-menos]').addEventListener('click', function () {
+      fijarCantidad(p.sku, (carrito.lineas[p.sku] || 0) - 1);
+    });
+    el.querySelector('[data-mas]').addEventListener('click', function () {
+      fijarCantidad(p.sku, (carrito.lineas[p.sku] || 0) + 1);
+    });
+    return el;
+  }
+
+  // Miniaturas del carrito y del buscador: la misma versión chica que la
+  // tarjeta (ya está en caché), con vuelta a la original si falla.
+  function miniatura(img, url) {
+    var chica = fotoChica(url);
+    img.src = chica;
+    if (chica === url) return;
+    img.onerror = function () { img.onerror = null; img.src = url; };
+  }
+
+  function inicial(nombre) {
+    return (nombre || '?').trim().charAt(0).toUpperCase();
+  }
+
+  // La misma pieza puede estar pintada dos veces: en la rejilla y en el panel
+  // de portada. Hay que repintar TODAS sus tarjetas, no solo la de la rejilla,
+  // o al agregar desde la portada el botón se queda igual y parece que el clic
+  // no hizo nada (la pieza sí entra al carrito).
+  function pintarCantidad(sku) {
+    var tarjetas = document.querySelectorAll('.prod[data-sku="' + sku + '"]');
+    if (!tarjetas.length) return;
+    var n = carrito.lineas[sku] || 0;
+    var p = porSku[sku];
+    for (var i = 0; i < tarjetas.length; i++) {
+      var el = tarjetas[i];
+      // Las piezas que se piden por WhatsApp no tienen botón de carrito ni
+      // stepper: no hay cantidad que pintar y el querySelector daría null.
+      var agregar = el.querySelector('[data-agregar]');
+      if (!agregar) continue;
+      agregar.hidden = n > 0;
+      el.querySelector('[data-stepper]').hidden = n === 0;
+      el.querySelector('[data-cantidad]').textContent = n;
+      el.querySelector('[data-mas]').disabled = p && n >= p.stock;
+    }
+  }
+
+  function pintarCarrito() {
+    var t = totalCarrito();
+    if (cartN) { cartN.hidden = t.piezas === 0; cartN.textContent = t.piezas; }
+    if (cartTotal) cartTotal.textContent = t.piezas ? precio(t.centavos) : 'Carrito';
+    pintarCajon(t);
+  }
+
+  // El cajón se repinta siempre, esté abierto o no: así abrirlo es instantáneo.
+  function pintarCajon(t) {
+    if (!lineasEl || !cuentaEl) return;
+    lineasEl.textContent = '';
+
+    if (!t.piezas) {
+      var vacio = document.createElement('p');
+      vacio.className = 'drawer__vacio';
+      vacio.textContent = 'Todavía no agregas nada.';
+      lineasEl.appendChild(vacio);
+      cuentaEl.textContent = '';
+      var pagar = drawer && drawer.querySelector('[data-pagar]');
+      if (pagar) pagar.disabled = true;
+      return;
+    }
+
+    Object.keys(carrito.lineas).forEach(function (sku) {
+      var p = porSku[sku];
+      if (p) lineasEl.appendChild(lineaCarrito(p, carrito.lineas[sku]));
+    });
+
+    var envio = envioEstimado(t);
+    // Con tarifa de filamento el envío gratis no aplica: no se promete. Y
+    // solo cuenta lo propio: lo del mayorista paga su envío aparte.
+    var falta = t.hayPropio && !envioPorFilamento(t.kg) && envioCfg && envioCfg.gratis_desde_centavos - t.propio;
+    cuentaEl.innerHTML =
+      '<div><span>' + t.piezas + (t.piezas === 1 ? ' pieza' : ' piezas') + '</span><span>' + precio(t.centavos) + '</span></div>' +
+      (t.hayPropio && envio.pendiente
+        ? '<div><span>Envío</span><span>Se calcula con tu dirección</span></div>' : '') +
+      ((t.hayPropio || t.hayAG) && !envio.pendiente
+        ? '<div><span>' + esc(etiquetaEnvio(t.kg)) + '</span><span>' + (envio.propio === 0 ? 'Gratis' : precio(envio.propio)) + '</span></div>' : '') +
+      (envio.propio > 0 && falta > 0 && !t.hayAG
+        ? '<div class="drawer__falta"><span>Te faltan ' + precio(falta) + (t.hayAG ? ' en productos Emisha' : '') + ' para el envío gratis</span></div>' : '') +
+      (t.hayAG || envio.ag > 0
+        ? '<div><span>Envío del proveedor a nuestro taller' + (t.hayAG ? ' (aprox.)' : '') + '</span><span>' + precio(envio.ag) + '</span></div>' : '') +
+      '<div class="drawer__total"><span>Total</span><span>' + precio(t.centavos + envio.total) +
+        (envio.pendiente ? ' + envío' : '') + '</span></div>';
+
+    var boton = drawer && drawer.querySelector('[data-pagar]');
+    if (boton) boton.disabled = false;
+  }
+
+  function lineaCarrito(p, n) {
+    var el = document.createElement('div');
+    el.className = 'linea';
+    el.innerHTML =
+      (p.imagen ? '<img class="linea__img" alt="" loading="lazy" decoding="async" width="56" height="56">' : '<div class="linea__img"></div>') +
+      '<div class="linea__txt">' +
+        '<div class="linea__nombre"></div>' +
+        '<div class="linea__fila">' +
+          '<div class="prod__stepper">' +
+            '<button type="button" aria-label="Quitar una pieza" data-menos>−</button>' +
+            '<span data-cantidad>' + esc(n) + '</span>' +
+            '<button type="button" aria-label="Agregar una pieza" data-mas>+</button>' +
+          '</div>' +
+          '<span class="linea__precio">' + precio(p.precio_centavos * n) + '</span>' +
+        '</div>' +
+      '</div>';
+    el.querySelector('.linea__nombre').textContent = p.nombre;
+    if (p.imagen) miniatura(el.querySelector('.linea__img'), p.imagen);
+    el.querySelector('[data-menos]').addEventListener('click', function () {
+      fijarCantidad(p.sku, (carrito.lineas[p.sku] || 0) - 1);
+    });
+    var mas = el.querySelector('[data-mas]');
+    mas.disabled = n >= p.stock;
+    mas.addEventListener('click', function () {
+      fijarCantidad(p.sku, (carrito.lineas[p.sku] || 0) + 1);
+    });
+    return el;
+  }
+
+  /* --- Abrir y cerrar el cajón ------------------------------------------ */
+
+  function abrirCajon() {
+    if (!drawer) return;
+    drawer.hidden = false;
+    if (fondo) fondo.hidden = false;
+    if (cartBtn) cartBtn.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+    var cerrar = drawer.querySelector('[data-cart-cerrar]');
+    if (cerrar) cerrar.focus();
+  }
+
+  function cerrarCajon() {
+    if (!drawer) return;
+    drawer.hidden = true;
+    if (fondo) fondo.hidden = true;
+    if (cartBtn) { cartBtn.setAttribute('aria-expanded', 'false'); cartBtn.focus(); }
+    document.body.style.overflow = '';
+  }
+
+  if (cartBtn) cartBtn.addEventListener('click', abrirCajon);
+  if (fondo) fondo.addEventListener('click', cerrarCajon);
+  if (drawer) {
+    drawer.querySelector('[data-cart-cerrar]').addEventListener('click', cerrarCajon);
+  }
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && drawer && !drawer.hidden) cerrarCajon();
+  });
+
+  /* --- Catálogo --------------------------------------------------------- */
+
+  // Si el mayorista no contesta, la tienda propia tiene que abrir igual: por eso el
+  // catch devuelve una lista vacía en vez de tumbar el Promise.all.
+  // sku -> slug de su ficha en /refacciones/ (lo escribe gen-refacciones.py).
+  // Si no carga, las tarjetas del mayorista solo se quedan sin enlace.
+  function slugsFichas() {
+    return fetch('/assets/data/refacciones-slugs.json', { signal: limite(T_LEER) })
+      .then(function (r) { return r.ok ? r.json() : {}; })
+      .catch(function () { return {}; });
+  }
+
+  function catalogoAG() {
+    var pSlugs = slugsFichas();
+    return fetch(AG_API + '/productos', { signal: limite(T_LEER) })
+      .then(function (r) { return r.ok ? r.json() : { productos: [] }; })
+      .then(function (d) { return pSlugs.then(function (slugs) { return [d, slugs || {}]; }); })
+      .then(function (par) {
+        var d = par[0], slugs = par[1];
+        return (d.productos || []).map(function (p) {
+          return {
+            // La ficha con foto, compatibilidad y para qué sirve: el clic en
+            // la tarjeta lleva ahí (antes las piezas del mayorista no abrían nada).
+            pagina: slugs[p.sku] ? '/refacciones/' + slugs[p.sku] + '/' : '',
+            // 'taller' = sale de nuestro taller en nuestro paquete (paga el
+            // envío propio, no el del proveedor). Igual que armarCarrito().
+            sale_de: p.sale_de || null,
+            sku: p.sku,
+            nombre: p.nombre,
+            precio_centavos: p.precio_centavos,
+            stock: p.stock,
+            imagen: p.imagen,
+            origen: 'ag',
+            marca: p.marca || null,
+            disponible: !!p.disponible,
+            perfil: p.perfil
+          };
+        });
+      })
+      // null (no []) = el catálogo del mayorista NO contestó: no es lo mismo
+      // que «no hay piezas», y con [] se borraban del carrito guardado.
+      .catch(function () { return null; });
+  }
+
+  // GET de JSON con tope de espera. Un 5xx cuenta como falla: sin esto, un
+  // error del worker se pintaba como «no hay piezas».
+  function leerJSON(url) {
+    return fetch(url, { signal: limite(T_LEER) }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    });
+  }
+
+  // Los tres orígenes se piden a la vez, pero no se esperan entre sí: lo
+  // propio (checkout + archivo curado) es lo primero de la rejilla y se pinta
+  // en cuanto llega; lo del mayorista va al final del catálogo y se suma cuando conteste.
+  // Así la primera fila (lo más grande que se ve al abrir) no espera a un
+  // servidor que ni siquiera sale en ella.
+  var pintado = false;     // ¿la rejilla ya enseña tarjetas de verdad?
+
+  function cargarCatalogo() {
+    if (!grid) return;
+    var pAG = catalogoAG();             // nunca rechaza: si AG cae, []
+    Promise.all([
+      leerJSON(API + '/productos'),
+      catalogoPropio3D()   // siempre: de aquí sale el mapa de fichas
+    ])
+      .then(function (par) {
+        armarPropio(par[0], par[1]);
+        if (catalogo.length) {
+          pintado = true;
+          pintarGrid();
+          pintarCarrito();   // sin las piezas de AG todavía; se repinta abajo
+          cargarDestacados();
+        }
+        return pAG;
+      })
+      .then(function (ag) {
+        var agCayo = ag === null;
+        sumarAG(ag || []);
+        limpiarCarrito(agCayo);
+        if (!catalogo.length) {
+          grid.innerHTML = '<p class="muted">Por ahora no hay piezas disponibles en línea. ' +
+            'Encuéntranos en la <a href="https://www.mercadolibre.com.mx/tienda/emisha" ' +
+            'target="_blank" rel="noopener">tienda oficial de MercadoLibre</a>.</p>';
+          ocultarDestacados();
+          return;
+        }
+        if (pintado) {
+          extenderGrid();
+        } else {
+          pintado = true;
+          pintarGrid();
+          cargarDestacados();
+        }
+        pintarCarrito();
+        // Sin el mayorista no se sabe qué piezas del enlace existen: el
+        // ?carrito= se queda en la barra para que recargar lo vuelva a armar.
+        if (!agCayo) carritoDeUrl();
+        agregarDeUrl();
+        // Necesita porSku completo (mayorista incluido) para contar solo lo que hay.
+        cargarCategorias();
+      })
+      .catch(function (e) {
+        if (window.console) console.error('[tienda] no se pudo armar el catálogo:', e);
+        grid.textContent = '';
+        var msg = document.createElement('p');
+        msg.className = 'muted';
+        var lento = e && e.name === 'TimeoutError';
+        msg.innerHTML = (lento
+          ? 'El catálogo está tardando más de lo normal. '
+          : 'No pudimos cargar el catálogo. ') +
+          'Recarga la página en un momento o pídenos lo que buscas por ' +
+          '<a href="https://wa.me/525575639255" target="_blank" rel="noopener">WhatsApp</a>.';
+        grid.appendChild(msg);
+        ocultarDestacados();
+      });
+  }
+
+  // Lo que manda el worker de checkout + las piezas curadas, sin el mayorista.
+  function armarPropio(datos, curadas) {
+    // Las tarjetas curadas solo se pintan en la portada; en /tienda/ el
+    // archivo se leyó nada más por el mapa de fichas.
+    var propias = soloBambu ? curadas : [];
+    envioCfg = datos.envio || null;
+    var vendibles = (datos.productos || []).filter(function (p) {
+      return !(p.stock <= 0 || fueraDelSitio(p));
+    });
+    catalogo = vendibles.filter(function (p) {
+      return soloBambu ? esPropia3D(p) : true;
+    });
+    // Una pieza que el inventario ya publica NO se vuelve a pintar desde el
+    // archivo curado: se enseñaba dos veces, una comprable y otra con botón
+    // de WhatsApp. Se compara contra el catálogo vivo en vez de contra una
+    // lista escrita a mano porque el SKU de inventario puede ser otro
+    // (las camas llegan como EMI-CP-*, las boquillas A1 como EMI-HE-HS-*):
+    // 'en_inventario' dice con cuál sale publicada.
+    // Cuenta TODO el inventario, agotados incluidos: si solo contaran los
+    // que tienen stock, un color agotado salía del catálogo vivo y volvía
+    // a entrar por aquí como tarjeta de WhatsApp.
+    var yaVivas = {};
+    (datos.productos || []).forEach(function (p) { yaVivas[p.sku] = true; });
+    propias = propias.filter(function (p) {
+      return !yaVivas[p.sku] && !(p.en_inventario && yaVivas[p.en_inventario]);
+    });
+
+    // Lo propio primero: es lo de Emisha, y es donde está el margen.
+    // Después las piezas curadas a mano, y hasta el final las del mayorista.
+    catalogo = catalogo.concat(propias);
+    porSku = {};
+    // El nombre normalizado se calcula UNA vez: el buscador corre en cada
+    // tecla sobre 1500 productos y no puede estar quitando acentos ahí.
+    // Lo que la portada no pinta (no es de impresión 3D) sí entra a porSku,
+    // marcado «oculto»: un enlace ?carrito= que arma el taller puede traerlo
+    // y antes se perdía sin avisar. No sale en rejilla, buscador ni conteos.
+    vendibles.forEach(function (p) { p.oculto = true; porSku[p.sku] = p; });
+    catalogo.forEach(function (p) { p.oculto = false; porSku[p.sku] = p; p._busca = buscable(p); });
+  }
+
+  // Lo del mayorista va al final: lo que ya está pintado sigue siendo el principio de la
+  // lista, así que no hace falta repintar (ver extenderGrid).
+  function sumarAG(ag) {
+    ag.forEach(function (p) { porSku[p.sku] = p; p._busca = buscable(p); });
+    catalogo = catalogo.concat(ag);
+  }
+
+  // Piezas del carrito que ya no existen, se quedaron sin stock, o son
+  // propias curadas (que nunca debieron entrar): fuera. Solo con el catálogo
+  // completo: antes de que llegue el mayorista, sus piezas parecerían inexistentes.
+  function limpiarCarrito(agCayo) {
+    var huboCambio = false;
+    Object.keys(carrito.lineas).forEach(function (sku) {
+      var p = porSku[sku];
+      // Mayorista caído: lo que no se reconoce puede ser suyo; se conserva.
+      if (!p && agCayo) return;
+      if (!p || p.origen === 'propio-3d' || (p.origen === 'ag' && !(p.disponible && p.stock > 0))) {
+        delete carrito.lineas[sku]; huboCambio = true;
+      }
+    });
+    if (huboCambio) { carrito.carrito_id = nuevoId(); guardar(); }
+  }
+
+  // ?carrito=SKU,SKU:2 — un carrito que arma el taller para mandarlo por
+  // WhatsApp. REEMPLAZA lo que hubiera (es el pedido de esa persona) y abre
+  // el cajón. Entra solo lo que hoy se puede comprar, topado al stock; lo
+  // demás se ignora. El parámetro se quita de la barra para que recargar
+  // no deshaga los cambios que haga el cliente.
+  // El SKU que ve la gente (links de WhatsApp, fichas): sin el prefijo
+  // interno «AG-». Nunca se dice de qué mayorista sale una pieza.
+  function skuPub(sku) { return String(sku || '').replace(/^(AG|MM)-/i, ''); }
+  // De un SKU público (o interno, de links viejos) a la pieza del catálogo.
+  function piezaDe(sku) {
+    var s = String(sku || '').trim(), sin = s.replace(/^(AG|MM)-/i, '');
+    return porSku[s] || porSku[sin] || porSku[sin.toUpperCase()] || porSku['AG-' + sin] || null;
+  }
+
+  function carritoDeUrl() {
+    var crudo = null;
+    try { crudo = new URLSearchParams(window.location.search).get('carrito'); } catch (e) { return; }
+    if (!crudo) return;
+    var antes = Object.keys(carrito.lineas);
+    var lineas = {};
+    crudo.split(',').forEach(function (par) {
+      var m = /^\s*([^:\s]+)(?::(\d+))?\s*$/.exec(par);
+      var p = m && piezaDe(m[1]);
+      if (!p || p.origen === 'propio-3d' || (p.origen === 'ag' && !(p.disponible && p.stock > 0))) return;
+      var n = Math.min((lineas[p.sku] || 0) + parseInt(m[2] || '1', 10), p.stock || 0);
+      if (n > 0) lineas[p.sku] = n;
+    });
+    try {
+      var u = new URL(window.location.href);
+      u.searchParams.delete('carrito');
+      history.replaceState(null, '', u.pathname + u.search + u.hash);
+    } catch (e) { /* sin URL/history: se queda en la barra, no pasa nada */ }
+    if (!Object.keys(lineas).length) return;
+    carrito.lineas = lineas;
+    carrito.carrito_id = nuevoId();
+    guardar();
+    antes.concat(Object.keys(lineas)).forEach(pintarCantidad);
+    pintarCarrito();
+    abrirCajon();
+  }
+
+  // ?agregar=SKU — el botón «Agregar al carrito» de las fichas estáticas
+  // (/filamentos/…). A diferencia de ?carrito=, SUMA una pieza a lo que ya
+  // hubiera y abre el cajón. Si la pieza ya no se puede comprar (agotada o
+  // fuera del catálogo vivo) se avisa en vez de abrir un cajón sin ella. El
+  // parámetro se quita para que recargar no sume otra.
+  function agregarDeUrl() {
+    var sku = null;
+    try { sku = new URLSearchParams(window.location.search).get('agregar'); } catch (e) { return; }
+    if (!sku) return;
+    try {
+      var u = new URL(window.location.href);
+      u.searchParams.delete('agregar');
+      history.replaceState(null, '', u.pathname + u.search + u.hash);
+    } catch (e) { /* sin URL/history: se queda en la barra */ }
+    var p = piezaDe(sku);
+    if (p) sku = p.sku;
+    if (!p || p.origen === 'propio-3d' || !(p.stock > 0)) {
+      avisar('Ese producto está agotado por ahora. Escríbenos por WhatsApp y te avisamos cuando vuelva.', true);
+      return;
+    }
+    fijarCantidad(sku, (carrito.lineas[sku] || 0) + 1);
+    abrirCajon();
+  }
+
+  /* --- Categorías -------------------------------------------------------- */
+  /* El inventario no manda categorías, así que el árbol se deriva de los
+     nombres (herramientas/categorizar.py) y se publica como JSON estático.
+     Si el archivo no carga, la tienda sigue funcionando sin barra lateral. */
+
+  var catsLista = document.querySelector('[data-cats-lista]');
+  var catsToggle = document.querySelector('[data-cats-toggle]');
+  var cuentaEl2 = document.querySelector('[data-cuenta]');
+  var arbol = [];
+  var catActiva = null;    // {nombre, skus:{sku:true}, boton, slug}
+  var catsPorSlug = {};    // slug -> {cat, padre, sub}: para abrir ?cat= al cargar
+  var catDeUrlAplicada = false;
+
+  if (catsToggle && catsLista) {
+    // En móvil la lista arranca cerrada; en escritorio siempre se ve.
+    if (window.matchMedia('(max-width: 900px)').matches) catsLista.hidden = true;
+    catsToggle.addEventListener('click', function () {
+      catsLista.hidden = !catsLista.hidden;
+      catsToggle.setAttribute('aria-expanded', String(!catsLista.hidden));
+    });
+  }
+
+  function cargarCategorias() {
+    if (!catsLista) return Promise.resolve();
+    return fetch('/assets/data/categorias.json', { signal: limite(T_LEER) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        arbol = soloBambu ? [] : (d.categorias || []);
+        arbol = arbol.concat(categoriasPorTipo());
+        pintarCategorias();
+      })
+      .catch(function () { /* sin categorías: la tienda sigue siendo usable */ });
+  }
+
+  // categorias.json lo genera categorizar.py sobre el inventario propio, así
+  // que ni las piezas del mayorista ni las curadas a mano salen en ninguna rama. En
+  // la portada el árbol se arma aquí: arriba el TIPO de pieza, que es como
+  // busca el cliente ("necesito una boquilla"), y adentro la marca.
+  var NOMBRE_PERFIL = {
+    placa: 'Placas de impresión',
+    boquilla: 'Boquillas',
+    hotend: 'Hotends',
+    filamento: 'Filamentos',
+    ams: 'AMS',
+    mantenimiento: 'Mantenimiento',
+    refaccion: 'Refacciones',
+    impresora: 'Impresoras'
+  };
+
+  // La marca es un dato, no una promesa: las piezas Emisha se arman con
+  // componentes de importación, así que aquí NO se dice quién las fabrica.
+  var MARCA = { 'propio-3d': 'Emisha', ag: 'Bambu Lab' };
+  // Refacciones del catálogo de piezas: la marca del fabricante de la pieza.
+  var MARCA_AG = { BAM: 'Bambu Lab', CRE: 'Creality', ANY: 'Anycubic' };
+
+  function categoriasPorTipo() {
+    var porTipo = {};
+    catalogo.forEach(function (p) {
+      var marca = p.origen === 'ag' ? (MARCA_AG[p.marca] || 'Bambu Lab') : MARCA[p.origen];
+      // En la portada, lo propio de impresión 3D que ya vive en CanalPulse
+      // (filamentos, camas, boquillas) es Emisha igual que su tarjeta curada:
+      // sin esto, al entrar al inventario desaparecía de su categoría.
+      if (!marca && soloBambu && !p.origen && esPropia3D(p)) marca = 'Emisha';
+      if (!marca) return;                     // el catálogo propio ya trae árbol
+      var t = perfilDe(p);
+      (porTipo[t] = porTipo[t] || {});
+      (porTipo[t][marca] = porTipo[t][marca] || []).push(p.sku);
+    });
+
+    return Object.keys(porTipo).map(function (t) {
+      var subs = Object.keys(porTipo[t]).map(function (m) {
+        return { slug: t + '-' + m.toLowerCase().replace(/\s+/g, '-'),
+                 nombre: m, skus: porTipo[t][m] };
+      });
+      return { slug: 'tipo-' + t, nombre: NOMBRE_PERFIL[t] || t, subcategorias: subs };
+    });
+  }
+
+  function conjunto(skus) {
+    var m = {};
+    for (var i = 0; i < skus.length; i++) m[skus[i]] = true;
+    return m;
+  }
+
+  // Solo se cuentan las piezas con stock: una categoría que dice 70 y enseña 3
+  // se siente rota.
+  function cuantasHay(skus) {
+    var n = 0;
+    for (var i = 0; i < skus.length; i++) if (porSku[skus[i]] && !porSku[skus[i]].oculto) n++;
+    return n;
+  }
+
+  function pintarCategorias() {
+    catsLista.textContent = '';
+
+    var todo = document.createElement('button');
+    todo.type = 'button';
+    todo.className = 'cats__btn cats__todo';
+    todo.innerHTML = 'Todo el catálogo <b>' + catalogo.length + '</b>';
+    todo.addEventListener('click', function () { elegirCategoria(null); });
+    catsLista.appendChild(todo);
+
+    // El JSON viene en el orden en que las reglas las fueron creando: para
+    // buscar con la vista, alfabético es lo predecible.
+    var ordenadas = arbol.slice().sort(function (a, b) {
+      return a.nombre.localeCompare(b.nombre, 'es');
+    });
+    ordenadas.forEach(function (cat) {
+      var skusCat = [];
+      cat.subcategorias.forEach(function (s) { skusCat = skusCat.concat(s.skus); });
+      var nCat = cuantasHay(skusCat);
+      if (!nCat) return;                       // categoría sin stock: no se pinta
+
+      var grupo = document.createElement('div');
+      grupo.className = 'cats__grupo';
+
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'cats__btn';
+      btn.setAttribute('aria-expanded', 'false');
+      btn.innerHTML =
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>' +
+        '<span></span><b>' + nCat + '</b>';
+      btn.querySelector('span').textContent = cat.nombre;
+
+      var sub = document.createElement('ul');
+      sub.className = 'cats__sub';
+      sub.hidden = true;
+
+      cat.subcategorias.slice().sort(function (a, b) {
+        return a.nombre.localeCompare(b.nombre, 'es');
+      }).forEach(function (s) {
+        var n = cuantasHay(s.skus);
+        if (!n) return;
+        var li = document.createElement('li');
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.innerHTML = '<span></span><b>' + n + '</b>';
+        b.querySelector('span').textContent = s.nombre;
+        var elegidaSub = { nombre: cat.nombre + ' · ' + s.nombre, skus: conjunto(s.skus), boton: b, slug: s.slug };
+        catsPorSlug[s.slug] = { cat: elegidaSub, padre: btn, sub: sub };
+        b.addEventListener('click', function () { elegirCategoria(elegidaSub); });
+        li.appendChild(b);
+        sub.appendChild(li);
+      });
+
+      var elegidaCat = { nombre: cat.nombre, skus: conjunto(skusCat), boton: btn, slug: cat.slug };
+      catsPorSlug[cat.slug] = { cat: elegidaCat, padre: btn, sub: sub };
+      btn.addEventListener('click', function () {
+        var abierto = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!abierto));
+        sub.hidden = abierto;
+        elegirCategoria(elegidaCat);
+      });
+
+      grupo.appendChild(btn);
+      grupo.appendChild(sub);
+      catsLista.appendChild(grupo);
+    });
+
+    aplicarCategoriaDeUrl();
+  }
+
+  // Un enlace con ?cat=<slug> (p. ej. /?cat=filamento-emisha) abre la tienda
+  // ya en esa categoría: así se le puede mandar a alguien sin instrucciones.
+  // Solo la primera vez que se pinta el árbol; después manda el clic.
+  function aplicarCategoriaDeUrl() {
+    if (catDeUrlAplicada) return;
+    catDeUrlAplicada = true;
+    var slug = null;
+    try { slug = new URLSearchParams(window.location.search).get('cat'); } catch (e) { return; }
+    var hit = slug && catsPorSlug[slug];
+    if (!hit) return;
+    hit.padre.setAttribute('aria-expanded', 'true');
+    hit.sub.hidden = false;
+    elegirCategoria(hit.cat);
+    // En móvil elegirCategoria ya baja al catálogo; en escritorio se baja aquí.
+    if (!window.matchMedia('(max-width: 900px)').matches && cuentaEl2 && cuentaEl2.scrollIntoView) {
+      cuentaEl2.scrollIntoView({ block: 'start' });
+    }
+  }
+
+  function elegirCategoria(cat) {
+    catActiva = cat;
+    catsLista.querySelectorAll('.es-activa').forEach(function (e) { e.classList.remove('es-activa'); });
+    if (cat && cat.boton) cat.boton.classList.add('es-activa');
+    // La categoría queda en la URL (?cat=) para poder compartir el enlace.
+    // replaceState y no pushState: elegir categorías no llena el botón "atrás".
+    try {
+      var u = new URL(window.location.href);
+      if (cat && cat.slug) u.searchParams.set('cat', cat.slug);
+      else u.searchParams.delete('cat');
+      window.history.replaceState(window.history.state, '', u.toString());
+    } catch (e) { /* sin History API: la tienda funciona igual, sin enlace */ }
+    // Elegir categoría con una búsqueda puesta confunde: se limpia.
+    if (buscarEl && buscarEl.value) { buscarEl.value = ''; filtro = ''; if (limpiarEl) limpiarEl.hidden = true; }
+    pintarGrid();
+    if (catsLista && window.matchMedia('(max-width: 900px)').matches) {
+      catsLista.hidden = true;
+      if (catsToggle) catsToggle.setAttribute('aria-expanded', 'false');
+      var main = document.querySelector('[data-tienda-grid]');
+      if (main && main.scrollIntoView) main.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  var limpiarCuenta = document.querySelector('[data-cuenta-limpiar]');
+  if (limpiarCuenta) {
+    limpiarCuenta.addEventListener('click', function () {
+      if (buscarEl) { buscarEl.value = ''; filtro = ''; }
+      if (limpiarEl) limpiarEl.hidden = true;
+      elegirCategoria(null);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* --- Selección de portada ---------------------------------------------- */
+
+  // El archivo se pide desde el arranque, junto con el catálogo: en /tienda/
+  // el panel es lo primero que se ve, y antes esperaba a que terminara todo.
+  // El panel ya viene pintado en el HTML con tarjetas vacías del mismo
+  // tamaño, para que al llenarse no empuje la rejilla.
+  var panelDestacados = soloBambu ? null : document.querySelector('[data-destacados]');
+  var destacadosJSON = panelDestacados
+    ? fetch('/assets/data/destacados.json', { signal: limite(T_LEER) })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; })
+    : null;
+  // Con ?cat= la tienda abre filtrada y el panel no se enseña: mejor que no
+  // aparezca para luego irse.
+  try {
+    if (panelDestacados && new URLSearchParams(window.location.search).get('cat')) {
+      panelDestacados.hidden = true;
+    }
+  } catch (e) { /* sin URLSearchParams: el panel se queda */ }
+
+  function ocultarDestacados() {
+    if (panelDestacados) panelDestacados.hidden = true;
+  }
+
+  function cargarDestacados() {
+    if (!panelDestacados) return Promise.resolve();
+    var panel = panelDestacados;
+    return destacadosJSON.then(function (d) {
+      // Precio, stock e imagen SIEMPRE del catálogo vivo: el archivo solo
+      // dice qué SKUs enseñar, nunca cuánto cuestan.
+      var piezas = ((d && d.skus) || []).map(function (s) { return porSku[s]; })
+        .filter(function (p) { return p && p.stock > 0 && !p.oculto; });
+      if (!piezas.length) { ocultarDestacados(); return; }   // sin destacados: sin panel
+      panel.querySelector('[data-destacados-titulo]').textContent = d.titulo || 'Selección Emisha';
+      panel.querySelector('[data-destacados-sub]').textContent = d.subtitulo || '';
+      var fila = panel.querySelector('[data-destacados-fila]');
+      fila.textContent = '';
+      piezas.forEach(function (p, i) { fila.appendChild(tarjeta(p, i)); });
+      piezas.forEach(function (p) { pintarCantidad(p.sku); });
+      panel.dataset.listo = '1';
+      actualizarPortada();
+    });
+  }
+
+  // La portada solo tiene sentido sin filtro: si el cliente ya buscó o eligió
+  // categoría, estorba.
+  function actualizarPortada() {
+    var panel = panelDestacados;
+    if (!panel) return;
+    // Aún con las tarjetas vacías: si el cliente ya buscó, se va igual.
+    if (!panel.dataset.listo) { if (catActiva || filtro) panel.hidden = true; return; }
+    panel.hidden = !!(catActiva || filtro);
+  }
+
+  /* --- Buscador y pintado del catálogo ---------------------------------- */
+  /* Son 1500+ piezas: pintarlas todas de golpe cuesta segundos en un celular.
+     Se pintan por tandas y el buscador filtra sobre el arreglo, no sobre el DOM. */
+
+  var TANDA = 48;
+  var buscarEl = document.querySelector('[data-buscar]');
+  var sugEl = document.querySelector('[data-sugerencias]');
+  var limpiarEl = document.querySelector('[data-buscar-limpiar]');
+  var filtro = '';
+  var mostrados = 0;
+  var resultado = [];
+  var marcada = -1;
+
+  // Nombre + SKU público (sin «AG-»): el cliente manda el SKU por WhatsApp
+  // y hay que poder pegarlo en el buscador.
+  function buscable(p) {
+    return normaliza(p.nombre + ' ' + String(p.sku || '').replace(/^AG-/, ''));
+  }
+
+  function normaliza(s) {
+    return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+
+  // Todas las palabras tienen que aparecer: "caja tornillo" no es lo mismo
+  // que "caja" ni que "tornillo".
+  function coincide(p, palabras) {
+    for (var i = 0; i < palabras.length; i++) {
+      if (p._busca.indexOf(palabras[i]) === -1) return false;
+    }
+    return true;
+  }
+
+  function filtrar() {
+    var base = catActiva
+      ? catalogo.filter(function (p) { return catActiva.skus[p.sku]; })
+      : catalogo;
+    if (!filtro) return base;
+    var palabras = filtro.split(/\s+/).filter(Boolean);
+    return base.filter(function (p) { return coincide(p, palabras); });
+  }
+
+  function pintarGrid() {
+    if (!grid) return;
+    resultado = filtrar();
+    mostrados = 0;
+    actualizarPortada();
+    actualizarCuenta();
+    grid.textContent = '';
+    if (!resultado.length) {
+      grid.innerHTML = '<p class="muted">Ninguna pieza coincide con esa búsqueda. ' +
+        'Prueba con menos palabras.</p>';
+      return;
+    }
+    pintarTanda();
+  }
+
+  // El mayorista llegó después de pintar lo propio. Como va al final del catálogo, lo
+  // ya pintado sigue siendo el principio del resultado: solo se completa la
+  // primera tanda y se corrige el «Ver más». Repintar todo recargaría las
+  // fotos y movería la página bajo el dedo del cliente.
+  function extenderGrid() {
+    if (!grid) return;
+    resultado = filtrar();
+    actualizarCuenta();
+    if (!mostrados) { pintarGrid(); return; }   // decía «ninguna coincide»
+    pintarTanda(Math.max(mostrados, TANDA));
+  }
+
+  function actualizarCuenta() {
+    if (!cuentaEl2) return;
+    var hay = !!(catActiva || filtro);
+    cuentaEl2.hidden = !hay;
+    if (!hay) return;
+    cuentaEl2.querySelector('[data-cuenta-titulo]').textContent =
+      catActiva ? catActiva.nombre : 'Resultados';
+    cuentaEl2.querySelector('[data-cuenta-n]').textContent =
+      resultado.length + (resultado.length === 1 ? ' pieza' : ' piezas');
+    cuentaEl2.querySelector('[data-cuenta-limpiar]').hidden = false;
+  }
+
+  // tope: hasta qué posición pintar; sin él, una tanda más.
+  function pintarTanda(tope) {
+    var hasta = Math.min(typeof tope === 'number' ? tope : mostrados + TANDA, resultado.length);
+    if (hasta < mostrados) hasta = mostrados;
+    // En /tienda/ las fotos con prioridad alta son las del panel de arriba;
+    // la rejilla, debajo, solo se salta el lazy-load en su primera fila.
+    var corrimiento = (panelDestacados && !panelDestacados.hidden) ? 2 : 0;
+    var trozo = document.createDocumentFragment();
+    for (var i = mostrados; i < hasta; i++) trozo.appendChild(tarjeta(resultado[i], i + corrimiento));
+    var boton = grid.querySelector('[data-ver-mas]');
+    if (boton) boton.remove();
+    grid.appendChild(trozo);
+    for (var j = mostrados; j < hasta; j++) pintarCantidad(resultado[j].sku);
+    mostrados = hasta;
+    if (mostrados < resultado.length) grid.appendChild(botonVerMas());
+  }
+
+  function botonVerMas() {
+    var envoltura = document.createElement('div');
+    envoltura.dataset.verMas = '';
+    envoltura.style.gridColumn = '1/-1';
+    envoltura.style.textAlign = 'center';
+    envoltura.style.padding = '10px 0 4px';
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn btn--ghost';
+    b.textContent = 'Ver más (' + (resultado.length - mostrados) + ' piezas)';
+    b.addEventListener('click', function () { pintarTanda(); });
+    envoltura.appendChild(b);
+    return envoltura;
+  }
+
+  /* --- Autocompletado ---------------------------------------------------- */
+
+  function sugerir() {
+    if (!sugEl) return;
+    var q = normaliza(buscarEl.value.trim());
+    if (q.length < 2) return ocultarSugerencias();
+    var palabras = q.split(/\s+/).filter(Boolean);
+    var top = [];
+    for (var i = 0; i < catalogo.length && top.length < 8; i++) {
+      if (coincide(catalogo[i], palabras)) top.push(catalogo[i]);
+    }
+    sugEl.textContent = '';
+    marcada = -1;
+    if (!top.length) {
+      sugEl.innerHTML = '<li class="buscador__vacio">Sin coincidencias</li>';
+    } else {
+      top.forEach(function (p) {
+        var li = document.createElement('li');
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'buscador__op';
+        b.setAttribute('role', 'option');
+        b.innerHTML = (p.imagen ? '<img alt="" loading="lazy" decoding="async" width="38" height="38">' : '') +
+          '<span></span><b>' + precio(p.precio_centavos) + '</b>';
+        b.querySelector('span').textContent = p.nombre;
+        if (p.imagen) miniatura(b.querySelector('img'), p.imagen);
+        b.addEventListener('click', function () {
+          buscarEl.value = p.nombre;
+          aplicarFiltro(p.nombre);
+          ocultarSugerencias();
+        });
+        li.appendChild(b);
+        sugEl.appendChild(li);
+      });
+    }
+    sugEl.hidden = false;
+    buscarEl.setAttribute('aria-expanded', 'true');
+  }
+
+  function ocultarSugerencias() {
+    if (!sugEl) return;
+    sugEl.hidden = true;
+    marcada = -1;
+    if (buscarEl) buscarEl.setAttribute('aria-expanded', 'false');
+  }
+
+  function mover(paso) {
+    var ops = sugEl.querySelectorAll('.buscador__op');
+    if (!ops.length) return;
+    if (marcada >= 0) ops[marcada].removeAttribute('aria-selected');
+    marcada = (marcada + paso + ops.length) % ops.length;
+    ops[marcada].setAttribute('aria-selected', 'true');
+    ops[marcada].scrollIntoView({ block: 'nearest' });
+  }
+
+  function aplicarFiltro(texto) {
+    filtro = normaliza(texto.trim());
+    if (limpiarEl) limpiarEl.hidden = !texto;
+    pintarGrid();
+  }
+
+  if (buscarEl) {
+    var espera;
+    buscarEl.addEventListener('input', function () {
+      clearTimeout(espera);
+      var v = buscarEl.value;
+      espera = setTimeout(function () { aplicarFiltro(v); sugerir(); }, 140);
+    });
+    buscarEl.addEventListener('keydown', function (ev) {
+      if (sugEl.hidden) return;
+      if (ev.key === 'ArrowDown') { ev.preventDefault(); mover(1); }
+      else if (ev.key === 'ArrowUp') { ev.preventDefault(); mover(-1); }
+      else if (ev.key === 'Enter' && marcada >= 0) {
+        ev.preventDefault();
+        sugEl.querySelectorAll('.buscador__op')[marcada].click();
+      } else if (ev.key === 'Escape') { ocultarSugerencias(); }
+    });
+    buscarEl.addEventListener('blur', function () { setTimeout(ocultarSugerencias, 140); });
+  }
+  if (limpiarEl) {
+    limpiarEl.addEventListener('click', function () {
+      buscarEl.value = '';
+      aplicarFiltro('');
+      ocultarSugerencias();
+      buscarEl.focus();
+    });
+  }
+
+  /* --- Checkout --------------------------------------------------------- */
+  /* "Pagar" abre el diálogo de datos de envío; el POST al worker sale del
+     submit del formulario. Los datos se recuerdan en localStorage para que
+     un reintento (o la próxima compra) no obligue a teclear todo otra vez. */
+
+  var DATOS = 'emisha-datos-envio-v1';
+  var CAMPOS = ['nombre', 'email', 'telefono', 'calle', 'colonia', 'cp', 'ciudad', 'estado', 'referencias'];
+
+  var botonPagar = document.querySelector('[data-pagar]');
+  var dialogo = document.querySelector('[data-checkout]');
+  var formulario = dialogo && dialogo.querySelector('[data-checkout-form]');
+
+  if (botonPagar && dialogo && formulario) {
+    botonPagar.addEventListener('click', abrirCheckout);
+    formulario.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      pagar(leerFormulario());
+    });
+    dialogo.querySelector('[data-cerrar]').addEventListener('click', cerrarCheckout);
+    // «¿Cómo nos encontraste?»: el detalle solo cuando sirve (quién, cuál «otro»).
+    formulario.addEventListener('change', function (ev) {
+      if (ev.target.name !== 'referencia') return;
+      var caja = formulario.querySelector('[data-referencia-detalle]');
+      if (caja) caja.hidden = !(ev.target.value === 'otro' || ev.target.value === 'recomendacion');
+    });
+  }
+
+  function abrirCheckout() {
+    var t = totalCarrito();
+    if (!t.piezas) return;
+    cerrarCajon();          // el cajón estorba detrás del diálogo
+    avisar('');
+    prellenar();
+    cpUltimo = '';
+    buscarCp();             // datos recordados: resolver el CP sin que teclee
+    cotizacion = null;
+    pintarResumen();
+    if (dialogo.showModal) dialogo.showModal();
+    else dialogo.setAttribute('open', '');
+  }
+
+  /* El resumen del diálogo. El envío sale de la cotización real cuando ya la
+     hay; mientras tanto, de la tarifa plana. Se vuelve a pintar solo, así que
+     el cliente ve el precio cambiar en cuanto termina su dirección. */
+  function pintarResumen() {
+    var t = totalCarrito();
+    var cot = cotizacion && cotizacion.cp === cpActual() ? cotizacion : null;
+    var est = envioEstimado(t);
+    var ePropio = cot ? cot.propio : est.propio;
+    var eAG = cot ? cot.ag : est.ag;
+    var e = ePropio + eAG;
+    // Filamento sin cotización completa todavía: no se enseña un número que
+    // luego cambie, se dice que sale con la dirección.
+    var pendiente = est.pendiente && !(cot && cot.completa);
+    var etiqueta = cot && cot.paqueteria
+      ? 'Envío · ' + cot.paqueteria + (cot.dias ? ' · ' + cot.dias + (cot.dias === 1 ? ' día' : ' días') : '')
+      : etiquetaEnvio(t.kg);
+    var etiquetaAG = cot && cot.agPaq ? 'Envío del proveedor a nuestro taller · ' + cot.agPaq : 'Envío del proveedor a nuestro taller' + (t.hayAG ? ' (aprox.)' : '');
+    var calculando = cotizando ? ' <span style="color:var(--muted)">·  calculando…</span>' : '';
+    // Si el carrito trae refacciones del mayorista, se dice ANTES de cobrar: no salen
+    // del taller sino del proveedor, y eso cambia el tiempo de entrega.
+    var hayAG = Object.keys(carrito.lineas).some(function (sku) {
+      return porSku[sku] && porSku[sku].origen === 'ag' && porSku[sku].sale_de !== 'taller';
+    });
+    var hayTaller = Object.keys(carrito.lineas).some(function (sku) {
+      return porSku[sku] && porSku[sku].sale_de === 'taller';
+    });
+    dialogo.querySelector('[data-checkout-resumen]').innerHTML =
+      '<div><span>' + t.piezas + (t.piezas === 1 ? ' pieza' : ' piezas') + '</span><span>' + precio(t.centavos) + '</span></div>' +
+      (t.hayPropio || t.hayAG
+        ? '<div><span>' + esc(pendiente ? 'Envío' : etiqueta) + '</span><span>' +
+          (pendiente ? 'Se calcula con tu dirección' : ePropio === 0 ? 'Gratis' : precio(ePropio)) +
+          (t.hayAG ? '' : calculando) + '</span></div>' : '') +
+      (t.hayAG || eAG > 0
+        ? '<div><span>' + esc(etiquetaAG) + '</span><span>' + precio(eAG) + (t.hayAG ? calculando : '') + '</span></div>' : '') +
+      '<div class="checkout__total"><span>Total</span><span>' +
+        precio(t.centavos + (pendiente ? eAG : e)) + (pendiente ? ' + envío' : '') + '</span></div>' +
+      (hayAG
+        ? '<div style="display:block;font-size:.86rem;color:var(--muted);margin-top:8px">' +
+          'Algunas refacciones de tu carrito las surte nuestro proveedor: llegan primero a nuestro ' +
+          'taller y de aquí te las mandamos, así que pueden tardar unos días más. Si algo no ' +
+          'estuviera disponible, te avisamos y te devolvemos tu dinero.</div>'
+        : hayTaller
+          ? '<div style="display:block;font-size:.86rem;color:var(--muted);margin-top:8px">' +
+            'Algunas refacciones de tu carrito salen de nuestro taller en 2 a 4 días hábiles. ' +
+            'Si algo no estuviera disponible, te avisamos y te devolvemos tu dinero.</div>'
+          : '');
+  }
+
+  function cpActual() {
+    return cpEl ? (cpEl.value || '').trim() : '';
+  }
+
+  /* Le pide al worker el precio real del envío a esta dirección. Nunca es
+     obligatorio: si falla, si tarda o si el worker no cotiza, el resumen se
+     queda con la tarifa plana y el cliente paga eso. El número que se cobra
+     lo vuelve a calcular el worker en /pedido — esto es solo para enseñarlo. */
+  // Las piezas del mayorista se cotizan con el puro CP (el mayorista cobra por CP): se pide
+  // en cuanto el cliente lo teclea, y la cotización del mayorista (tarda unos
+  // segundos) ya está lista cuando termina la dirección.
+  function pedirCotizacion() {
+    var porAG = totalCarrito().hayAG && !!(envioCfg && envioCfg.ag);
+    var porPaqueteria = !!(envioCfg && envioCfg.cotizado) || envioPorCotizar(totalCarrito());
+    if (!porAG && !porPaqueteria) return;
+    var cp = cpActual();
+    if (!/^[0-9]{5}$/.test(cp)) return;
+    var d = {
+      calle: valor('calle'), colonia: valor('colonia'), cp: cp,
+      ciudad: valor('ciudad'), estado: valor('estado'), referencias: valor('referencias')
+    };
+    var completa = !!(d.calle && d.colonia && d.ciudad && d.estado);
+    if (!completa && !porAG) return;
+    var lineas = Object.keys(carrito.lineas).map(function (sku) {
+      return { sku: sku, cantidad: carrito.lineas[sku] };
+    });
+    if (!lineas.length) return;
+
+    var turno = ++cotTurno;
+    cotizando = true;
+    pintarResumen();
+    fetch(API + '/cotizar-envio', {
+      method: 'POST',
+      signal: limite(T_ENVIAR),
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ lineas: lineas, envio: d })
+    })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (q) {
+        if (turno !== cotTurno) return;     // ya se pidió otra
+        cotizando = false;
+        if (q && typeof q.envio_centavos === 'number') {
+          var desglose = typeof q.envio_propio_centavos === 'number';
+          cotizacion = {
+            cp: cp, centavos: q.envio_centavos,
+            propio: desglose ? q.envio_propio_centavos : q.envio_centavos,
+            ag: desglose ? (q.envio_ag ? q.envio_ag.centavos : 0) + (q.envio_taller_centavos || 0) : 0,
+            agPaq: q.envio_ag ? q.envio_ag.paqueteria : null,
+            completa: desglose ? !!q.direccion_completa : true,
+            paqueteria: q.modo === 'cotizado' ? q.paqueteria : null,
+            dias: q.modo === 'cotizado' ? q.dias : null
+          };
+        }
+        pintarResumen();
+      })
+      .catch(function () { if (turno !== cotTurno) return; cotizando = false; pintarResumen(); });
+  }
+
+  function valor(campo) {
+    return formulario && formulario.elements[campo] ? (formulario.elements[campo].value || '').trim() : '';
+  }
+
+  function cerrarCheckout() {
+    if (dialogo.close) dialogo.close();
+    else dialogo.removeAttribute('open');
+  }
+
+
+  // Lo que el snippet del <head> guardó del primer toque (referrer, utm_*,
+  // página de aterrizaje). Si no hay nada, no se manda nada.
+  function origenWeb() {
+    try { return JSON.parse(localStorage.getItem('emisha-origen-v1')) || undefined; } catch (e) { return undefined; }
+  }
+
+  function prellenar() {
+    try {
+      var d = JSON.parse(localStorage.getItem(DATOS));
+      if (!d) return;
+      CAMPOS.forEach(function (k) {
+        var campo = formulario.elements[k];
+        if (campo && !campo.value && d[k]) campo.value = d[k];
+      });
+    } catch (e) { /* datos corruptos: el formulario queda vacío */ }
+  }
+
+  function leerFormulario() {
+    var d = {};
+    CAMPOS.forEach(function (k) {
+      d[k] = (formulario.elements[k] ? formulario.elements[k].value : '').trim();
+    });
+    try { localStorage.setItem(DATOS, JSON.stringify(d)); } catch (e) {}
+    // «¿Cómo nos encontraste?» se manda pero NO se recuerda: la segunda compra
+    // no nos la trajo Google otra vez, y prellenar la respuesta vieja la sesga.
+    d.referencia = formulario.elements.referencia ? formulario.elements.referencia.value : '';
+    d.referencia_detalle = formulario.elements.referencia_detalle ? formulario.elements.referencia_detalle.value.trim() : '';
+    d.acepta_marketing = !!(formulario.elements.acepta_marketing && formulario.elements.acepta_marketing.checked);
+    return d;
+  }
+
+  function pagar(datos) {
+    var lineas = Object.keys(carrito.lineas).map(function (sku) {
+      return { sku: sku, cantidad: carrito.lineas[sku] };
+    });
+    if (!lineas.length) return;
+    // El mismo tope que /pedido en el worker: avisar aquí y no después del clic.
+    if (lineas.length > 100) {
+      cerrarCheckout();
+      avisar('Un pedido admite hasta 100 productos distintos. Divide tu carrito en dos pedidos ' +
+        'o escríbenos por WhatsApp al +52 55 7563 9255.', true);
+      return;
+    }
+
+    var confirmar = dialogo.querySelector('[data-confirmar]');
+    confirmar.disabled = true;
+    confirmar.textContent = 'Preparando el pago…';
+
+    fetch(API + '/pedido', {
+      method: 'POST',
+      signal: limite(T_ENVIAR),
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        carrito_id: carrito.carrito_id,
+        lineas: lineas,
+        comprador: { nombre: datos.nombre, email: datos.email, telefono: datos.telefono,
+                     referencia: datos.referencia, referencia_detalle: datos.referencia_detalle,
+                     acepta_marketing: datos.acepta_marketing },
+        origen_web: origenWeb(),
+        envio: {
+          calle: datos.calle, colonia: datos.colonia, cp: datos.cp,
+          ciudad: datos.ciudad, estado: datos.estado, referencias: datos.referencias
+        }
+      })
+    })
+      .then(function (r) { return r.json().then(function (d) { return { status: r.status, datos: d }; }); })
+      .then(function (r) {
+        if ((r.status === 201 || r.status === 200) && r.datos.url_pago) {
+          if (!URL_MP.test(String(r.datos.url_pago))) {
+            // Solo se sale hacia Mercado Pago. Otra URL no se sigue.
+            restaurarBoton();
+            cerrarCheckout();
+            avisar('No se pudo abrir Mercado Pago. Inténtalo de nuevo en un momento o ' +
+              'escríbenos por WhatsApp al +52 55 7563 9255 y te mandamos el link de pago.', true);
+            return;
+          }
+          // Recordar el folio para la página de gracias (MP a veces regresa
+          // sin query params si el cliente cierra a medias).
+          try { localStorage.setItem('emisha-ultimo-pedido', r.datos.pedido_id); } catch (e) {}
+          window.location.href = r.datos.url_pago;
+          return;
+        }
+        if (r.status === 409 && r.datos.faltantes) {
+          // No alcanzó el stock: ajustar el carrito a lo que sí hay.
+          restaurarBoton();
+          cerrarCheckout();
+          r.datos.faltantes.forEach(function (f) {
+            if (porSku[f.sku]) porSku[f.sku].stock = f.available;
+            fijarCantidad(f.sku, Math.min(carrito.lineas[f.sku] || 0, f.available));
+          });
+          avisar('El inventario cambió mientras armabas tu carrito: lo ajustamos a las ' +
+            'piezas que sí hay. Revisa las cantidades y vuelve a intentar.', true);
+          return;
+        }
+        restaurarBoton();
+        cerrarCheckout();
+        if (r.status === 503) {
+          // Pago en línea aún no habilitado (falta el token de MP en el worker).
+          avisar('El pago en línea se activa muy pronto. Mientras tanto escríbenos por ' +
+            'WhatsApp al +52 55 7563 9255 con lo que traes en el carrito y te lo apartamos.', true);
+        } else {
+          avisar((r.datos && r.datos.error) || 'No se pudo iniciar el pago. Inténtalo de nuevo.', true);
+        }
+      })
+      .catch(function (e) {
+        restaurarBoton();
+        cerrarCheckout();
+        avisar(e && e.name === 'TimeoutError'
+          ? 'Mercado Pago está tardando en responder. Inténtalo de nuevo en un momento o ' +
+            'escríbenos por WhatsApp al +52 55 7563 9255.'
+          : 'No se pudo iniciar el pago. Revisa tu conexión e inténtalo de nuevo.', true);
+      });
+  }
+
+  /* --- Autocompletado por código postal ---------------------------------- */
+  /* SEPOMEX: un CP cae en UN municipio y UN estado, pero en varias colonias
+     (una sola en un tercio de los casos, seis o más en la cuarta parte). Por
+     eso la colonia es un input cuando hay una y un select cuando hay varias,
+     siempre con salida a "Otra" por si la colonia no está en el catálogo. */
+
+  var cpEl = formulario && formulario.elements.cp;
+  var coloniaEl = formulario && formulario.elements.colonia;
+  var coloniaSel = dialogo && dialogo.querySelector('[data-colonia-sel]');
+  var cpAviso = dialogo && dialogo.querySelector('[data-cp-aviso]');
+  var cpUltimo = '';
+  var autollenado = false;   // ¿ciudad/estado los pusimos nosotros?
+
+  function decirCp(texto) {
+    if (!cpAviso) return;
+    cpAviso.textContent = texto || '';
+    cpAviso.hidden = !texto;
+  }
+
+  // El "required" viaja con el control visible: un campo obligatorio oculto
+  // no se puede enfocar y Chrome se niega a enviar el formulario sin decir nada.
+  function mostrarInputColonia(valor) {
+    if (coloniaSel) { coloniaSel.hidden = true; coloniaSel.required = false; }
+    coloniaEl.hidden = false;
+    coloniaEl.required = true;
+    if (valor !== undefined) coloniaEl.value = valor;
+  }
+
+  function mostrarSelectColonia(colonias) {
+    if (!coloniaSel) return mostrarInputColonia();
+    coloniaSel.textContent = '';
+    var vacia = document.createElement('option');
+    vacia.value = '';
+    vacia.textContent = 'Elige tu colonia…';
+    coloniaSel.appendChild(vacia);
+    colonias.forEach(function (c) {
+      var o = document.createElement('option');
+      o.value = c;
+      o.textContent = c;
+      coloniaSel.appendChild(o);
+    });
+    var otra = document.createElement('option');
+    otra.value = '__otra__';
+    otra.textContent = 'Otra (escribirla)';
+    coloniaSel.appendChild(otra);
+
+    // Si ya traía una colonia (datos guardados) y está en la lista, se respeta.
+    if (coloniaEl.value && colonias.indexOf(coloniaEl.value) !== -1) {
+      coloniaSel.value = coloniaEl.value;
+    } else {
+      coloniaSel.value = '';
+      coloniaEl.value = '';
+    }
+    coloniaSel.hidden = false;
+    coloniaSel.required = true;
+    coloniaEl.hidden = true;
+    coloniaEl.required = false;
+  }
+
+  if (coloniaSel) {
+    coloniaSel.addEventListener('change', function () {
+      if (coloniaSel.value === '__otra__') {
+        mostrarInputColonia('');
+        coloniaEl.focus();
+        return;
+      }
+      coloniaEl.value = coloniaSel.value;   // el input sigue siendo el que se envía
+      pedirCotizacion();
+    });
+  }
+
+  function buscarCp() {
+    if (!cpEl) return;
+    var codigo = (cpEl.value || '').trim();
+    if (!/^[0-9]{5}$/.test(codigo)) { decirCp(''); return; }
+    if (codigo === cpUltimo) return;        // no repetir la consulta al salir del campo
+    cpUltimo = codigo;
+    decirCp('Buscando…');
+
+    fetch(API + '/cp?codigo=' + codigo, { signal: limite(T_LEER) })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, datos: d }; }); })
+      .then(function (r) {
+        if (!r.ok) {
+          // 404: el CP no está en el catálogo. Se borra lo que habíamos puesto
+          // nosotros — si no, queda la ciudad del CP anterior y el paquete se
+          // va a otro lado sin que nadie lo note. Lo que escribió el cliente
+          // a mano no se toca.
+          if (autollenado) {
+            formulario.elements.ciudad.value = '';
+            formulario.elements.estado.value = '';
+            autollenado = false;
+          }
+          mostrarInputColonia();
+          decirCp('No encontramos ese código postal. Escribe los datos a mano.');
+          return;
+        }
+        formulario.elements.ciudad.value = r.datos.municipio;
+        formulario.elements.estado.value = r.datos.estado;
+        autollenado = true;
+        pedirCotizacion();   // ya hay destino: el envío real se puede cotizar
+        var colonias = r.datos.colonias || [];
+        if (colonias.length === 1) {
+          mostrarInputColonia(colonias[0]);
+          decirCp(r.datos.municipio + ', ' + r.datos.estado);
+        } else if (colonias.length > 1) {
+          mostrarSelectColonia(colonias);
+          decirCp(r.datos.municipio + ', ' + r.datos.estado + ' · elige tu colonia');
+        } else {
+          mostrarInputColonia();
+          decirCp(r.datos.municipio + ', ' + r.datos.estado);
+        }
+      })
+      .catch(function () {
+        cpUltimo = '';                      // que se pueda reintentar
+        mostrarInputColonia();
+        decirCp('No pudimos consultar el código postal. Escribe los datos a mano.');
+      });
+  }
+
+  if (cpEl) {
+    cpEl.addEventListener('input', function () {
+      if (/^[0-9]{5}$/.test(cpEl.value.trim())) buscarCp();
+    });
+    cpEl.addEventListener('blur', buscarCp);
+  }
+
+  // La calle y la colonia no cambian el precio del envío (la paquetería cobra
+  // por CP y por bulto), pero sí completan la dirección: hasta que están, no
+  // hay nada que cotizar. Por eso se reintenta al salir de cada campo.
+  ['calle', 'colonia'].forEach(function (campo) {
+    var el = formulario && formulario.elements[campo];
+    if (el) el.addEventListener('blur', function () {
+      // Lo del mayorista ya se cotizó con el CP; lo propio por paquetería necesita
+      // la dirección entera, así que se vuelve a pedir al completarla.
+      if (!cotizacion || (!cotizacion.completa &&
+          ((envioCfg && envioCfg.cotizado) || envioPorCotizar(totalCarrito())))) pedirCotizacion();
+    });
+  });
+
+  function restaurarBoton() {
+    var confirmar = dialogo.querySelector('[data-confirmar]');
+    confirmar.disabled = false;
+    confirmar.textContent = 'Continuar al pago';
+  }
+
+  cargarCatalogo();
+})();
