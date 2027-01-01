@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bambu Lab A1 con dos fallas: la placa de CA quemada y el conector USB-C desprendido | Blog Emisha</title>
+<meta name="description" content="Cambiar la placa de CA de esta A1 no bastó: al rearmarla apareció el conector USB-C de la tarjeta principal suelto. Cómo lo soldamos de nuevo y cómo cuidar ese conector.">
+<link rel="canonical" href="https://www.emisha.com.mx/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Emisha">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Bambu Lab A1 con dos fallas: la placa de CA quemada y el conector USB-C desprendido">
+<meta property="og:description" content="Cambiar la placa de CA de esta A1 no bastó: al rearmarla apareció el conector USB-C de la tarjeta principal suelto. Cómo lo soldamos de nuevo y cómo cuidar ese conector.">
+<meta property="og:url" content="https://www.emisha.com.mx/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/">
+<meta property="og:image" content="https://www.emisha.com.mx/assets/img/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/conector-usb-c-soldado.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/emisha-logo-512.png">
+<link rel="stylesheet" href="../../assets/css/styles.css?v=3c9bdf71">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.emisha.com.mx/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/#post",
+      "url": "https://www.emisha.com.mx/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/",
+      "headline": "Bambu Lab A1 con dos fallas: la placa de CA quemada y el conector USB-C desprendido",
+      "description": "Cambiar la placa de CA de esta A1 no bastó: al rearmarla apareció el conector USB-C de la tarjeta principal suelto. Cómo lo soldamos de nuevo y cómo cuidar ese conector.",
+      "image": "https://www.emisha.com.mx/assets/img/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/conector-usb-c-soldado.webp",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "inLanguage": "es-MX",
+      "articleSection": "Caso del taller",
+      "keywords": "Bambu Lab A1, A1 conector USB-C, tarjeta principal A1, placa de CA A1, A1 no enciende, reparación A1 CDMX",
+      "author": {
+        "@id": "https://www.emisha.com.mx/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.emisha.com.mx/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.emisha.com.mx/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.emisha.com.mx/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.emisha.com.mx/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.emisha.com.mx/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bambu Lab A1 con dos fallas: la placa de CA quemada y el conector USB-C desprendido",
+          "item": "https://www.emisha.com.mx/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>(function(){try{var K='emisha-origen-v1',L=localStorage,q=location.search;var g=function(n){var m=new RegExp('[?&]'+n+'=([^&#]*)').exec(q);return m?decodeURIComponent(m[1].replace(/\+/g,' ')).slice(0,80):''};var r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}if(r===location.hostname||/(^|\.)(emisha\.com\.mx|workers\.dev|mercadopago\.com(\.mx)?|mpago\.la)$/.test(r))r='';var u={source:g('utm_source'),medium:g('utm_medium'),campaign:g('utm_campaign'),content:g('utm_content'),term:g('utm_term')};var t={referrer:r,utm:u,gclid:!!g('gclid'),fbclid:!!g('fbclid'),landing:location.pathname.slice(0,120),fecha:new Date().toISOString()};var sabe=function(x){return !!(x&&(x.referrer||(x.utm&&x.utm.source)||x.gclid||x.fbclid))};var p=null;try{p=JSON.parse(L.getItem(K))}catch(e){}if(!p||(sabe(t)&&!sabe(p)))L.setItem(K,JSON.stringify(t));}catch(e){}})();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2de1d7456fb4f3d8bc0465d2bf854ec"}'></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../" aria-label="Emisha — inicio">
+      <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:34px;width:auto">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-productos">Productos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-productos">
+          <a href="../../liquid-ultra/">Liquid Ultra</a>
+          <a href="../../filamentos/">Filamentos</a>
+          <a href="../../hotends/">Hotends</a>
+          <a href="../../placas/">Placas</a>
+          <a href="../../bambulab/">Bambu Lab</a>
+          <a href="../../refacciones/">Refacciones pieza por pieza</a>
+        </div>
+      </div>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-servicios">Servicios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-servicios">
+          <a href="../../servicios/">Servicios y reparación</a>
+          <a href="../../reparacion/mantenimiento-preventivo/">Mantenimiento preventivo</a>
+          <a href="../../impresion-3d-cdmx/">Impresión 3D en CDMX</a>
+          <a href="../../renta/">Renta de impresoras</a>
+          <a href="../../cotizador/">Cotizar pieza</a>
+          <a href="../../servicios/cotizador-laser/">Cotizar corte láser</a>
+        </div>
+      </div>
+      <a href="../../reparacion/">Agendar reparación</a>
+      <div class="nav__group" data-nav-group>
+        <button type="button" class="nav__group-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-herramientas">Herramientas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="nav__menu" id="nav-herramientas">
+          <a href="../../cortador/">Cortador</a>
+          <a href="../../calculadora/">Calculadora</a>
+          <a href="../../me-alcanza-un-kilo/">¿Me alcanza un kilo?</a>
+          <a href="../../reparacion/codigos/">Códigos de error</a>
+          <a href="../../reparacion/mantenimiento-preventivo/que-le-toca/">¿Qué mantenimiento le toca?</a>
+          <a href="../../que-impresora-comprar/">¿Qué impresora comprar?</a>
+          <a href="../../regalos-personalizados/">Regalos personalizados</a>
+        </div>
+      </div>
+      <a href="../../blog/" aria-current="page">Blog</a>
+      <a href="../../contacto/">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section">
+    <div class="wrap">
+
+      <div class="post-header">
+        <span class="eyebrow eyebrow--accent">Caso del taller</span>
+        <h1>Bambu Lab A1 con dos fallas: la placa de CA quemada y el conector USB-C desprendido</h1>
+        <p class="muted"><time datetime="2027-01-01">1 de enero de 2027</time> · Caso del taller</p>
+        <p class="lede">Esta A1 llegó con una falla que ya conocemos: un capacitor quemado en la placa de CA. Lo que no esperábamos era la segunda. Al volver a armarla vimos que el conector USB-C de la tarjeta principal se había desprendido.</p>
+      </div>
+
+      <div class="hero__figure">
+        <img src="../../assets/img/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/conector-usb-c-soldado.webp"
+             alt="Conector USB-C soldado de nuevo en la tarjeta principal de una Bambu Lab A1"
+             width="1400" height="1050" fetchpriority="high">
+      </div>
+
+      <div class="prose">
+
+        <h2>La primera falla: la placa de CA</h2>
+        <p>La placa de CA recibe la corriente del contacto. En esta impresora, uno de sus capacitores se quemó y la placa dejó de funcionar. El calor también deformó un poco la carcasa en esa zona, sin afectar el funcionamiento.</p><p>Cambiamos la placa completa. Si tu A1 no da ninguna señal, en <a href="../../blog/a1-prende-pero-no-da-imagen-placa-de-ca/">este otro caso</a> explicamos esa falla paso a paso.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/placa-ac-nueva-y-danada.webp" width="1050" height="1400"
+               loading="lazy" decoding="async" alt="Arriba, la placa de CA nueva. Abajo, la dañada.">
+          <figcaption>Arriba, la placa de CA nueva. Abajo, la dañada.</figcaption>
+        </figure>
+        <h2>La segunda: el conector USB-C</h2>
+        <p>Con la placa nueva en su lugar, revisamos las demás conexiones. El conector USB-C ya no estaba sujeto a la tarjeta principal: se había soltado completo.</p><p>Es un conector pequeño, sujeto con soldadura y con varias terminales muy finas.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/conector-usb-c-suelto.webp" width="1400" height="1050"
+               loading="lazy" decoding="async" alt="El conector USB-C, fuera de la tarjeta.">
+          <figcaption>El conector USB-C, fuera de la tarjeta.</figcaption>
+        </figure>
+        <figure class="foto">
+          <img src="../../assets/img/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/zona-del-conector-en-la-tarjeta.webp" width="1400" height="1050"
+               loading="lazy" decoding="async" alt="El lugar que ocupa el conector en la tarjeta principal.">
+          <figcaption>El lugar que ocupa el conector en la tarjeta principal.</figcaption>
+        </figure>
+        <h2>Lo que hicimos</h2>
+        <p>No hizo falta cambiar la tarjeta. Soldamos el conector de nuevo en su lugar, un trabajo de un par de horas. Después armamos la impresora y corrimos una impresión de prueba completa. Quedó funcionando sin problemas.</p>
+        <figure class="foto">
+          <img src="../../assets/img/blog/a1-conector-usb-c-desprendido-de-la-tarjeta-principal/a1-prueba-de-impresion.webp" width="1400" height="633"
+               loading="lazy" decoding="async" alt="La A1 con la impresión de prueba terminada.">
+          <figcaption>La A1 con la impresión de prueba terminada.</figcaption>
+        </figure>
+        <h2>Lo que puedes revisar tú</h2>
+        <div class="note note--warn"><div><strong>No abras la base conectada.</strong> La placa de CA trabaja con el voltaje de la pared. Lo que sigue se revisa por fuera.</div></div><ol><li><strong>Conecta y desconecta derecho.</strong> Jala del conector, nunca del cable, y no lo muevas de lado a lado.</li><li><strong>No lo fuerces.</strong> Si no entra, revisa la posición y que no tenga suciedad.</li><li><strong>Protege los cables al moverla.</strong> Antes de cargar la impresora, desconecta lo que pueda quedar jalando.</li><li><strong>Si huele a quemado, desconéctala.</strong> No la vuelvas a encender para probar.</li></ol>
+        <h2>Cuándo llevarla al taller</h2>
+        <p>Si un conector se siente flojo o se hunde al conectar el cable, deja de usarlo. Seguir moviéndolo puede arrancar las pistas de la tarjeta, y entonces ya no basta con soldar. Revisamos la tarjeta, te mandamos fotos y te decimos si se puede reparar o hay que cambiarla.</p>
+
+        <h2>Sigue leyendo</h2>
+        <ul>
+          <li><a href="../../reparacion/bambu-lab-a1/">Reparación de Bambu Lab A1</a></li>
+          <li><a href="../../reparacion/fallas/bambu-lab-no-enciende/">Bambu Lab no enciende</a></li>
+          <li><a href="../../blog/a1-prende-pero-no-da-imagen-placa-de-ca/">A1 sin imagen: la placa de CA quemada</a></li>
+          <li><a href="../../reparacion/envio/">Envío de tu impresora al taller</a></li>
+        </ul>
+
+        <div class="note note--info"><div><strong>Únete a la comunidad.</strong> Tenemos grupos de Facebook para dueños de impresoras 3D en México: <a href="https://www.facebook.com/groups/28981332344849094/" target="_blank" rel="noopener">Usuarios de Bambu Lab CDMX y Edomex</a> y <a href="https://www.facebook.com/groups/1154773323697649/" target="_blank" rel="noopener">Usuarios de Creality México</a>. Ahí se comparten dudas, fallas y configuraciones. Son grupos de usuarios, no oficiales de las marcas.</div></div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <span class="eyebrow eyebrow--accent">Taller Emisha · CDMX</span>
+        <h2>¿Tu impresora tiene algo parecido?</h2>
+        <p>Diagnóstico en el taller con fotos de lo que encontramos y la cotización antes de
+          cambiar cualquier pieza. Recibimos impresoras de todo México por paquetería.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent btn--lg" href="../../reparacion/">Agendar reparación</a>
+          <a class="btn btn--ghost btn--lg" href="https://wa.me/525529931407?text=Hola%2C%20mi%20Bambu%20Lab%20A1%20tiene%20una%20falla%2C%20%C2%BFme%20pueden%20ayudar%3F" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../../assets/img/emisha-logo.png" alt="Emisha 3D Print" width="480" height="202" style="height:32px;width:auto">
+        <p>Impresión 3D, reparación de impresoras, filamento y refacciones.
+          Taller en Ciudad de México, envío a todo el país.</p>
+      </div>
+      <div>
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../../liquid-ultra/">Liquid Ultra</a></li>
+          <li><a href="../../liquid-ultra/#mundial">Edición Mundial</a></li>
+          <li><a href="../../filamentos/">Filamentos 1.75 mm</a></li>
+          <li><a href="../../hotends/">Hotends y boquillas</a></li>
+          <li><a href="../../placas/">Placas de impresión</a></li>
+          <li><a href="../../bambulab/">Refacciones Bambu Lab</a></li>
+          <li><a href="../../servicios/">Servicios y reparación</a></li>
+          <li><a href="../../impresion-3d-cdmx/">Impresión 3D en CDMX</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Herramientas</h4>
+        <ul>
+          <li><a href="../../cotizador/">Cotizador 3D</a></li>
+          <li><a href="../../servicios/cotizador-laser/">Cotizador láser</a></li>
+          <li><a href="../../cortador/">Cortador de piezas</a></li>
+          <li><a href="../../calculadora/">Calculadora de costos</a></li>
+          <li><a href="../../blog/">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/525529931407" target="_blank" rel="noopener">WhatsApp +52 55 2993 1407</a></li>
+          <li><a href="https://www.mercadolibre.com.mx/tienda/emisha" target="_blank" rel="noopener">Tienda MercadoLibre</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Emisha Design And Consulting S.A. de C.V. · RFC EDC140515CJ7</span>
+      <span class="footer-legal"><a href="../../terminos/">Términos y condiciones</a> · <a href="../../privacidad/">Aviso de privacidad</a> · <a href="../../devoluciones/">Devoluciones</a></span>
+      <span>Ciudad de México, México</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/main.js?v=7782446c" defer></script>
+</body>
+</html>
