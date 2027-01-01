@@ -13,7 +13,7 @@ Generado: 2026-12-31
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
-- Refacciones Bambu Lab: en vivo, catálogo del 2026-12-31
+- Refacciones Bambu Lab: en vivo, catálogo del 2027-01-01
 - Productos propios Emisha: site/assets/data/propios-3d.json (2026-09-09)
 
 Los precios están en pesos mexicanos (MXN) e incluyen IVA salvo que se indique
@@ -447,14 +447,14 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-983 piezas con existencia confirmada, listas para salir de la Ciudad de
+984 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
 comprar, porque boquillas y hotends NO son iguales entre las series A1, P1,
 X1 y H2. Emisha no es distribuidor autorizado de Bambu Lab.
 
-### 4.1 Refacciones y piezas de repuesto (630 piezas)
+### 4.1 Refacciones y piezas de repuesto (631 piezas)
 
 Rango de precio: $49 MXN a $80,989 MXN.
 
@@ -752,6 +752,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Luz LED frontal para P2S — $439 MXN · Compatible: P2S · SKU FAZ048
 - Luz LED frontal para serie X1E — $439 MXN · Compatible: X1E · SKU FAZ012
 - Luz LED lateral izquierda para P2S — $439 MXN · Compatible: P2S · SKU FAZ049
+- M5S Pro LCD Screen — $6,079 MXN · SKU ANC-170D
 - Marcador de área de referencia de la plataforma láser compatible con H2D y H2S — $199 MXN · Compatible: H2D, H2S · SKU SLA008
 - Motherboard Halot-Mage Pro — $4,039 MXN · SKU 4002020064
 - Motherboard Kobra 3/Kobra 3 Combo Anycubic — $2,999 MXN · SKU ANC-1KHU
@@ -923,7 +924,7 @@ Rango de precio: $49 MXN a $80,989 MXN.
 - Screen Protector M7 Pro Anycubic — $259 MXN · SKU ANC-1RFH
 - Sensor de calibración de compensacion de boquilla compatible con H2D y láser H2D — $729 MXN · Compatible: H2D · SKU FAC128
 - Sensor de efecto hall compatible con H2D — $289 MXN · Compatible: H2D · SKU DLB033
-- Sensor de filamento compatible con A1 mini y A1 — $289 MXN · Compatible: A1 mini, A1 · SKU FAE010
+- Sensor de filamento compatible con A1 mini y A1 — $389 MXN · Compatible: A1 mini, A1 · SKU FAE010
 - Sensor de filamento compatible con P2S — $509 MXN · Compatible: P2S · SKU DLB055
 - Sensor de filamento del extrusor compatible con serie P1 — $509 MXN · Compatible: serie P1 · SKU DLB012
 - Sensor de filamento del extrusor compatible con serie X1 — $509 MXN · Compatible: serie X1 · SKU DLB013

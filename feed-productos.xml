@@ -5131,13 +5131,13 @@
       <link>https://www.emisha.com.mx/refacciones/sensor-de-filamento-compatible-con-a1-mini-y-a1-fae010/</link>
       <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/FAE010.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>289.00 MXN</g:price>
+      <g:price>389.00 MXN</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:mpn>FAE010</g:mpn>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Bambu Lab</g:product_type>
-      <g:shipping><g:country>MX</g:country><g:price>548.00 MXN</g:price></g:shipping>
+      <g:shipping><g:country>MX</g:country><g:price>452.00 MXN</g:price></g:shipping>
     </item>
     <item>
       <g:id>FAE011</g:id>
@@ -14672,6 +14672,21 @@
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
       <g:shipping><g:country>MX</g:country><g:price>548.00 MXN</g:price></g:shipping>
+    </item>
+    <item>
+      <g:id>ANC-170D</g:id>
+      <title><![CDATA[M5S Pro LCD Screen]]></title>
+      <description><![CDATA[M5S Pro LCD Screen. Refacción original Anycubic, nueva. Vendido por Emisha, revendedor independiente en Ciudad de México; envío a todo el país en 1 a 3 días hábiles.]]></description>
+      <link>https://www.emisha.com.mx/refacciones/m5s-pro-lcd-screen-anc-170d/</link>
+      <g:image_link>https://www.emisha.com.mx/assets/img/refacciones/ANC-170D.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>6079.00 MXN</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Anycubic</g:brand>
+      <g:mpn>ANC-170D</g:mpn>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Impresión 3D &gt; Refacciones Anycubic</g:product_type>
+      <g:shipping><g:country>MX</g:country><g:price>249.00 MXN</g:price></g:shipping>
     </item>
     <item>
       <g:id>ANC-1708</g:id>
