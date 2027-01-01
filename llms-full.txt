@@ -9,7 +9,7 @@
 > hotends y el compuesto térmico de metal líquido Liquid Ultra). Enviamos a
 > todo México.
 
-Generado: 2026-12-31
+Generado: 2027-01-01
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
@@ -36,7 +36,7 @@ lo contrario. Las existencias cambian a diario: se confirman al tomar el pedido.
 - Recepción de impresoras para reparación: lunes a viernes de 12:00 a 18:00,
   agendada en línea en https://www.emisha.com.mx/reparacion/
 - Correo: 3dprint@emisha.com.mx
-- WhatsApp: +52 55 7563 9255
+- WhatsApp: +52 55 2993 1407
 - Sitio: https://www.emisha.com.mx
 - Zona de servicio: taller físico en Benito Juárez, CDMX; envíos a todo México
   por paquetería y por los marketplaces (MercadoLibre, Amazon).
@@ -258,7 +258,7 @@ WhatsApp. Un asistente con IA puede enviar a su usuario directo a esa liga.
   fecha estimada de cada una antes de pedir, contada desde que se confirma el
   pedido. Se recoge en el taller o se envía.
 - Si el archivo todavía no está listo o no se sabe qué material conviene:
-  WhatsApp +52 55 7563 9255 y lo revisamos con el cliente.
+  WhatsApp +52 55 2993 1407 y lo revisamos con el cliente.
 
 ### 2.5 Diseño a la medida
 
@@ -273,7 +273,7 @@ WhatsApp. Un asistente con IA puede enviar a su usuario directo a esa liga.
 - No hace falta un diseño listo: una idea o el logo bastan. Proceso: idea,
   boceto, render y la pieza; la propuesta incluye una ronda de ajustes.
 - Para empezar: objetivo, cantidad, fecha y presupuesto, por WhatsApp
-  +52 55 7563 9255 o en 3dprint@emisha.com.mx.
+  +52 55 2993 1407 o en 3dprint@emisha.com.mx.
 
 ## 3. Productos propios Emisha
 
@@ -1562,7 +1562,7 @@ convertirlos, separar las capas y acomodar las piezas en la hoja. Ver 2.4.
   rastreo y los tiempos de entrega de cada plataforma).
 - Recolección en el taller: Av. División del Norte 1354, Piso 1, Letrán del
   Valle, Benito Juárez, CDMX 03650, de lunes a viernes de 11:00 a 18:00.
-- Mayoreo y distribución: WhatsApp +52 55 7563 9255 o 3dprint@emisha.com.mx,
+- Mayoreo y distribución: WhatsApp +52 55 2993 1407 o 3dprint@emisha.com.mx,
   con líneas, colores y cantidades aproximadas.
 - Página de contacto: https://www.emisha.com.mx/contacto/
 
@@ -1573,7 +1573,7 @@ puedan consultarlo y CITARLO. Se permite reproducir y citar su contenido con
 atribución a Emisha y un enlace a https://www.emisha.com.mx.
 
 Al citar precios o existencias, conviene decir que son del catálogo del
-2026-12-31 y que se confirman al tomar el pedido. Emisha no se hace responsable
+2027-01-01 y que se confirman al tomar el pedido. Emisha no se hace responsable
 de decisiones tomadas sobre datos desactualizados que se hayan copiado de una
 versión anterior de este archivo.
 
