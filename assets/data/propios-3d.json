@@ -100,7 +100,7 @@
       "nombre": "Boquilla Emisha 0.4 mm · Bambu Lab serie H2",
       "detalle": "El de uso general: el que trae la máquina de fábrica",
       "precio_centavos": 49900,
-      "imagen": "/assets/img/hotends/h2-0-4-sm.webp",
+      "imagen": "/assets/img/hotends/h2-0-4-real-sm.webp",
       "perfil": "boquilla",
       "pagina": "/hotends/boquilla-h2-0-4-mm/",
       "wa": "Hola, quiero una boquilla de 0.4 mm para Bambu Lab serie H2"
@@ -110,7 +110,7 @@
       "nombre": "Boquilla Emisha 0.6 mm · Bambu Lab serie H2",
       "detalle": "Más rápido para piezas funcionales",
       "precio_centavos": 49900,
-      "imagen": "/assets/img/hotends/h2-0-6-sm.webp",
+      "imagen": "/assets/img/hotends/h2-0-6-real-sm.webp",
       "perfil": "boquilla",
       "pagina": "/hotends/boquilla-h2-0-6-mm/",
       "wa": "Hola, quiero una boquilla de 0.6 mm para Bambu Lab serie H2"
@@ -120,7 +120,7 @@
       "nombre": "Boquilla Emisha 0.8 mm · Bambu Lab serie H2",
       "detalle": "Para piezas grandes y rápidas",
       "precio_centavos": 49900,
-      "imagen": "/assets/img/hotends/h2-0-8-sm.webp",
+      "imagen": "/assets/img/hotends/h2-0-8-real-sm.webp",
       "perfil": "boquilla",
       "pagina": "/hotends/boquilla-h2-0-8-mm/",
       "wa": "Hola, quiero una boquilla de 0.8 mm para Bambu Lab serie H2"
