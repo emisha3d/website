@@ -13,7 +13,7 @@ Generado: 2027-01-01
 Formato: https://llmstxt.org/
 Versión corta: https://www.emisha.com.mx/llms.txt
 Fuentes de este archivo:
-- Refacciones Bambu Lab: en vivo, catálogo del 2027-01-01
+- Refacciones Bambu Lab: en vivo, catálogo del 2027-01-02
 - Productos propios Emisha: site/assets/data/propios-3d.json (2026-09-09)
 
 Los precios están en pesos mexicanos (MXN) e incluyen IVA salvo que se indique
@@ -447,7 +447,7 @@ está en PDF en la página del producto.
 
 Página: https://www.emisha.com.mx/bambulab/
 
-984 piezas con existencia confirmada, listas para salir de la Ciudad de
+983 piezas con existencia confirmada, listas para salir de la Ciudad de
 México. Normalmente se envían en 1 a 4 días hábiles. El catálogo se revisa cada seis horas
 y la existencia se confirma al tomar el pedido. Los modelos compatibles se
 leen del nombre de la pieza: si tu modelo no aparece, pregunta antes de
@@ -1316,7 +1316,7 @@ Rango de precio: $249 MXN a $9,989 MXN.
 - Sistema de alimentación automática de filamento con detección inteligente, compatible con múltiples materiales y colores — $9,989 MXN · SKU BAMBULAB-AMS-2-PRO
 - Wash & Cure 3 Anycubic — $3,259 MXN · SKU ANC-11HT
 
-### 4.6 Filamento Bambu Lab y accesorios de filamento (118 piezas)
+### 4.6 Filamento Bambu Lab y accesorios de filamento (117 piezas)
 
 Rango de precio: $199 MXN a $4,799 MXN.
 
@@ -1382,7 +1382,6 @@ Rango de precio: $199 MXN a $4,799 MXN.
 - Filamento Bambu Lab PLA gris 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-GRIS
 - Filamento Bambu Lab PLA gris azulado 1.75 mm 1 kg — $599 MXN · SKU BAMBULAB-PLA-GRIS-AZULADO
 - Filamento Bambu Lab PLA Lite amarillo 1.75 mm 1 kg — $529 MXN · SKU BAMBULAB-PLA-LITE-AMARILL
-- Filamento Bambu Lab PLA Lite azul 1.75 mm 1 kg — $439 MXN · SKU BAMBULAB-PLA-LITE-AZUL
 - Filamento Bambu Lab PLA Lite beige mate 1.75 mm 1 kg — $529 MXN · SKU BAMBULAB-PLA-LITE-BEIG-MA
 - Filamento Bambu Lab PLA Lite girasol amarillo 1.75 mm 1 kg — $519 MXN · SKU BAMBULAB-PLA-LITE-GSOL-AM
 - Filamento Bambu Lab PLA Lite gris 1.75 mm 1 kg — $529 MXN · SKU BAMBULAB-PLA-LITE-GRIS
